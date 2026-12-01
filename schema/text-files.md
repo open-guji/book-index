@@ -160,7 +160,7 @@ section 另有 `section_kind`（`附屬部帙`／`別本`／`一書兩著`），
 | `coverage` | `{level, fragments_attested, fragments_recorded, text_available}`。<br>`level` 四级：`catalog`（仅知几家辑过）→ `titles`（知辑本各篇之题）→ `text`（正文全录）／`text_partial`（正文部分录）。<br>`titles` 现无实例（嚴可均那批已升 `text`），定义保留待用。<br>`fragments_attested` 为 null 者是**未知**，非零——如据丛书目录立档，目录不载条数。<br>**数家所得不同时，`fragments_attested` 取诸家所称之最大数**，并以 `fragments_attested_note` 记其所以（《古文瑣語》嚴輯十九条、馬輯十五条、章宗源云十三事，取二十五）。 |
 | `fragments[]` 之篇目条 | 有 `piece_title` 而 `text` 为 null，是「知其篇而未录其文」，须并记 `text_status`，否则与「无文」无从分辨。 |
 
-`loss_status` 与辑佚档的关系：「传本是否断绝」由辑佚档之有无导出——传本断绝、赖类书征引／后人辑佚者，`loss_status` 为 `partially_extant` 且**有**辑佚档；「有辑本」不是存佚状态，由辑佚档之有无与 `collectors` 是否非空导出（见 [cataloging-rules.md〈loss_status〉](cataloging-rules.md)）。
+`loss_status` 与辑佚档的关系：**2026-12-01 起不再由辑佚档之有无推导**，也不在辑佚档里写 `loss_status`（旧档里的值只作历史，以 Work 为准）。判法见 [cataloging-rules.md〈loss_status〉](cataloging-rules.md)：看别处读不读得到本书的文字。辑本是另一部 Work，用 `related_works` 的 `derived_from` 连原书。
 
 ### 3.4 辑佚丛书整理本（`type: fragment_collection`）
 
