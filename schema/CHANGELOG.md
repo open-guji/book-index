@@ -5,6 +5,13 @@
 ---
 
 
+## 2026-12-01　`loss_status` 判准简化；辑本→原书用 `derived_from`
+
+- `loss_status` 三档：`extant` 传世、`partially_extant` 部分流传（传本不全，或传本已无而别书有引用，不管有没有辑本）、`lost` 全佚（几乎没有直接引用）。不再由辑佚档之有无推导，辑佚档不再写 `loss_status`。
+- 辑本立独立 Work，存佚按自己判；与原书的关系用 `related_works` 的 `derived_from`（辑本→原书，单向，只写辑本一侧）。不加字段、不新增关系词。
+- 同日另有 PR 给仅见于史志著录的 Work 批量标 `lost`（依据写入 `loss_status_evidence.basis`）。
+- 依据：用户 2026-11-30 定；调研见 ai-team `domain/目录与资源/设计/2026-11-佚书与辑佚书建模调研计划.md`。
+
 ## 2026-11-30　非书籍载体：Book 加 `carrier`、`external_ids` 增键；Work `subtype` 加 `inscription`／`document`
 
 - 录入金石、甲骨、简帛、碑刻、墨迹等（用户 11-30 定）：不新增记录类型，文本是 Work、实物是 Book、批次是 Collection。方案见 ai-team `domain/目录与资源/设计/2026-11-金石简帛等非书籍载体录入调研与计划.md`。

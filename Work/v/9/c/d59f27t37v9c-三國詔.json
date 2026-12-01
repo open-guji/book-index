@@ -23,8 +23,12 @@
     ]
   },
   "ai_note": "2026-08-24 J6 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/weijin·H 類逐條裁：題與撰人互易之訂正。《三國藝文志》原文「三國詔　十卷」，匯入時以空白切分而取後半為題、前半為撰人，遂成題《十卷》而撰人《三國詔》。今題正為《三國詔》，卷數補作十卷，撰人一欄去之（詔敕本無私家撰人），並解其所繫之偽 entity hixhd2h9bkos「三國詔」（該 entity 之名即此誤所生，名下唯本書）。改題前撞庫：庫中無題《三國詔》者。原值：title「十卷」、authors[{name:三國詔, role:撰, dynasty:三國魏, entity_id:hixhd2h9bkos}]、measure 闕。\n\n2026-09-06 qa-sweep/weijin·H 類逐條裁（續）：去頂層 dynasty「三國魏」（其 basis 為 author_propagation，所本之「作者」即偽撰人「三國詔」），period_basis 改依《三國藝文志》立據，period 值不動。",
-  "revision": "1.0.0",
-  "revised_at": "2026-09-06",
+  "loss_status": "lost",
+  "loss_status_evidence": {
+    "basis": "2026-12-01 推断，未逐条覆核：本条仅见于《三國藝文志》著录，不见于《中國古籍總目》、四库、续修四库等现存书目，库中无 Book、无资源链接，无同题现存条。依「几乎没有直接引用即全佚」判为 lost；后见引用或传本，改 partially_extant／extant。"
+  },
+  "revision": "1.1.0",
+  "revised_at": "2026-12-01",
   "measure_info": "十卷",
   "measures": [
     {
