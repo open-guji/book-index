@@ -17,6 +17,7 @@
 | `work_id` | string | 必填 | 原生 | 所属作品（**Work↔Book 的唯一存储侧**） | Work id；草稿 Book 可指正式 Work | 录入 | `"1evl7l48e27ls"` |
 | `edition` | string | 可选 | 原生 | 版本名（文献学意义上「这是哪一个本子」） | 自由文本；不写成 `version`。**空串不写；与 `edition_type` 完全相同（如只有「稿本」）也不写** | 录入 | `"清乾隆間寫文淵閣四庫全書本"` |
 | `edition_type` | string | 可选 | 原生 | 版本类型 | 13 值闭集，见 [§二](#edition_type)；推不出不写 | 录入 | `"刻本"` |
+| `carrier` | string | 可选 | 原生 | 载体类：本条是非书册的实物载体时写（原石、铜器、甲骨、简帛、墨迹） | 8 值闭集，见 [§二·附](#carrier载体类)；书册不写 | 录入 | `"原石"` |
 | `dating` | object | 可选 | 原生 | 刊刻／抄写年代 | 见 [common.md〈dating〉](common.md#六dating-与-publication_info) | 录入 | `{"era":"宋","reign":"紹熙","year":1193,"certainty":"inferred","source":"edition","basis":"…"}` |
 | `publication_info` | object | 可选 | 原生 | 出版信息（Book 只有 `details`／`publisher`／`place`／`source`；年代已并入 `dating`，S2-L） | 见 common.md | 录入 | `{"details":"刊刻者：京師嫏嬛別館"}` |
 | `contained_in` | array<object> | 可选 | 原生 | 收在哪些丛编（**Book∈Collection 的唯一存储侧**） | 每项 `{id, volume_index?, details?, sub_items?}`，见 [§三](#三contained_in) | 录入 | `[{"id":"8rl…","volume_index":[7,8],"sub_items":["周易略例"]}]` |
@@ -36,7 +37,7 @@
 | `resources` | array<Resource> | 可选 | 原生 | 外部资源 | 见 common.md；`id` 可取 `wikisource`（维基文库页面，`types:["text"]`） | 录入 | |
 | `resource_groups` | object | 可选 | 原生 | 资源组说明 | 见 common.md | 录入 | |
 | `related_books` | array<object> | 可选 | 原生 | 非源流的关联（合刊、兄弟本、同版……），无向 | 项为对象 `{book_id, relation?, confidence?, evidence?}`（原字符串写法与 `lineage.related_to` 已并入）；每对只存一侧，「同版」存副本一侧指向代表本。带 `relation` 的项同时是版本图的无向边 | 录入（V07 把关） | `[{"book_id":"96mid1ogzk","relation":"同版"}]` |
-| `external_ids` | object | 可选 | 原生 | 外部编号（目前只有 `zhsy_id`：中華再造善本编号） | `{"zhsy_id": "ZHSY000352"}`，原文照录；顶层 `zhsy_id` 已于 2026-11-03 并入此处（1,324 档） | 录入 | |
+| `external_ids` | object | 可选 | 原生 | 外部编号：著录号、馆藏号。实物载体靠它认身份、去重、对接外库 | 键闭集，值为字符串原文照录：`zhsy_id` 中華再造善本号；`jicheng`《殷周金文集成》号；`mingtu`《商周青銅器銘文暨圖像集成》号；`heji`《甲骨文合集》号；`npm` 臺北故宮文物统一编号；`kyoto_takuhon` 京大人文研石刻拓本编号；`ihp_rub` 史語所拓片登录号；`nlc_rubbing` 國圖碑帖编号。加新键先改本表与 JSON Schema（顶层 `zhsy_id` 已于 2026-11-03 并入此处，1,324 档） | 录入 | `{"jicheng": "02841"}` |
 | `metadata` | object | 可选 | 原生 | 来源系统原始字段透传，不规范化 | 实测键：`npm_acckey`、`nlc_bid`、`nlc_call_number`、`harvard_drs`、`hollis_id`、`harvard_call_number`。故宫统一编号 `npm_item_id` 已并入 `provenance[].call_number`，不再在此重复 | 录入 | `{"npm_acckey":"…"}` |
 | `sources` | array<Source> | 可选 | 原生 | 数据来源 | 见 common.md | 录入 | |
 | `merged_into` | string | 墓碑 | 原生 | 本条已并入哪一个 Book | 记录 id。**只在墓碑上**；墓碑是过渡状态，稳定后由 `purge-tombstones` 整体删，**正式库现存 0 条**（见 CHANGELOG）；墓碑存续期间只留 `schema_version／id／type／title／work_id／merged_into／merged_basis／revision／revised_at`；网站 `/item/<id>` 308 到 keeper | bim、录入 | |
@@ -89,6 +90,25 @@
 | `其他` | 以上皆不合者 |
 
 出土简帛整理本、碑刻残石、只有一个「清」字之类无法判别者留空，不强塞入某一类。2026-11-03 正式库实测（共 241,658 条有值）：刻本 142,807、抄本 49,489、活字本 13,318、鉛印本 12,445、稿本 10,525、石印本 7,383、影印本 4,312、套印本 756、印刷本 288、油印本 178、拓本 117、其他 31、曬印本 9。另有约 5.4 万本 `edition` 非空而未填 `edition_type`，属录入覆盖率问题。
+
+### `carrier`（载体类）
+
+2026-11-30 加（用户定）。一篇文本的实物载体不是书册时，这件实物仍建 Book（挂所属 Work），用 `carrier` 标明是什么；`edition_type` 留空。缺省即书册，书册不写本字段。
+
+| 值 | 含义 | 例 |
+|---|---|---|
+| `原石` | 碑、墓誌、造像、摩崖、石經等刻石原物（存佚不论，已佚在 `description` 说明） | 九成宮醴泉銘原石 |
+| `原器` | 有铭的铜器等器物 | 毛公鼎 |
+| `甲骨` | 刻辞甲骨（一片一条；缀合后的一版是 Work） | |
+| `簡牘` | 竹木简牍（一篇一组简一条，不逐枚建） | 清華簡《繫年》 |
+| `帛書` | 帛书 | 馬王堆帛書《五星占》 |
+| `墨跡` | 墨迹原件（法书、手札、写卷以外的单件墨迹） | 祭姪文稿 |
+| `磚瓦陶` | 砖、瓦当、陶器上的文字 | |
+| `其他` | 以上皆不合的实物（木匾、玉册、印陶等） | |
+
+- 拓片、拓本集不用本字段，仍是 `edition_type: "拓本"`。馆藏普通拓片不逐张建 Book，作原石那条 Book 的 `resources`；有版本学意义的旧拓（宋拓、明拓）才单建 Book，`lineage` 指原石。
+- 敦煌写卷等写本沿用 `edition_type: "抄本"`，不写 `carrier`。
+- 著录号写 `external_ids`；尺寸、存佚状况写 `physical_description.dimensions`／`condition`，书体与行款写 `leaf_style`；撰、書、篆額、刻等责任者写 `authors[].role`。
 
 ---
 

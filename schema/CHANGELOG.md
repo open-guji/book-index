@@ -12,6 +12,14 @@
 - 同日另有 PR 给仅见于史志著录的 Work 批量标 `lost`（依据写入 `loss_status_evidence.basis`）。
 - 依据：用户 2026-11-30 定；调研见 ai-team `domain/目录与资源/设计/2026-11-佚书与辑佚书建模调研计划.md`。
 
+## 2026-11-30　非书籍载体：Book 加 `carrier`、`external_ids` 增键；Work `subtype` 加 `inscription`／`document`
+
+- 录入金石、甲骨、简帛、碑刻、墨迹等（用户 11-30 定）：不新增记录类型，文本是 Work、实物是 Book、批次是 Collection。方案见 ai-team `domain/目录与资源/设计/2026-11-金石简帛等非书籍载体录入调研与计划.md`。
+- Book 新增可选 `carrier`（载体类，8 值闭集：原石／原器／甲骨／簡牘／帛書／墨跡／磚瓦陶／其他；书册不写；拓片仍用 `edition_type=拓本`）。
+- Book `external_ids` 在 `zhsy_id` 之外增 7 键：`jicheng`、`mingtu`、`heji`、`npm`、`kyoto_takuhon`、`ihp_rub`、`nlc_rubbing`（著录号、馆藏号，字符串）。
+- Work `subtype` 加 `inscription`（铭刻）、`document`（文书）；成篇的碑志文仍用 `article`。
+- 纯增量，存量数据不动。目录库：bim `mapping.py` 加枚举 `book_carrier`、列 `book.carrier` 与 `ext_*` 七列，`schema/db/schema.sql` 重新生成；界面 Book 页显示载体与著录号，人物页把两种新细类归入单篇。
+
 ## 2026-11-19　build 加 `_build/stats.json`（契约 7）
 
 - 首页总数要「存活」记录数：`index/` 与网站 `meta.json` 照列 `merged_into` 墓碑（Work 含墓碑 91 万余），不宜直接当总数。build 新出 `stats.json`：`{work, work_by_subtype, book, collection, entity}`，只数本仓非墓碑记录，`work_by_subtype` 缺 subtype 记入 `book`。
