@@ -58,6 +58,19 @@
         "其他"
       ]
     },
+    "carrier": {
+      "description": "载体类：非书册的实物载体；书册不写。拓片仍用 edition_type=拓本（book.md §二·附）",
+      "enum": [
+        "原石",
+        "原器",
+        "甲骨",
+        "簡牘",
+        "帛書",
+        "墨跡",
+        "磚瓦陶",
+        "其他"
+      ]
+    },
     "dating": {
       "$ref": "common.schema.json#/$defs/Dating"
     },
@@ -503,6 +516,34 @@
       "type": "object",
       "properties": {
         "zhsy_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jicheng": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mingtu": {
+          "type": "string",
+          "minLength": 1
+        },
+        "heji": {
+          "type": "string",
+          "minLength": 1
+        },
+        "npm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kyoto_takuhon": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ihp_rub": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nlc_rubbing": {
           "type": "string",
           "minLength": 1
         }
