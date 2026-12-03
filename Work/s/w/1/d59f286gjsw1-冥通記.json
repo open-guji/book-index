@@ -99,6 +99,22 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "harvard",
+      "group": "harvard-990079024670203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://nrs.harvard.edu/urn-3:FHCL:26345602",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "harvard_record": "990079024670203941",
+        "call_no": "T 9100 3533b (22-23)",
+        "edition": "No place, unknown, or undetermined 1628"
+      }
     }
   ],
   "measures": [
@@ -110,9 +126,14 @@
   "measure_info": "四卷",
   "period_upper": "song",
   "period_upper_basis": "catalog_bound：所繫諸志中最緊者為《宋史藝文志》（元脫脫等（1345），著錄宋代藏書），故不晚於 song",
-  "ai_note": "2026-08-21 撰人時代存疑（通代志）：本條撰人周子良原標「明」，period ming，而《宋史藝文志》（上限 song）明書其名——其人必不晚於該志，原判必誤。然該志未書其朝代，確值無從逕定，故撤 period 而標 period_upper。dynasty 原值存而不改，其可疑已記於此。\n\nN4 撰人斷代（2026-08-24）：authors[].dynasty 原闕，今據本條著錄引文中撰人名前之朝代語定之，判據原文記於 authors[].dynasty_basis。",
+  "ai_note": "2026-08-21 撰人時代存疑（通代志）：本條撰人周子良原標「明」，period ming，而《宋史藝文志》（上限 song）明書其名——其人必不晚於該志，原判必誤。然該志未書其朝代，確值無從逕定，故撤 period 而標 period_upper。dynasty 原值存而不改，其可疑已記於此。\n\nN4 撰人斷代（2026-08-24）：authors[].dynasty 原闕，今據本條著錄引文中撰人名前之朝代語定之，判據原文記於 authors[].dynasty_basis。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
   "period": "nanbeichao",
   "period_basis": "提要明題「梁周子良撰」，卷首有陶弘景所作《子良傳》，皆南朝梁事（2026-08-24 R3 引文定代）",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-02"
+  "revision": "1.2.0",
+  "revised_at": "2026-12-03",
+  "resource_groups": {
+    "harvard-990079024670203941": {
+      "label": "哈佛燕京藏本：No place, unknown, or undetermined 1628"
+    }
+  }
 }

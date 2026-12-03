@@ -31,7 +31,31 @@
   ],
   "period_upper": "song",
   "period_upper_basis": "catalog_bound：所繫著錄為《郡齋讀書志》（南宋晁公武），故不晚於 song",
-  "ai_note": "2026-11-15 L4 目錄書拆分：據《郡齋讀書志》著錄新建（庫內無同題 Work）。撰人以人物庫唯一同名 Entity 掛接，未覆核。",
-  "revision": "1.0.0",
-  "revised_at": "2026-11-15"
+  "ai_note": "2026-11-15 L4 目錄書拆分：據《郡齋讀書志》著錄新建（庫內無同題 Work）。撰人以人物庫唯一同名 Entity 掛接，未覆核。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-03",
+  "resources": [
+    {
+      "id": "harvard",
+      "group": "harvard-990046503540203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://id.lib.harvard.edu/alma/990046503540203941/catalog",
+      "types": [
+        "catalog"
+      ],
+      "details": "哈佛燕京圖書館書目著錄（HOLLIS），無線上影像",
+      "metadata": {
+        "harvard_record": "990046503540203941",
+        "call_no": "2105 4491d",
+        "edition": "1807"
+      }
+    }
+  ],
+  "resource_groups": {
+    "harvard-990046503540203941": {
+      "label": "哈佛燕京藏本（書目）：1807"
+    }
+  }
 }
