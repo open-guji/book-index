@@ -29,7 +29,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 遼金元 L5：撰人「金履祥」之代由「元」歸一為「宋末元初」（核人不核書，隨其 entity）。判據見 authors[].dynasty_basis。\n\n2026-08-25 與 draft 墓碑對齊（validate-promotions 之 E08）：本條 revision 仍是 1.0.0（升格後未改過）而其內容與墓碑 `1evjqyeiww9og` 不同（ai_note、authors）——或升格所用之快照陳舊，或墓碑於升格之後被改而 production 未跟。今自墓碑取回（引用之欄先把 draft id 換成 production id）。\n\n2026-09-06 qa-sweep/liaojinyuan A 類「基準句之陳舊」：period_basis 舊句作「據 authors[0].dynasty「元」」，而該欄實作「宋末元初」——2026-08-25「L5 斷代歸一（遼金元輪）」把撰人之代由「元」細化為「宋末元初」而未同改本句。今止改所引之值使與實錄相符；「宋末元初」仍在 liao-jin-yuan 之內（本庫既例：宋末元初／元末明初之人繫本期），period 不改。原值：period_basis「據 authors[0].dynasty「元」」。\n\n2026-09-06 qa-sweep/liaojinyuan：頂層 dynasty 由「元」隨 authors[0].dynasty 改「宋末元初」。二欄本應相符，而索引之 dynasty 取頂層（PITFALLS 坑 10、11）；本輪改撰人之代時漏改此欄，今補。原值：dynasty「元」。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 遼金元 L5：撰人「金履祥」之代由「元」歸一為「宋末元初」（核人不核書，隨其 entity）。判據見 authors[].dynasty_basis。\n\n2026-08-25 與 draft 墓碑對齊（validate-promotions 之 E08）：本條 revision 仍是 1.0.0（升格後未改過）而其內容與墓碑 `1evjqyeiww9og` 不同（ai_note、authors）——或升格所用之快照陳舊，或墓碑於升格之後被改而 production 未跟。今自墓碑取回（引用之欄先把 draft id 換成 production id）。\n\n2026-09-06 qa-sweep/liaojinyuan A 類「基準句之陳舊」：period_basis 舊句作「據 authors[0].dynasty「元」」，而該欄實作「宋末元初」——2026-08-25「L5 斷代歸一（遼金元輪）」把撰人之代由「元」細化為「宋末元初」而未同改本句。今止改所引之值使與實錄相符；「宋末元初」仍在 liao-jin-yuan 之內（本庫既例：宋末元初／元末明初之人繫本期），period 不改。原值：period_basis「據 authors[0].dynasty「元」」。\n\n2026-09-06 qa-sweep/liaojinyuan：頂層 dynasty 由「元」隨 authors[0].dynasty 改「宋末元初」。二欄本應相符，而索引之 dynasty 取頂層（PITFALLS 坑 10、11）；本輪改撰人之代時漏改此欄，今補。原值：dynasty「元」。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
   "measures": [
     {
       "unit": "卷",
@@ -57,6 +57,23 @@
       ],
       "id": "commons",
       "url": "https://commons.wikimedia.org/wiki/File:%E6%9B%B8%E7%B6%93%E6%B3%A8%28%E4%B8%80%29.djvu"
+    },
+    {
+      "id": "harvard",
+      "group": "harvard-990071201590203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://id.lib.harvard.edu/alma/990071201590203941/catalog",
+      "types": [
+        "catalog"
+      ],
+      "details": "哈佛燕京圖書館書目著錄（HOLLIS），無線上影像",
+      "metadata": {
+        "harvard_record": "990071201590203941",
+        "call_no": "9100 4042 (1-6)",
+        "edition": "China 1879"
+      }
     }
   ],
   "related_works": [
@@ -69,6 +86,11 @@
   "period_basis": "據 authors[0].dynasty「宋末元初」",
   "dynasty": "宋末元初",
   "dynasty_basis": "author_propagation",
-  "revision": "1.1.1",
-  "revised_at": "2026-09-07"
+  "revision": "1.2.0",
+  "revised_at": "2026-12-03",
+  "resource_groups": {
+    "harvard-990071201590203941": {
+      "label": "哈佛燕京藏本（書目）：China 1879"
+    }
+  }
 }

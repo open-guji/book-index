@@ -36,9 +36,9 @@
       "清史稿藝文志"
     ]
   },
-  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-03",
   "resources": [
     {
       "id": "commons",
@@ -70,6 +70,23 @@
         "edition": "民國54年[1965]刊"
       },
       "details": "KORCIS 書目著錄，該館藏有此書，無原文影像；url 為 Open API 詳情（XML，非人讀頁）"
+    },
+    {
+      "id": "harvard",
+      "group": "harvard-990092792420203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://id.lib.harvard.edu/alma/990092792420203941/catalog",
+      "types": [
+        "catalog"
+      ],
+      "details": "哈佛燕京圖書館書目著錄（HOLLIS），無線上影像",
+      "metadata": {
+        "harvard_record": "990092792420203941",
+        "call_no": "9100 9494 (9)",
+        "edition": "China 1878"
+      }
     }
   ],
   "related_works": [
@@ -78,5 +95,10 @@
       "relation": "related",
       "note": "總目子部另立（auto-split:同名未并）"
     }
-  ]
+  ],
+  "resource_groups": {
+    "harvard-990092792420203941": {
+      "label": "哈佛燕京藏本（書目）：China 1878"
+    }
+  }
 }
