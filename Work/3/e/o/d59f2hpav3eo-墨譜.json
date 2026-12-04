@@ -97,6 +97,22 @@
         "holder": "烟臺圖書館",
         "edition": "刻本"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-mo_pu",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/mo_pu/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "mo_pu",
+        "holder": "烟台图书馆",
+        "edition": "明万历时期潘膺祉如韦馆重刊本卷末有"
+      }
     }
   ],
   "measures": [
@@ -116,8 +132,8 @@
       "欽定四庫全書總目"
     ]
   },
-  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n2026-08-25 宋代G7：本條之 description 非人所撰，是據所繫著錄之引文機械組織而成（撰人、卷數、諸志卷數異同、敘錄要點、存佚），不臆造一字，未覆核原書。\n2026-08-25 合流按：本檔兩車道並行各改（G3/G5b/G6/G7 批 與 J11 desc 批），場級合併：description 兩方皆為機械生成者取 G7 版（含敘錄引文與卷數異同），ai_note 兩存。\n\n2026-09-06 qa-sweep/song·loss_status 逕補（坑 43 M 類 blank）：description.text 已明云「今存」（「…《墨譜法式》，與《通考》又別。」今存。…」），而 loss_status 未填，今據以補為 extant。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
-  "revision": "1.4.0",
+  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n2026-08-25 宋代G7：本條之 description 非人所撰，是據所繫著錄之引文機械組織而成（撰人、卷數、諸志卷數異同、敘錄要點、存佚），不臆造一字，未覆核原書。\n2026-08-25 合流按：本檔兩車道並行各改（G3/G5b/G6/G7 批 與 J11 desc 批），場級合併：description 兩方皆為機械生成者取 G7 版（含敘錄引文與卷數異同），ai_note 兩存。\n\n2026-09-06 qa-sweep/song·loss_status 逕補（坑 43 M 類 blank）：description.text 已明云「今存」（「…《墨譜法式》，與《通考》又別。」今存。…」），而 loss_status 未填，今據以補為 extant。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "loss_status": "extant",
   "loss_status_evidence": {
@@ -129,6 +145,9 @@
     },
     "gujinlc-1398356": {
       "label": "烟臺圖書館藏本：刻本"
+    },
+    "shuge-mo_pu": {
+      "label": "烟台图书馆藏本：明万历时期潘膺祉如韦馆重刊本卷末有"
     }
   }
 }

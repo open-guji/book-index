@@ -550,6 +550,18 @@
       "status": "in_progress",
       "priority": 40,
       "notes": "2026-12-04 登記：數據來自汉籍合璧站轉存 Excel（名錄六批 2,353 ∪ 智慧化平台精校，共 10,511 條；AI 生成元數據 6,988 條不用），存 book_index_json library_data/guji_nlc。確定檔涵蓋 2,984 個 Work，其中 1,966 個已有舊站 read.nlc.cn 鏈接（重疊 66%），2026-12-04 第二輪：已有舊站鏈接的 Work 也補掛新站鏈接（舊站可能下線，新舊並存），確定檔共 3,455 項。名錄批次存 library_data/guji_nlc extra。"
+    },
+    {
+        "id": "shuge",
+        "name": "書格",
+        "type": "collection",
+        "description": "古籍、書畫、碑拓、影像數字資源分享站（第三方整理，影像來自各館，頁面註明原館與鏈接）；資源頁 769 個",
+        "url": "https://www.shuge.org/",
+        "total": 769,
+        "imported": 268,
+        "status": "in_progress",
+        "priority": 41,
+        "notes": "2026-12-04 登記並首輪掛接：Work 層 231 項，Book 層 37 項（原有，含論壇帖與舊站鏈接，不動），imported＝三層資源項合計。數據：站點地圖 portfolio-sitemap 的 /view/ 資源頁 769 個，按 robots Crawl-delay 10 秒全量抓取，只存元數據與頁面鏈接（不碰 /dl/ 下載鏈接），原始頁存 book_index_json library_data/書格/原始/。匹配：確定檔（匹配引擎，題名全等＋責任者相合＋唯一 Work）與頁面「收藏來源」原館鏈接直連庫內已挂同一原館記錄的 Work（過題名閘）兩路合併；存疑、無對應者不寫。書畫／攝影／碑拓／輿圖類 294 頁多數庫內無對應 Work，未建新條。論壇帖 12,632 條為求書討論，不收。"
     }
   ]
 }

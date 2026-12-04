@@ -23,7 +23,7 @@
       "section": "史部"
     }
   ],
-  "ai_note": "本 Work 條目從《四庫全書存目叢書》目錄錄入。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-12-04 五代遼金元精整：撤回機讀樣板體 description（僅由撰人、卷數、著錄志書拼成，無實質事實，原文見 .claude/qa/wudai-liaojinyuan-jingzheng/撤回清单.tsv）。",
+  "ai_note": "本 Work 條目從《四庫全書存目叢書》目錄錄入。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-12-04 五代遼金元精整：撤回機讀樣板體 description（僅由撰人、卷數、著錄志書拼成，無實質事實，原文見 .claude/qa/wudai-liaojinyuan-jingzheng/撤回清单.tsv）。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "measures": [
     {
       "unit": "卷",
@@ -36,7 +36,7 @@
   "period_basis": "據 authors[0].dynasty「元」",
   "dynasty": "元",
   "dynasty_basis": "author_propagation",
-  "revision": "1.2.0",
+  "revision": "1.3.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -102,6 +102,27 @@
         "edition": "元 張道宗 元",
         "extent": ""
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-ji_gu_dian_shuo_yuan_ji",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/ji_gu_dian_shuo_yuan_ji/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "ji_gu_dian_shuo_yuan_ji",
+        "holder": "香港中文大学图书馆",
+        "edition": "明嘉靖二十八年（己酉 1549）沐朝弼刊本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-ji_gu_dian_shuo_yuan_ji": {
+      "label": "香港中文大学图书馆藏本：明嘉靖二十八年（己酉 1549）沐朝弼刊本"
+    }
+  }
 }

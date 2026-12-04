@@ -23,14 +23,10 @@
       }
     ]
   },
-  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/8oo0flgs8amm5anh）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。",
-  "external_ids": {
-    "cbdb_id": 56967
-  },
-  "external_ids_meta": {
-    "cbdb_match": "auto_v2",
-    "cbdb_source": "v2:name+period"
-  },
-  "revision": "1.0.2",
-  "revised_at": "2026-11-01"
+  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/8oo0flgs8amm5anh）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。\n\n2026-12-04 清代經史第二輪作者考證：原繫 CBDB 56967（方大猷，1597–1660，烏程）與本條自身著作之最早版本年（[1909, 1909]）相斥（卒於最早版本年前逾120年），判為誤配，解除 cbdb_id（列入 suppressed_fields，補空槽腳本勿再回填）；同時刪由其轉錄之 wikidata_id（如有）。證據見 .claude/qa/qing-jingshi-r2-author/cbdb-unlink-evidence.tsv。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
+  "suppressed_fields": [
+    "cbdb_id"
+  ]
 }

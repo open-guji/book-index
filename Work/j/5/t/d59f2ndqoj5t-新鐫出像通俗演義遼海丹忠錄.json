@@ -44,9 +44,9 @@
   "period_upper_basis": "catalog_bound：《中國通俗小說書目》明清講史部自標所收之代，故不晚於 qing",
   "dynasty": "明",
   "dynasty_basis": "據 authors[0].dynasty「明」（S5 缺值補齊，J19）",
-  "ai_note": "2026-08-25 J19：work.dynasty 缺值，據 authors[0].dynasty「明」補齊。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-09",
+  "ai_note": "2026-08-25 J19：work.dynasty 缺值，據 authors[0].dynasty「明」補齊。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nat-archives-jp",
@@ -63,6 +63,27 @@
         "iiif_manifest": "https://www.digital.archives.go.jp/api/iiif/4258144/manifest.json",
         "extent": "4冊"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-liao_hai_dan_zhong_lu",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/liao_hai_dan_zhong_lu/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "liao_hai_dan_zhong_lu",
+        "holder": "日本内阁文库",
+        "edition": "明崇祯时期翠娱阁刊本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-liao_hai_dan_zhong_lu": {
+      "label": "日本内阁文库藏本：明崇祯时期翠娱阁刊本"
+    }
+  }
 }
