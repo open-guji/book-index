@@ -30,9 +30,9 @@
       "summary": "共 1 個版本：清刻本（西北大學圖書館、國家圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：e2261l013fwpbnjs\n朝代據總目題名行\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。",
-  "revision": "1.2.0",
-  "revised_at": "2026-10-24",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：e2261l013fwpbnjs\n朝代據總目題名行\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -87,6 +87,27 @@
         "year": "清[1644-1911]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-hong_e_xuan_ci_pai",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/hong_e_xuan_ci_pai/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "hong_e_xuan_ci_pai",
+        "holder": "中国国家图书馆",
+        "edition": "清康熙时期 [ 2 ]现在对于该书的记载，一般为清刻本或清孔传铎辑。顾彩于康熙五十七年（1718）二月病逝，结合孔府档案"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-hong_e_xuan_ci_pai": {
+      "label": "中国国家图书馆藏本：清康熙时期 [ 2 ]现在对于该书的记载，一般为清刻本或清孔传铎辑。顾彩于康熙五十七年（1718）二月病逝，结合孔府档案"
+    }
+  }
 }

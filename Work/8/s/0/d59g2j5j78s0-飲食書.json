@@ -15,9 +15,9 @@
   "dynasty_basis": "author_propagation",
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
-  "ai_note": "2026-10-26 資源 A7-NDL（缺 Work 書目複核）據國立國會圖書館古典籍著錄新建：題名「飮食書」、責任者「(明) 宋公玉 撰」。對現庫同作者全部 Work 與不論作者同題逐組查無同書後立條；責任者經人工式逐組整理（和刻訓點者、校訂者不入）。依據見 book-index-manager docs/馆藏资源挂接/报告/A7-NDL新书建条-20261026.md\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。",
-  "revision": "1.2.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "2026-10-26 資源 A7-NDL（缺 Work 書目複核）據國立國會圖書館古典籍著錄新建：題名「飮食書」、責任者「(明) 宋公玉 撰」。對現庫同作者全部 Work 與不論作者同題逐組查無同書後立條；責任者經人工式逐組整理（和刻訓點者、校訂者不入）。依據見 book-index-manager docs/馆藏资源挂接/报告/A7-NDL新书建条-20261026.md\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nat-archives-jp",
@@ -34,6 +34,27 @@
         "iiif_manifest": "https://www.digital.archives.go.jp/api/iiif/4435519/manifest.json",
         "extent": "2冊"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-yin_shi_shu",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/yin_shi_shu/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "yin_shi_shu",
+        "holder": "日本内阁文库",
+        "edition": "明末写刻刊本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-yin_shi_shu": {
+      "label": "日本内阁文库藏本：明末写刻刊本"
+    }
+  }
 }

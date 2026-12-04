@@ -30,9 +30,9 @@
       "summary": "共 5 個版本：清漢陽葉氏平安館刻本（南京圖書館、上海圖書館）；清康熙間刻本（國家圖書館）；清咸豐六年福元書室刻本（國家圖書館、南京圖書館、上海圖書館）；明萬曆三十五年吳承恩、黃文德刻崇禎增刻本（南京圖書館）；明萬曆三十五年吳承恩、黃文德刻本（天津圖書館、故宮博物院圖書館、國家圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：8zgxo778wt3wj18e、6fzhhozum663grzm、7hv0abvot8sreiz8、wcm06q3tzqe1tnzx、nr6ju4axdyqq2wct\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n責任者 role 異常未寫入：黃應澄繪圖\n\n国图數字古籍重配挂接\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。",
-  "revision": "1.3.0",
-  "revised_at": "2026-10-26",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：8zgxo778wt3wj18e、6fzhhozum663grzm、7hv0abvot8sreiz8、wcm06q3tzqe1tnzx、nr6ju4axdyqq2wct\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n責任者 role 異常未寫入：黃應澄繪圖\n\n国图數字古籍重配挂接\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.4.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -103,6 +103,27 @@
         "year": "福元書室 清咸豐6年[1856]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-ming_zhuang_yuan_tu_kao",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/ming_zhuang_yuan_tu_kao/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "ming_zhuang_yuan_tu_kao",
+        "holder": "天津图书馆",
+        "edition": "清咸丰六年（丙辰 1856）叶氏福元书室写刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-ming_zhuang_yuan_tu_kao": {
+      "label": "天津图书馆藏本：清咸丰六年（丙辰 1856）叶氏福元书室写刻本"
+    }
+  }
 }

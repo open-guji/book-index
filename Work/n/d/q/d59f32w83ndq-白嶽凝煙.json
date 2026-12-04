@@ -19,9 +19,9 @@
       "中華再造善本"
     ]
   },
-  "ai_note": "2026-08-26 Book 清零：為升格《中華再造善本》之成員 Book 而立。題名剖自 Book 之全題（形如「<書名> <版本著錄>」），內容悉據該叢編之著錄與 ZHSY 編號，考不出者一字不書。**未覆核原書**。\n\nGUJI-511 E1b 国图挂接 69行/51Work\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。",
-  "revision": "1.3.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "2026-08-26 Book 清零：為升格《中華再造善本》之成員 Book 而立。題名剖自 Book 之全題（形如「<書名> <版本著錄>」），內容悉據該叢編之著錄與 ZHSY 編號，考不出者一字不書。**未覆核原書**。\n\nGUJI-511 E1b 国图挂接 69行/51Work\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.4.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -57,6 +57,22 @@
         "iiif_manifest": "https://www.loc.gov/item/2014514604/manifest.json",
         "edition": "清康熙間刻本 1700"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-bai_yue_ning_yan",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/bai_yue_ning_yan/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "bai_yue_ning_yan",
+        "holder": "美国国会图书馆",
+        "edition": "清康熙时期海阳刘功臣刻本"
+      }
     }
   ],
   "related_works": [
@@ -65,5 +81,10 @@
       "relation": "related",
       "note": "auto-split"
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-bai_yue_ning_yan": {
+      "label": "美国国会图书馆藏本：清康熙时期海阳刘功臣刻本"
+    }
+  }
 }
