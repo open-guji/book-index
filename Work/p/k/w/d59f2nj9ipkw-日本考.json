@@ -249,6 +249,22 @@
         "edition": "",
         "series": "國立北平圖書館善本叢書 第一集"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-ri_ben_kao",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/ri_ben_kao/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "ri_ben_kao",
+        "holder": "中国国家图书馆",
+        "edition": "民国二十六年（丁丑 1937）上海商务印书馆影印明万历时期刊本丛书题名：國立北平圖書館善本叢書第一集"
+      }
     }
   ],
   "measures": [
@@ -262,7 +278,7 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 Elias 併條（rule=攷考全库同类并(Selene补丁B)）：併 d59f6el6r950《日本攷》 入本條。攷／考異寫同名同作者，Selene 全庫掃描，Sabine 批\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 Elias 併條（rule=攷考全库同类并(Selene补丁B)）：併 d59f6el6r950《日本攷》 入本條。攷／考異寫同名同作者，Selene 全庫掃描，Sabine 批\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "description": {
     "text": "李言恭（明）撰、都傑（明）撰。五卷；諸志所著之數有異，別作四卷。見著錄於《欽定四庫全書總目》《明史藝文志》《國史經籍志》《續修四庫全書》《四庫全書存目叢書》。《續修四庫全書》列於史部 史部；《四庫全書存目叢書》列於史部。",
     "sources": [
@@ -273,11 +289,16 @@
       "四庫全書存目叢書"
     ]
   },
-  "revision": "1.4.0",
-  "revised_at": "2026-11-14",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "period_upper": "qing",
   "period_upper_basis": "catalog_bound：唯一著錄源《千頃堂書目》成書於清初（黃虞稷 1629-1691），故不晚於 qing；書內小注無朝代線索，period 留 null 不猜",
   "additional_titles": [
     "日本攷"
-  ]
+  ],
+  "resource_groups": {
+    "shuge-ri_ben_kao": {
+      "label": "中国国家图书馆藏本：民国二十六年（丁丑 1937）上海商务印书馆影印明万历时期刊本丛书题名：國立北平圖書館善本叢書第一集"
+    }
+  }
 }

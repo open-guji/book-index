@@ -16,7 +16,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 平圖010501）。阶段 5 兜底建立。 | 從 1evkai7lyttkw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 3 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 平圖010501）。阶段 5 兜底建立。 | 從 1evkai7lyttkw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 3 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "measures": [
     {
       "unit": "卷",
@@ -29,7 +29,7 @@
   "period_basis": "據 authors[0].dynasty「唐」",
   "dynasty": "唐",
   "dynasty_basis": "author_propagation",
-  "revision": "1.7.0",
+  "revision": "1.8.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -367,6 +367,22 @@
         "call_number": "582.141/41.001",
         "census_no": "620000-1101-0009407"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-tang_lv_shu_yi",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/tang_lv_shu_yi/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "tang_lv_shu_yi",
+        "holder": "日本内阁文库",
+        "edition": "清嘉庆十三年（戊辰 1808）兰陵孙星衍覆元崇化余志安勤有堂刊本"
+      }
     }
   ],
   "resource_groups": {
@@ -381,6 +397,9 @@
     },
     "gslib-1951585774251700226": {
       "label": "甘肅省圖書館藏本（書目）：清嘉慶刻本"
+    },
+    "shuge-tang_lv_shu_yi": {
+      "label": "日本内阁文库藏本：清嘉庆十三年（戊辰 1808）兰陵孙星衍覆元崇化余志安勤有堂刊本"
     }
   }
 }

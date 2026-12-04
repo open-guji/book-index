@@ -479,6 +479,22 @@
         "edition": "明 馬元調 校併輯補遺 明萬曆三十二年序 重刊本 元稹",
         "extent": "六十卷"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-yuan_shi_chang_qing_ji",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/yuan_shi_chang_qing_ji/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "yuan_shi_chang_qing_ji",
+        "holder": "东京大学综合图书馆",
+        "edition": "南宋时期浙刊（零本）"
+      }
     }
   ],
   "measures": [
@@ -492,7 +508,7 @@
   "period_basis": "據 authors[0].dynasty「唐」",
   "dynasty": "唐",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhx6qglzwg 與 11q37sns8hou8 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 隋唐 T5·description 機械撮述（著錄 ≥4 源批）：**本條之 desc 非人所撰，是據所繫著錄之引文機械組織而成**——撰人、卷數、諸志卷數之異同、敘錄之要點、存佚，皆取自 indexed_by，不臆造一字；敘錄之引文截其前二句（不逾一百五十字）。未覆核原書。生成之法見 `.claude/skills/curate-dynasty` 之記。何以機械撮之：本桶待補者七百餘條而材料大半止於著錄語，逐條手撰不可行，而放著不補則升格後 production 內盡是空條；**卷數之異同正是著錄條最有價值的信息**——諸志所著不同，即其書歷代殘闕之跡。\n\n2026-09-06 qa-sweep/suitang·M loss_status 補全（坑43）：description 已據著錄明書「今存」（「…止於模象物色者為『新題樂府』。」今存。」），而 loss_status 未填——「一處已知而另一處未同步」（坑43，weijin 所立，M_PAST／M_NEG 已排除「存至某代而後亡」與「唯目賴以存」二型假陽性）。今據 desc 補 loss_status=extant。原值可逆：loss_status=None。\n\n2026-10-15 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 2 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。",
+  "ai_note": "[sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhx6qglzwg 與 11q37sns8hou8 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 隋唐 T5·description 機械撮述（著錄 ≥4 源批）：**本條之 desc 非人所撰，是據所繫著錄之引文機械組織而成**——撰人、卷數、諸志卷數之異同、敘錄之要點、存佚，皆取自 indexed_by，不臆造一字；敘錄之引文截其前二句（不逾一百五十字）。未覆核原書。生成之法見 `.claude/skills/curate-dynasty` 之記。何以機械撮之：本桶待補者七百餘條而材料大半止於著錄語，逐條手撰不可行，而放著不補則升格後 production 內盡是空條；**卷數之異同正是著錄條最有價值的信息**——諸志所著不同，即其書歷代殘闕之跡。\n\n2026-09-06 qa-sweep/suitang·M loss_status 補全（坑43）：description 已據著錄明書「今存」（「…止於模象物色者為『新題樂府』。」今存。」），而 loss_status 未填——「一處已知而另一處未同步」（坑43，weijin 所立，M_PAST／M_NEG 已排除「存至某代而後亡」與「唯目賴以存」二型假陽性）。今據 desc 補 loss_status=extant。原值可逆：loss_status=None。\n\n2026-10-15 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 2 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "description": {
     "text": "《元氏長慶集》六十卷，唐元稹撰。諸志所著卷數不一：《欽定四庫全書總目》、《書目答問》著六十卷；《新唐書藝文志》著一百卷——卷數之異，歷代殘闕與傳鈔之跡。《欽定四庫全書總目》敘曰：「唐元稹撰。稹事蹟具《唐書》本傳。考稹《與白居易書》，稱「河東李明府景儉在江陵時，僻好僕詩章。僕因撰成卷軸。其中有旨意可觀而詞近古往者為『古諷』。意亦可觀而流在樂府者為『樂諷』，詞雖近古而止於吟寫性情者為『古體』。詞實樂流而止於模象物色者為『新題樂府』。」今存。",
     "sources": [
@@ -502,7 +518,12 @@
       "直齋書錄解題"
     ]
   },
-  "revision": "1.7.0",
-  "revised_at": "2026-11-13",
-  "loss_status": "extant"
+  "revision": "1.8.0",
+  "revised_at": "2026-12-04",
+  "loss_status": "extant",
+  "resource_groups": {
+    "shuge-yuan_shi_chang_qing_ji": {
+      "label": "东京大学综合图书馆藏本：南宋时期浙刊（零本）"
+    }
+  }
 }

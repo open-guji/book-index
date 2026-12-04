@@ -60,9 +60,9 @@
       "juan_count": "一卷"
     }
   ],
-  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：04lrynxhahg0i5x4、38d30uz3o0fobfpc、k4y0mibzl7cqhivv、vj718cn2ds8ayfq2\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 國書 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：04lrynxhahg0i5x4、38d30uz3o0fobfpc、k4y0mibzl7cqhivv、vj718cn2ds8ayfq2\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 國書 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -119,6 +119,27 @@
         "edition": "影印本 1934"
       },
       "details": "KORCIS 書目著錄，該館藏有此書，無原文影像；url 為 Open API 詳情（XML，非人讀頁）"
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-san_xie_shi",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/san_xie_shi/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "san_xie_shi",
+        "holder": "俄罗斯国立图书馆",
+        "edition": "南宋嘉泰四年（甲子 1204）谯令宪重修九江郡斋刊本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-san_xie_shi": {
+      "label": "俄罗斯国立图书馆藏本：南宋嘉泰四年（甲子 1204）谯令宪重修九江郡斋刊本"
+    }
+  }
 }

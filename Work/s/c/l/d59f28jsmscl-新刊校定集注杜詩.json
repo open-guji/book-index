@@ -23,7 +23,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 24 取自 `measure_info`「二十四冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-11-13 库内数据错误留账处理：authors 補 郭知達（趙宋）編。依據：R5-KORCIS-仅目录-独立复核-20261113.tsv「Work責任者僅杜甫，欠郭知達」及 KORCIS 責任者著錄；頂層 dynasty／period 仍依 authors[0] 杜甫，不變。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 24 取自 `measure_info`「二十四冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-11-13 库内数据错误留账处理：authors 補 郭知達（趙宋）編。依據：R5-KORCIS-仅目录-独立复核-20261113.tsv「Work責任者僅杜甫，欠郭知達」及 KORCIS 責任者著錄；頂層 dynasty／period 仍依 authors[0] 杜甫，不變。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "measures": [
     {
       "unit": "冊",
@@ -36,6 +36,29 @@
   "period_basis": "據 authors[0].dynasty「唐」",
   "dynasty": "唐",
   "dynasty_basis": "author_propagation",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-13"
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
+  "resources": [
+    {
+      "id": "shuge",
+      "group": "shuge-xin_kan_xiao_ding_ji_zhu_du_shi",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/xin_kan_xiao_ding_ji_zhu_du_shi/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "xin_kan_xiao_ding_ji_zhu_du_shi",
+        "holder": "台北故宫博物院",
+        "edition": "南宋宝庆元年（乙酉 1225）广东漕司刊本（有补抄 [ 1 ]卷十九、卷二十五、卷二十六、卷三十五、卷三十六凡五卷、及"
+      }
+    }
+  ],
+  "resource_groups": {
+    "shuge-xin_kan_xiao_ding_ji_zhu_du_shi": {
+      "label": "台北故宫博物院藏本：南宋宝庆元年（乙酉 1225）广东漕司刊本（有补抄 [ 1 ]卷十九、卷二十五、卷二十六、卷三十五、卷三十六凡五卷、及"
+    }
+  }
 }
