@@ -261,6 +261,40 @@
         "call_no": "T 110 2452b (167)",
         "edition": "China 1673"
       }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-550613020240061",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/550613020240061",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "550613020240061",
+        "holder": "煙臺慕湘藏書館",
+        "call_number": "888",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "hnlib",
+      "group": "hnlib-1858",
+      "group_role": "origin",
+      "name": "湖南圖書館古籍庫",
+      "short_name": "湖南古籍",
+      "url": "https://hnlib.ydzh.net/pancient/index.html#/cDetail?id=1858",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "hnlib_record": "1858",
+        "holder": "湖南圖書館",
+        "call_number": "△13/21",
+        "edition": "清初抄本"
+      }
     }
   ],
   "measures": [
@@ -284,11 +318,19 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "2026-08-19 同題異撰人專項（撰人名一字之差）：本條與 `1evkq290gxji8` 同題《書疑》、同卷數 9，撰人作「王柏」與「王栢」，僅一字之差（或一名含於另一名）。「王栢」全庫僅 2 見而「王柏」凡 8 見，前者為後者之訛。二者實一書之重出，今併，異名之著錄並存於 indexed_by。\n2026-08-25 宋代G7：本條之 description 非人所撰，是據所繫著錄之引文機械組織而成（撰人、卷數、諸志卷數異同、敘錄要點、存佚），不臆造一字，未覆核原書。\n\n2026-09-06 qa-sweep/song·loss_status 逕補（坑 43 M 類 blank）：description.text 已明云「今存」（「…絕異。此其辨論《尚書》之文也。」今存。本書收入《國立故宮博物院善本舊…」），而 loss_status 未填，今據以補為 extant。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批4_核对报告.md。\n\nL5 哈佛燕京挂接\n\nL5 哈佛燕京补全挂接",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-15",
+  "ai_note": "2026-08-19 同題異撰人專項（撰人名一字之差）：本條與 `1evkq290gxji8` 同題《書疑》、同卷數 9，撰人作「王柏」與「王栢」，僅一字之差（或一名含於另一名）。「王栢」全庫僅 2 見而「王柏」凡 8 見，前者為後者之訛。二者實一書之重出，今併，異名之著錄並存於 indexed_by。\n2026-08-25 宋代G7：本條之 description 非人所撰，是據所繫著錄之引文機械組織而成（撰人、卷數、諸志卷數異同、敘錄要點、存佚），不臆造一字，未覆核原書。\n\n2026-09-06 qa-sweep/song·loss_status 逕補（坑 43 M 類 blank）：description.text 已明云「今存」（「…絕異。此其辨論《尚書》之文也。」今存。本書收入《國立故宮博物院善本舊…」），而 loss_status 未填，今據以補為 extant。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批4_核对报告.md。\n\nL5 哈佛燕京挂接\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
+  "revision": "1.7.0",
+  "revised_at": "2026-12-04",
   "loss_status": "extant",
   "loss_status_evidence": {
     "basis": "今存。絕異。此其辨論《尚書》之文也。」今存。本書收入《國立故宮博物院善本舊"
+  },
+  "resource_groups": {
+    "sdlib-550613020240061": {
+      "label": "煙臺慕湘藏書館藏本：刻本"
+    },
+    "hnlib-1858": {
+      "label": "湖南圖書館藏本：清初抄本"
+    }
   }
 }

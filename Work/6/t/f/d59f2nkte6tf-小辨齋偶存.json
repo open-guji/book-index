@@ -120,6 +120,22 @@
         "harvard_record": "990072331160203941",
         "edition": "China s.n.] Guangxu 12 [1886]"
       }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-1400003285",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/1400003285",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "1400003285",
+        "holder": "山東大學",
+        "edition": "清光绪十二年刻本"
+      }
     }
   ],
   "measures": [
@@ -133,13 +149,18 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhxv3rp5vk 與 11q37u8tytjwg 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhxv3rp5vk 與 11q37u8tytjwg 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
   "description": {
     "text": "顧允成（明）撰。八卷。見著錄於《欽定四庫全書總目》。本書惟《欽定四庫全書總目》一志著錄，別無他證。《欽定四庫全書總目》清乾隆間館臣修——本書之目賴之以存。",
     "sources": [
       "欽定四庫全書總目"
     ]
   },
-  "revision": "1.4.0",
-  "revised_at": "2026-11-16"
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "sdlib-1400003285": {
+      "label": "山東大學藏本：清光绪十二年刻本"
+    }
+  }
 }

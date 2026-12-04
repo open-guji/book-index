@@ -132,6 +132,23 @@
         "edition": "刊 淸",
         "extent": "10册"
       }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-152613020250026",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/152613020250026",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "152613020250026",
+        "holder": "濟寧市兖州區圖書館",
+        "call_number": "省一批",
+        "edition": "清康熙二十九年(1690)刻本"
+      }
     }
   ],
   "measures": [
@@ -149,11 +166,16 @@
       "四庫全書存目叢書"
     ]
   },
-  "ai_note": "從 1evjxo23oma68 合併。原註：本 Work 條目從《四庫全書存目叢書》目錄錄入。 索引中尚有同名異書：1ev3be85ohudc(熊賜履)（不同作者，故新建獨立 Work）。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。",
+  "ai_note": "從 1evjxo23oma68 合併。原註：本 Work 條目從《四庫全書存目叢書》目錄錄入。 索引中尚有同名異書：1ev3be85ohudc(熊賜履)（不同作者，故新建獨立 Work）。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
   "period": "qing",
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.3.0",
-  "revised_at": "2026-11-13"
+  "revision": "1.4.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "sdlib-152613020250026": {
+      "label": "濟寧市兖州區圖書館藏本：清康熙二十九年(1690)刻本"
+    }
+  }
 }

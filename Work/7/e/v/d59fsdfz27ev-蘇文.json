@@ -31,9 +31,9 @@
       "summary": "共 3 個版本：明刻套印本（國家圖書館）；明刻本（北京大學圖書館）；明閔爾容刻三色套印本（遼寧省圖書館、南京圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：bbpuwjz0rbh7bmgz、6ksqnol5c574sziv、bexh8ey4xx7ymoxy",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-09",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：bbpuwjz0rbh7bmgz、6ksqnol5c574sziv、bexh8ey4xx7ymoxy\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -62,6 +62,23 @@
         "year": "明[1368-1644]",
         "note": "本链接为扫描册 第1冊；不代表全书齐备。"
       }
+    },
+    {
+      "id": "hnlib",
+      "group": "hnlib-1874",
+      "group_role": "origin",
+      "name": "湖南圖書館古籍庫",
+      "short_name": "湖南古籍",
+      "url": "https://hnlib.ydzh.net/pancient/index.html#/cDetail?id=1874",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "hnlib_record": "1874",
+        "holder": "湖南圖書館",
+        "call_number": "△433/117",
+        "edition": "明乌程闵尔容刻三色套印本"
+      }
     }
   ],
   "related_works": [
@@ -70,5 +87,10 @@
       "relation": "related",
       "note": "晋升前去重复核（集部复核池）：題名相近，未能確認同書，另立互鏈。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "hnlib-1874": {
+      "label": "湖南圖書館藏本：明乌程闵尔容刻三色套印本"
+    }
+  }
 }

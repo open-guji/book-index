@@ -16,7 +16,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 贈善005178-005193），無同名 Work 故新建。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 贈善005178-005193），無同名 Work 故新建。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
   "measures": [
     {
       "unit": "卷",
@@ -29,8 +29,8 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-15",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -111,6 +111,23 @@
         "call_no": "T 2720 2962",
         "edition": "China 1628"
       }
+    },
+    {
+      "id": "hnlib",
+      "group": "hnlib-1843",
+      "group_role": "origin",
+      "name": "湖南圖書館古籍庫",
+      "short_name": "湖南古籍",
+      "url": "https://hnlib.ydzh.net/pancient/index.html#/cDetail?id=1843",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "hnlib_record": "1843",
+        "holder": "湖南圖書館",
+        "call_number": "△24/65-2",
+        "edition": "明崇禎五年（1632）朱氏刻本"
+      }
     }
   ],
   "related_works": [
@@ -119,5 +136,10 @@
       "relation": "related",
       "note": "史部E另立（anon）：總目記錄「皇明大訓記」（無作者）與既有 Work 題名相同或相近而不可證同書（无作者疑同书（题名同、卷数相符，无作者可证，另立＋related）），判為不同著作（不並）；互為相關。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "hnlib-1843": {
+      "label": "湖南圖書館藏本：明崇禎五年（1632）朱氏刻本"
+    }
+  }
 }
