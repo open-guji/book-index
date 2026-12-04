@@ -16,7 +16,7 @@
       "（所繫實物之版本著錄）"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [ljy-round1: dynasty null→金; 據 author.dynasty 集合補「金」]\n\n2026-08-25 遼金元 L6 desc 補全：本條之 description 非人所撰，是據所繫著錄之引文（或所繫實物之版本著錄）機械組織而成，未覆核原書。\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 10 取自 `measure_info`「十冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\nGUJI-511 E1b二轮：国图数字古籍挂接\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 3 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 A5续 馆藏挂接：按确定档补挂 京大人文研東方 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A5续-全国漢籍東方學デジタル圖書館挂接-20261026.md。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [ljy-round1: dynasty null→金; 據 author.dynasty 集合補「金」]\n\n2026-08-25 遼金元 L6 desc 補全：本條之 description 非人所撰，是據所繫著錄之引文（或所繫實物之版本著錄）機械組織而成，未覆核原書。\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 10 取自 `measure_info`「十冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\nGUJI-511 E1b二轮：国图数字古籍挂接\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 3 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 A5续 馆藏挂接：按确定档补挂 京大人文研東方 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A5续-全国漢籍東方學デジタル圖書館挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
   "measures": [
     {
       "unit": "冊",
@@ -29,8 +29,8 @@
   "period_basis": "據 authors[0].dynasty「金」",
   "dynasty": "金",
   "dynasty_basis": "author_propagation",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-13",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -108,6 +108,23 @@
         "edition": "金韓道昭撰 切韻指南 元劉鑑撰 篇韻貫珠集 明釋眞空撰 正德十年刊本 切韻指南 正德十一年刊",
         "kanseki_record": "data/FA019705/tagged/0060039.dat"
       }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-151613020240004",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/151613020240004",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "151613020240004",
+        "holder": "濰坊市圖書館",
+        "call_number": "0089",
+        "edition": "明成化十年(1474)刻本"
+      }
     }
   ],
   "indexed_by": [
@@ -128,5 +145,10 @@
       "juan_count": "十五卷",
       "note": "前编第7卷；明版經部；档A；全书第225条"
     }
-  ]
+  ],
+  "resource_groups": {
+    "sdlib-151613020240004": {
+      "label": "濰坊市圖書館藏本：明成化十年(1474)刻本"
+    }
+  }
 }

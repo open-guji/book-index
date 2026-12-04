@@ -30,9 +30,9 @@
       "summary": "共 3 個版本：明崇禎間刻本（上海圖書館、國家圖書館、南京圖書館）；清康熙三十年刻本（天津圖書館、北京大學圖書館、國家圖書館）；明崇禎間刻黃象彝印本（南京圖書館、天津圖書館、復旦大學圖書館、北京大學圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：lsfh38ikdc7d7zr6、y3kgdg4bu437sdvr、uqudimatq4z6m6ht\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 C3续 更正：臺灣國圖資源中 1 條為合作館藏本（影像經臺灣國圖平臺發佈），label 與 metadata.holder 改寫實際藏館。",
-  "revision": "1.3.0",
-  "revised_at": "2026-10-26",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：lsfh38ikdc7d7zr6、y3kgdg4bu437sdvr、uqudimatq4z6m6ht\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 C3续 更正：臺灣國圖資源中 1 條為合作館藏本（影像經臺灣國圖平臺發佈），label 與 metadata.holder 改寫實際藏館。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 柏克萊 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（berkeley 适配器），只写确定档。",
+  "revision": "1.4.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -102,6 +102,26 @@
         "year": "清康熙30年[1691]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "berkeley",
+      "group": "berkeley-73456",
+      "group_role": "origin",
+      "name": "加州大學柏克萊分校東亞圖書館 中文善本",
+      "short_name": "柏克萊",
+      "url": "https://digicoll.lib.berkeley.edu/record/73456",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "berkeley_record": "73456",
+        "edition": "[China s.n. 明清, between 1638 and 1691]"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "berkeley-73456": {
+      "label": "加州大學柏克萊分校藏本：[China s.n. 明清, between 1638 and 1691]"
+    }
+  }
 }

@@ -30,9 +30,9 @@
       "summary": "共 6 個版本：清雍正十三年張世緯張世績張世綱刻本（湖北省圖書館、國家圖書館）；清光緒十八年張曉如刻本（山東省圖書館）；明嘉靖二十四年李爾進刻遞修本（國家圖書館）；清順治十四年曾弘周日燦刻本（首都師範大學圖書館、甘肅農業大學圖書館、南開大學圖書館、中山大學圖書館）；明崇禎十一年張起龍刻本（廣東省中山圖書館）；明刻本（國家圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：4uw6nznf1rc2j06g、7ofeieer6co42tis\nE5 第 48 批追加（近名合并·muse 放行（待建簇追加到 A））：新增 4 个 Book，總目分类「集部/別集類/唐五代之屬」，源記錄：rlxrzm7vvvgxx8yh、a2jxletb6zs37my4、mwn6hle2vuct7fbt、18q6ebj7cd75esh7；分类未改。\n\n2026-10-26 A7 馆藏挂接：按确定档补挂 國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md。",
-  "revision": "1.2.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：4uw6nznf1rc2j06g、7ofeieer6co42tis\nE5 第 48 批追加（近名合并·muse 放行（待建簇追加到 A））：新增 4 个 Book，總目分类「集部/別集類/唐五代之屬」，源記錄：rlxrzm7vvvgxx8yh、a2jxletb6zs37my4、mwn6hle2vuct7fbt、18q6ebj7cd75esh7；分类未改。\n\n2026-10-26 A7 馆藏挂接：按确定档补挂 國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 3 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -94,6 +94,66 @@
         "edition": "坿 坿 淸光緒十六年 重刊本 淸光緒十六年",
         "extent": "十二卷"
       }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-1400003152",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/1400003152",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "1400003152",
+        "holder": "山東大學",
+        "edition": "清光绪十六年刻本"
+      }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-1400003157",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/1400003157",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "1400003157",
+        "holder": "山東大學",
+        "edition": "清雍正十二年刻本"
+      }
+    },
+    {
+      "id": "sdlib",
+      "group": "sdlib-550613020240088",
+      "group_role": "origin",
+      "name": "山東省古籍數字資源平台",
+      "short_name": "山東古籍",
+      "url": "https://guji.sdlib.cn/front/#/bookInfo/550613020240088",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "sdlib_record": "550613020240088",
+        "holder": "煙臺慕湘藏書館",
+        "call_number": "3109",
+        "edition": "清雍正十三年(1735)張世緯、張世績、張世綱刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "sdlib-1400003152": {
+      "label": "山東大學藏本：清光绪十六年刻本"
+    },
+    "sdlib-1400003157": {
+      "label": "山東大學藏本：清雍正十二年刻本"
+    },
+    "sdlib-550613020240088": {
+      "label": "煙臺慕湘藏書館藏本：清雍正十三年(1735)張世緯、張世績、張世綱刻本"
+    }
+  }
 }

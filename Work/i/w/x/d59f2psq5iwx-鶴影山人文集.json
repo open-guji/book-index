@@ -16,7 +16,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 購善000991-000994）。阶段 5 兜底建立。\n\n2026-08-24 J11 版本著錄語補其體類（坑 #17）：本條原 description 只是版本著錄語，而 indexed_by 空（其所出之館藏／影印叢編目錄不入志書之列），無著錄可撮。今所補者三事，皆不出本條已有之資料：撰人與其代（取 authors）、卷冊之數（取 measure_info），與**從題名之形所推之體類**。**體類之說是「此體之書通例如此」，非「本書目次如此」**——未讀其書而斷其目次即是臆造，故措辭用「……之屬，其體例分……」。原版本著錄語留其後不動。**未覆核原書**。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 購善000991-000994）。阶段 5 兜底建立。\n\n2026-08-24 J11 版本著錄語補其體類（坑 #17）：本條原 description 只是版本著錄語，而 indexed_by 空（其所出之館藏／影印叢編目錄不入志書之列），無著錄可撮。今所補者三事，皆不出本條已有之資料：撰人與其代（取 authors）、卷冊之數（取 measure_info），與**從題名之形所推之體類**。**體類之說是「此體之書通例如此」，非「本書目次如此」**——未讀其書而斷其目次即是臆造，故措辭用「……之屬，其體例分……」。原版本著錄語留其後不動。**未覆核原書**。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
   "measures": [
     {
       "unit": "卷",
@@ -25,13 +25,37 @@
   ],
   "measure_info": "四卷",
   "id": "d59f2psq5iwx",
-  "revision": "1.0.0",
-  "revised_at": "2026-08-25",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "related_works": [
     {
       "id": "d59fyf9407b4",
       "relation": "related",
       "note": "晋升前去重复核（集部）：与正式库该条題名／作者相近，未能確認同書，另立互鏈。"
     }
-  ]
+  ],
+  "resources": [
+    {
+      "id": "hnlib",
+      "group": "hnlib-1880",
+      "group_role": "origin",
+      "name": "湖南圖書館古籍庫",
+      "short_name": "湖南古籍",
+      "url": "https://hnlib.ydzh.net/pancient/index.html#/cDetail?id=1880",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "hnlib_record": "1880",
+        "holder": "湖南圖書館",
+        "call_number": "437/1514",
+        "edition": "清抄本"
+      }
+    }
+  ],
+  "resource_groups": {
+    "hnlib-1880": {
+      "label": "湖南圖書館藏本：清抄本"
+    }
+  }
 }
