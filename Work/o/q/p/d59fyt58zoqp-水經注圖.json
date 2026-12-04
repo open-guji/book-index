@@ -30,9 +30,9 @@
       "summary": "共 1 個版本：清光緒三十一年楊氏觀海堂刻朱墨印本（浙江圖書館、天津圖書館、國家圖書館、上海圖書館、南京圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：y7c2gqfl7ulppytb\nE6 第 406 批新建（hold 清零：史部E判定表 J-yiyi-另立-08.tsv；原 hold 原因：auto-split:存疑未并（tier=存疑，按新档建，无候选））\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批3_核对报告.md。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
-  "revision": "1.4.0",
-  "revised_at": "2026-12-03",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：y7c2gqfl7ulppytb\nE6 第 406 批新建（hold 清零：史部E判定表 J-yiyi-另立-08.tsv；原 hold 原因：auto-split:存疑未并（tier=存疑，按新档建，无候选））\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批3_核对报告.md。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -124,11 +124,30 @@
         "call_no": "3037 7988.42",
         "edition": "China 1905"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1000487",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1000487&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1000487",
+        "holder": "国家图书馆",
+        "edition": "刻本 朱墨套印"
+      }
     }
   ],
   "resource_groups": {
     "harvard-990054992080203941": {
       "label": "哈佛燕京藏本（書目）：China 1905"
+    },
+    "gujinlc-1000487": {
+      "label": "国家图书馆藏本：刻本 朱墨套印"
     }
   }
 }

@@ -37,7 +37,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 A7 馆藏挂接：按确定档补挂 國圖 2 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-26 A7 馆藏挂接：按确定档补挂 國圖 2 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "measures": [
     {
       "unit": "卷",
@@ -160,14 +160,30 @@
         "edition": "",
         "series": "知不足齋叢書 第十九集"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015597",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015597&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015597",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-14",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "contained_in": [
     {
       "id": "8rld0ts2thj4",
@@ -180,5 +196,10 @@
       "relation": "related",
       "note": "史部E另立（anon）：總目記錄「世善堂藏書目錄」（無作者）與既有 Work 題名相同或相近而不可證同書（无作者疑同书（题名同、卷数相符，无作者可证，另立＋related）），判為不同著作（不並）；互為相關。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015597": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

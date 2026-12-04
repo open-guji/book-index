@@ -69,8 +69,8 @@
       "經義考"
     ]
   },
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rhgm2zxp31zkjxw5\nauto-split:存疑未并\nE6 第 525 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 A11-去重方案3a 併條（rule=去重方案部分3a-2：同题同首位责任者 B 档逐组复核并）：併 d59f2gk61af5《春秋集傳》 入本條。同题同首位责任者：《春秋集傳》楊時秀(明,30卷,1版本)／《春秋集傳》楊時秀(元,30卷,0版本)；B 档逐组复核判同一作品：楊時秀春秋集傳三十卷，明清/元朝代屬著錄分歧；flags=dyn_gap1\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.4.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rhgm2zxp31zkjxw5\nauto-split:存疑未并\nE6 第 525 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 A11-去重方案3a 併條（rule=去重方案部分3a-2：同题同首位责任者 B 档逐组复核并）：併 d59f2gk61af5《春秋集傳》 入本條。同题同首位责任者：《春秋集傳》楊時秀(明,30卷,1版本)／《春秋集傳》楊時秀(元,30卷,0版本)；B 档逐组复核判同一作品：楊時秀春秋集傳三十卷，明清/元朝代屬著錄分歧；flags=dyn_gap1\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -116,6 +116,22 @@
         "holder": "山東省圖書館",
         "edition": "明嘉靖二十六年(1547)汪秋卿刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1011955",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1011955&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1011955",
+        "holder": "雲南省圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "measures": [
@@ -128,6 +144,9 @@
   "resource_groups": {
     "sdlib-150013020250066": {
       "label": "山東省圖書館藏本：明嘉靖二十六年(1547)汪秋卿刻本"
+    },
+    "gujinlc-1011955": {
+      "label": "雲南省圖書館藏本：刻本"
     }
   }
 }

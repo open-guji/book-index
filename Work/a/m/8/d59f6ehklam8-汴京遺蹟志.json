@@ -39,12 +39,12 @@
   "measure_info": "二十四卷",
   "period_upper": "qing",
   "period_upper_basis": "catalog_bound：唯一著錄源《千頃堂書目》成書於清初（黃虞稷 1629-1691），故不晚於 qing；書內小注無朝代線索，period 留 null 不猜",
-  "ai_note": "同名異書：庫內已有同題「汴京遺蹟志」而撰人各異（李濂(明)），本條撰人「李濓」與之不合，依《千頃堂書目》著錄逕行新建。\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。",
+  "ai_note": "同名異書：庫內已有同題「汴京遺蹟志」而撰人各異（李濂(明)），本條撰人「李濓」與之不合，依《千頃堂書目》著錄逕行新建。\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "id": "d59f6ehklam8",
   "period": "ming",
   "period_basis": "撰人朝代闕，據其 Entity hixhd2h9bhrj「李濂」dynasty「明」period ming（其 dynasty 出處：未記）（A11 2026-11-02 補）",
-  "revision": "1.2.0",
-  "revised_at": "2026-11-02",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "commons",
@@ -74,6 +74,27 @@
         "nlc_fid": "312001077483",
         "edition": ""
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1000525",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1000525&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1000525",
+        "holder": "国家图书馆",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1000525": {
+      "label": "国家图书馆藏本：刻本"
+    }
+  }
 }

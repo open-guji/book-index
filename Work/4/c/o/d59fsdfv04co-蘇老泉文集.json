@@ -31,8 +31,8 @@
       "summary": "共 3 個版本：明刻本（北京大學圖書館）；明淩濛初刻朱墨套印本（國家圖書館、北京大學圖書館、湖北省圖書館、南京圖書館、山東省圖書館、遼寧省圖書館、上海圖書館）；明刻本（國家圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：pnat2ir5bj7mh5ll、e75gef4aam6l1vq2、rljyiy7gf627mis8\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.3.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：pnat2ir5bj7mh5ll、e75gef4aam6l1vq2、rljyiy7gf627mis8\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.4.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -92,11 +92,49 @@
         "holder": "山東省圖書館",
         "edition": "明淩蒙初其他"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1012181",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1012181&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1012181",
+        "holder": "湖北省圖書館",
+        "edition": "刻本-套印本-朱墨套印本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1402025",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1402025&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1402025",
+        "holder": "山東省圖書館",
+        "edition": "刻本-套印本-朱墨套印本"
+      }
     }
   ],
   "resource_groups": {
     "sdlib-150013020250103": {
       "label": "山東省圖書館藏本：明淩蒙初其他"
+    },
+    "gujinlc-1012181": {
+      "label": "湖北省圖書館藏本：刻本-套印本-朱墨套印本"
+    },
+    "gujinlc-1402025": {
+      "label": "山東省圖書館藏本：刻本-套印本-朱墨套印本"
     }
   }
 }

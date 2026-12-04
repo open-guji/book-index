@@ -29,9 +29,9 @@
       "summary": "共 4 個版本：清光緒二十四年京都官書局鉛印本（國家圖書館）；清京師同文館刻本（南京圖書館、國家圖書館）；清光緒二十一年杭州竹簡齋石印本（遼寧省圖書館）；清光緒十五年京師同文館刻本（上海圖書館、國家圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：hnbivyeq2em7dn22、tcf0klz8evgtkggk、qyquwzsbjy52owkm、o7z2whpdxd46i74d\n主責任者「丁韙良」朝代在各版本／contMap 與題名行之間不一致，未寫 dynasty／period\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条、國書 3 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批4_核对报告.md。",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：hnbivyeq2em7dn22、tcf0klz8evgtkggk、qyquwzsbjy52owkm、o7z2whpdxd46i74d\n主責任者「丁韙良」朝代在各版本／contMap 與題名行之間不一致，未寫 dynasty／period\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条、國書 3 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 2 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批4_核对报告.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -205,6 +205,46 @@
         "edition": "淸同治7(1868)刊"
       },
       "details": "KORCIS 書目著錄，該館藏有此書，無原文影像；url 為 Open API 詳情（XML，非人讀頁）"
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015656",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015656&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015656",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015657",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015657&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015657",
+        "holder": "國家圖書館",
+        "edition": "影印本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015656": {
+      "label": "國家圖書館藏本：刻本"
+    },
+    "gujinlc-1015657": {
+      "label": "國家圖書館藏本：影印本"
+    }
+  }
 }

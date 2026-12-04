@@ -61,9 +61,9 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-27 A11-去重同姓异名余 併條（rule=去重第二轮细拆单元 新-同姓异名余（3b-0 口径）：题名相同、首位责任者同姓异名而判为同一人（名／字／號异写、形近讹字、署名残缺）或著录同列，B 档并）：併 d59f6elu61vp《瓊臺類稿》 入本條。署名异写同书：《瓊臺類稿》丘浚／丘濬：丘浚／丘濬异写",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-27",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-27 A11-去重同姓异名余 併條（rule=去重第二轮细拆单元 新-同姓异名余（3b-0 口径）：题名相同、首位责任者同姓异名而判为同一人（名／字／號异写、形近讹字、署名残缺）或著录同列，B 档并）：併 d59f6elu61vp《瓊臺類稿》 入本條。署名异写同书：《瓊臺類稿》丘浚／丘濬：丘浚／丘濬异写\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -101,6 +101,27 @@
         "iiif_manifest": "https://www.digital.archives.go.jp/api/iiif/3671771/manifest.json",
         "extent": "14冊"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013688",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013688&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013688",
+        "holder": "河南省图书馆",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1013688": {
+      "label": "河南省图书馆藏本：刻本"
+    }
+  }
 }

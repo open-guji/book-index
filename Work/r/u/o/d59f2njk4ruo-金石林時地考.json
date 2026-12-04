@@ -187,6 +187,22 @@
         "edition": "",
         "extent": "二卷"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015296",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015296&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015296",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "measures": [
@@ -200,7 +216,7 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhwdd2ucjk 與 11q37qb0gf3ls 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\nC1b 迁移遗留，按总目改正\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-27 A11-去重新-待並條 併條（rule=去重新-待並條：史部E存疑另立留下的待並條链接逐条复核，同一责任者＋题名异写／省称＋卷数相合者并（B 档，子 agent 初判＋本串复核＋独立抽检））：併 d59fy3t172td《寒山堂金石林時地考》 入本條。待並條逐条定论同书：《金石林時地考》趙均／《寒山堂金石林時地考》趙均；同作者趙均同entity，寒山堂金石林時地考即金石林時地考加堂號，均二卷含四庫本",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhwdd2ucjk 與 11q37qb0gf3ls 同指文淵閣寫本一實物，今併於後者。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\nC1b 迁移遗留，按总目改正\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-27 A11-去重新-待並條 併條（rule=去重新-待並條：史部E存疑另立留下的待並條链接逐条复核，同一责任者＋题名异写／省称＋卷数相合者并（B 档，子 agent 初判＋本串复核＋独立抽检））：併 d59fy3t172td《寒山堂金石林時地考》 入本條。待並條逐条定论同书：《金石林時地考》趙均／《寒山堂金石林時地考》趙均；同作者趙均同entity，寒山堂金石林時地考即金石林時地考加堂號，均二卷含四庫本\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "description": {
     "text": "趙均（明）撰。二卷。見著錄於《欽定四庫全書總目》。",
     "sources": [
@@ -208,9 +224,14 @@
       "中國古籍總目"
     ]
   },
-  "revision": "1.5.0",
-  "revised_at": "2026-11-13",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
   "additional_titles": [
     "寒山堂金石林時地考"
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015296": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

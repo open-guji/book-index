@@ -30,9 +30,9 @@
       "summary": "共 4 個版本：清光緒三十一年日本東京鉛印本（湖北省圖書館）；清光緒三十年刻本（南京圖書館、甘肅省圖書館）；清宣統三年石印本（南京圖書館）；民國間鉛印本（國家圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：1ohwtfi4fstmht1q、txpsnnqtnyiqz40u、2mqvtjeczpxnxd6x、3djlcwvfuv30f422\nE6 第 310 批新建（hold 清零：G527-M-new；原 hold 原因：-）\n\n国图數字古籍重配挂接",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-23",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：1ohwtfi4fstmht1q、txpsnnqtnyiqz40u、2mqvtjeczpxnxd6x、3djlcwvfuv30f422\nE6 第 310 批新建（hold 清零：G527-M-new；原 hold 原因：-）\n\n国图數字古籍重配挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -59,6 +59,46 @@
         "nlc_fid": "312002098616",
         "edition": "清宣統3年[1911]"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015074",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015074&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015074",
+        "holder": "國家圖書館",
+        "edition": "石印本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015120",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015120&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015120",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015074": {
+      "label": "國家圖書館藏本：石印本"
+    },
+    "gujinlc-1015120": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

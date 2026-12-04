@@ -98,9 +98,9 @@
   "period_upper_basis": "catalog_bound：所繫諸志中最緊者為《隋書經籍志》（唐長孫無忌等，成於顯慶元年（656）），故不晚於 sui-tang",
   "period": "sui-tang",
   "period_basis": "據 authors[0].dynasty「唐」",
-  "ai_note": "2026-08-22 B3 併池（異志・卷數異或缺）：1evjy4t1knu9s 併入本條。二者同題而分見二志，其一省撰人。跨志之卷數本多歧（各志所據之本不同），故卷數異於此不作二書之證；已驗二者時代不相斥、著錄語所題之書名一致、非連書涵蓋數書。\n\n2026-08-25 無斷代批次合併（plan_0.json 判、主進程執行）：《春秋公羊疏》：崇文總目解題自云「或云徐彦撰」，公羊疏唯徐彥一家，與 production 條同（跨庫併：源在 draft，目標在 production；依坑21 不補 promotions 映射——目標非自該源升格而來。）\n\n2026-08-25 補 `merged_from`：`1evr5e3mfaxxm` 併入本條之際，merge_ib 未寫此欄（已記於 known-issues），今補——不補則來歷失載，且 E07 見同題二 id 而不知其為併。\n\n2026-11-13 L0 併條（rule=L0 第九轮 敦煌等去「殘」改名後同題 Work：同書同撰人（或撰人異寫）、改名前題名帶「殘」只是所據本存缺）：併 d59fxw15p5aa《春秋公羊疏》 入本條。春秋公羊疏：同為唐徐彥撰",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-13",
+  "ai_note": "2026-08-22 B3 併池（異志・卷數異或缺）：1evjy4t1knu9s 併入本條。二者同題而分見二志，其一省撰人。跨志之卷數本多歧（各志所據之本不同），故卷數異於此不作二書之證；已驗二者時代不相斥、著錄語所題之書名一致、非連書涵蓋數書。\n\n2026-08-25 無斷代批次合併（plan_0.json 判、主進程執行）：《春秋公羊疏》：崇文總目解題自云「或云徐彦撰」，公羊疏唯徐彥一家，與 production 條同（跨庫併：源在 draft，目標在 production；依坑21 不補 promotions 映射——目標非自該源升格而來。）\n\n2026-08-25 補 `merged_from`：`1evr5e3mfaxxm` 併入本條之際，merge_ib 未寫此欄（已記於 known-issues），今補——不補則來歷失載，且 E07 見同題二 id 而不知其為併。\n\n2026-11-13 L0 併條（rule=L0 第九轮 敦煌等去「殘」改名後同題 Work：同書同撰人（或撰人異寫）、改名前題名帶「殘」只是所據本存缺）：併 d59fxw15p5aa《春秋公羊疏》 入本條。春秋公羊疏：同為唐徐彥撰\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "additional_titles": [
     "春秋公羊䟽",
     "春秋公羊疏殘"
@@ -126,8 +126,29 @@
         "nlc_fid": "412004000077",
         "edition": "宋[960-1279]@@@元[1271-1368]重修"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1011088",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1011088&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1011088",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "dynasty": "唐",
-  "dynasty_basis": "author_propagation"
+  "dynasty_basis": "author_propagation",
+  "resource_groups": {
+    "gujinlc-1011088": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

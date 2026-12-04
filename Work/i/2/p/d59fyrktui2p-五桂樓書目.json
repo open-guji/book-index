@@ -38,8 +38,8 @@
       "page": "510"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：y7olwkisshboi2de、dh7pwjy8ky5wulaj\nE6 第 422 批新建（hold 清零：M-new；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）近似題名經兩輪獨立複核確為同書異寫（卷數、撰人、朝代、部類不矛盾），補 indexed_by（匹配檔 A6；書名未帶作者，以朝代、卷數、部類複核）。",
-  "revision": "1.4.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：y7olwkisshboi2de、dh7pwjy8ky5wulaj\nE6 第 422 批新建（hold 清零：M-new；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）近似題名經兩輪獨立複核確為同書異寫（卷數、撰人、朝代、部類不矛盾），補 indexed_by（匹配檔 A6；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -83,11 +83,30 @@
         "call_no": "9628 1144",
         "edition": "China 1895"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015581",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015581&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015581",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "harvard-990074483270203941": {
       "label": "哈佛燕京藏本：China 1895"
+    },
+    "gujinlc-1015581": {
+      "label": "國家圖書館藏本：刻本"
     }
   }
 }
