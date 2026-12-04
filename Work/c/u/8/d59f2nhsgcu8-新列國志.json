@@ -51,9 +51,9 @@
   "period_upper_basis": "catalog_bound：《中國通俗小說書目》明清講史部自標所收之代，故不晚於 qing",
   "dynasty": "明",
   "dynasty_basis": "據 authors[0].dynasty「明」（entity propagation，J21 S5 收尾）",
-  "ai_note": "2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j967avzkq2w0`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-10-07 F7 併條（rule=版本條改建Book）：併 d59f2nhpbzsw《蔡元放評定本東周列國志》 入本條。孫目版本條，已於草稿庫改建為 Book\n\n2026-10-07 F7 併條（rule=重出）：併 d59f2n5ayio0《東周列國全志》 入本條。版本題名另立之 Work\n\n2026-10-16 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\nL5 kyu作者不合行挂接（用户定）\n\nL5 哈佛燕京挂接",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-15",
+  "ai_note": "2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j967avzkq2w0`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-10-07 F7 併條（rule=版本條改建Book）：併 d59f2nhpbzsw《蔡元放評定本東周列國志》 入本條。孫目版本條，已於草稿庫改建為 Book\n\n2026-10-07 F7 併條（rule=重出）：併 d59f2n5ayio0《東周列國全志》 入本條。版本題名另立之 Work\n\n2026-10-16 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\nL5 kyu作者不合行挂接（用户定）\n\nL5 哈佛燕京挂接\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -127,11 +127,34 @@
         "call_no": "FC-M1768",
         "edition": "China 1662"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585825774530562",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585825774530562",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585825774530562",
+        "edition": "清抄本",
+        "call_number": "4487",
+        "census_no": "620000-1101-0023883"
+      }
     }
   ],
   "additional_titles": [
     "蔡元放評定本東周列國志",
     "東周列國志",
     "東周列國全志"
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585825774530562": {
+      "label": "甘肅省圖書館藏本（書目）：清抄本"
+    }
+  }
 }

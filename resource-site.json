@@ -471,13 +471,13 @@
       "id": "gslib",
       "name": "甘肅省圖書館古籍數字資源發布平台",
       "type": "collection",
-      "description": "甘肅省圖書館古籍數字資源發布平台（zszy.gslib.com.cn）：館藏古籍 126 種與西北地方古籍善本 188 種的書目與影像，另有秦腔劇本 466 種（20 世紀抄本，未收）",
+      "description": "甘肅省圖書館古籍數字資源發布平台（zszy.gslib.com.cn）：館藏古籍 126 種與西北地方古籍善本 188 種的書目與影像，另有秦腔劇本 466 種（20 世紀抄本，未收）；另有古籍普查著錄 22,007 條（書目，無影像）",
       "url": "https://zszy.gslib.com.cn/ancient",
-      "total": 314,
-      "imported": 143,
+      "total": 22321,
+      "imported": 6250,
       "status": "in_progress",
       "priority": 33,
-      "notes": "2026-11-13 重新統計：Work 層 143 項，Book 層 0 項，Collection 層 0 項；imported＝三層資源項合計（不含已併條目）。2026-11-13 R4：全量抓取 314 條古籍書目（僅書目元數據與詳情頁鏈接，未下載影像，限速≥3 秒），題名全等＋著者唯一相合等 R3 口徑匹配，經獨立複核後補掛 143 項（types=image，詳情頁影像對雲端可開，抽驗 5 種子庫均 206）；其餘（異書同題、缺著者題名不夠獨特、庫內無同題）待人核或另建。不收秦腔劇本。"
+      "notes": "2026-11-13 重新統計：Work 層 143 項，Book 層 0 項，Collection 層 0 項；imported＝三層資源項合計（不含已併條目）。2026-11-13 R4：全量抓取 314 條古籍書目（僅書目元數據與詳情頁鏈接，未下載影像，限速≥3 秒），題名全等＋著者唯一相合等 R3 口徑匹配，經獨立複核後補掛 143 項（types=image，詳情頁影像對雲端可開，抽驗 5 種子庫均 206）；其餘（異書同題、缺著者題名不夠獨特、庫內無同題）待人核或另建。不收秦腔劇本。 2026-12-04：抓取古籍普查著錄公開接口 /api/v1/library/ancientBooksCensus/list 共 22,007 條（原始存 book_index_json library_data/gslib-census，解析存 library_data/gslib_census），匹配引擎確定檔 8,381 條（不含 R7 排除）、涉 3,842 個 Work，Work 層補掛書目頁 6,107 項（types=catalog，每 Work 至多 3 條）；存疑不寫。詳情頁 /toCensusBook/<id>。"
     },
     {
       "id": "zinbun-takuhon",

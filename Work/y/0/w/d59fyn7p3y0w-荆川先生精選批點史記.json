@@ -30,8 +30,8 @@
       "summary": "共 5 個版本：明刻本（重慶市圖書館）；明刻本（國家圖書館、南京圖書館）；明萬曆間刻本（山東省圖書館、上海圖書館、南京圖書館）；明萬曆十二年毛在等刻本（國家圖書館）；明萬曆五年童子山刻本（上海圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ioiv86k1vocxd7bl、zvouhkasv5s4hwir、7x6coc00z32dcjnm、yui0co1r55bxlwea、nwululusvm1r0idn\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 440 批新建（hold 清零：串3余量；原 hold 原因：hold）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
-  "revision": "1.5.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ioiv86k1vocxd7bl、zvouhkasv5s4hwir、7x6coc00z32dcjnm、yui0co1r55bxlwea、nwululusvm1r0idn\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 440 批新建（hold 清零：串3余量；原 hold 原因：hold）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "revision": "1.6.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -114,6 +114,24 @@
         "holder": "威海市文登區圖書館（館藏）山東省圖書館（掃描）",
         "edition": "刻本"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585734414200833",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585734414200833",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585734414200833",
+        "edition": "明嘉靖刻本",
+        "call_number": "40",
+        "census_no": "620000-1101-0000181"
+      }
     }
   ],
   "resource_groups": {
@@ -122,6 +140,9 @@
     },
     "gujinlc-1398286": {
       "label": "威海市文登區圖書館（館藏）山東省圖書館（掃描）藏本：刻本"
+    },
+    "gslib-1951585734414200833": {
+      "label": "甘肅省圖書館藏本（書目）：明嘉靖刻本"
     }
   }
 }

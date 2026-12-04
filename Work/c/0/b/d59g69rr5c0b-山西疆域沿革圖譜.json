@@ -13,8 +13,8 @@
   ],
   "dynasty": "清",
   "dynasty_basis": "author_propagation：據 authors[0].dynasty「清」",
-  "ai_note": "2026-11-02 A11 國圖疑挂錯複核新建：抽檢發現國圖數字古籍此條原挂之 Work（d59f2n5tzzsw）與國圖著錄不合；庫中同題 Work 亦無纂修者「曾國荃」與之相合者。據國圖詳情頁（http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072770）著錄：責任者「曾國荃」，另立 Work。纂修者未連 Entity（待實體組補挂）；地名前綴據國圖出版者。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
-  "revision": "1.1.0",
+  "ai_note": "2026-11-02 A11 國圖疑挂錯複核新建：抽檢發現國圖數字古籍此條原挂之 Work（d59f2n5tzzsw）與國圖著錄不合；庫中同題 Work 亦無纂修者「曾國荃」與之相合者。據國圖詳情頁（http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072770）著錄：責任者「曾國荃」，另立 Work。纂修者未連 Entity（待實體組補挂）；地名前綴據國圖出版者。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -47,11 +47,32 @@
         "holder": "國家圖書館",
         "edition": "刻本"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585796720586753",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585796720586753",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585796720586753",
+        "edition": "清光緒朱墨套印本",
+        "call_number": "671.14/78.03",
+        "census_no": "620000-1101-0016043"
+      }
     }
   ],
   "resource_groups": {
     "gujinlc-1014629": {
       "label": "國家圖書館藏本：刻本"
+    },
+    "gslib-1951585796720586753": {
+      "label": "甘肅省圖書館藏本（書目）：清光緒朱墨套印本"
     }
   }
 }

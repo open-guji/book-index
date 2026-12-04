@@ -44,8 +44,8 @@
       "section": "别集類"
     }
   ],
-  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：bf22vk7d7atnncvd\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n目录录入P11-A 跨批同题同作者並條（Sabine/Sylvie 审，卷数相容）（源 Work 1exoprz38e0w6 已並入）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批3_核对报告.md。\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
-  "revision": "1.5.0",
+  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：bf22vk7d7atnncvd\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n目录录入P11-A 跨批同题同作者並條（Sabine/Sylvie 审，卷数相容）（源 Work 1exoprz38e0w6 已並入）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批3_核对报告.md。\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "revision": "1.6.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -137,11 +137,32 @@
           "description": "卷下"
         }
       ]
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585807361536001",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585807361536001",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585807361536001",
+        "edition": "清康熙刻本",
+        "call_number": "3893",
+        "census_no": "620000-1101-0018835"
+      }
     }
   ],
   "resource_groups": {
     "sdlib-550613020250024": {
       "label": "慕湘藏書館藏本：清康熙三十四年(1695)汪立名刻本"
+    },
+    "gslib-1951585807361536001": {
+      "label": "甘肅省圖書館藏本（書目）：清康熙刻本"
     }
   }
 }
