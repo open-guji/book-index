@@ -17,7 +17,7 @@ for wid,text,note,srcs in B:
     miss=[s for s in srcs if s not in have]
     if miss: print('SRC DROP',wid,d['title'],miss); srcs=[x for x in srcs if x in have]
     old=(d.get('description') or {}).get('text','').strip()
-    if old and len(old)>=30: print('HAS DESC',wid,d['title']); bad+=1; continue   # 僅覆蓋<30字之占位語
+    if old and len(old)>=int(os.environ.get('SG_MAXOLD','30')): print('HAS DESC',wid,d['title']); bad+=1; continue   # 預設僅覆蓋<30字之占位語；批3 以 SG_MAXOLD=60 覆蓋過簡者
     if not (60<=len(text)<=350): print('LEN',wid,d['title'],len(text))
     if apply:
         new={}
