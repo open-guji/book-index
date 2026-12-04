@@ -1,0 +1,10 @@
+# 清·經史 第二輪（作者）：B 作者考證、C 作者 Entity 補充
+
+2026-12-04 起，「精整二輪·清·經史·作者」線。範圍只含任務書 B、C（A 作品去重、D 版本考證由「精整·清·經史」線做）。
+分母：period=qing、非 article、indexed_by 任一條 section 以經部／史部開頭的 Work，共 47,656 條；其作者位 52,590 個，涉人物 Entity 35,735 個，無 entity_id 的作者位 1,411 個。
+
+## C-1 無實體作者位補挂（plan_attach.py → apply_attach.py）
+口徑沿用 WP-9 書籍層「同名唯一」：作者位原名＝全庫人物 Entity primary_name 恰一人（非墓碑、只認 primary_name 不認別名），作者位 dynasty 與 Entity 朝代相容；
+Entity 有實錄 death<1600 而作者位屬清系的剔除；機構名、佚名剔除；作者位 dynasty 與本條 author_info 所載不符者（如《[順治]潁上縣志》徐必達）不挂，列入 attach-hold-非清位.tsv。
+結果：挂 343 個作者位（attach-plan.tsv 逐條附 Work、作者位、Entity 朝代／生卒／CBDB、author_info）；每條 Work bump 小版本、ai_note 記一筆。
+未挂：無同名人物約 508 位次（多為鄉土志修纂者，須按 U5 口徑另行新建）、同名多人約 161、同名而朝代不容約 125。
