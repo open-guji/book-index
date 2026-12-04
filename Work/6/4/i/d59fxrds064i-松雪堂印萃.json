@@ -30,9 +30,9 @@
       "summary": "共 1 個版本：清乾隆五十年鈐印本（湖北省圖書館、四川省圖書館、北京師範大學圖書館、西泠印社、長春市圖書館、哈爾濱市圖書館、上海圖書館、國家圖書館、湖南省博物館、北京大學圖書館、貴州省博物館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nmy5bfjfwsqubnhc\n責任者 role 異常未寫入：郭啓翼篆刻\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n2026-10-17 回修（Sylvie 抽检）：責任者「郭啓翼篆刻」原被誤切為 name=郭啓翼篆／role=刻，已整體還原為 name=郭啓翼／role=篆刻\n\nL5 哈佛燕京挂接",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-15",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nmy5bfjfwsqubnhc\n責任者 role 異常未寫入：郭啓翼篆刻\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n2026-10-17 回修（Sylvie 抽检）：責任者「郭啓翼篆刻」原被誤切為 name=郭啓翼篆／role=刻，已整體還原為 name=郭啓翼／role=篆刻\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "harvard",
@@ -47,6 +47,27 @@
         "call_no": "T 6417 0237",
         "edition": "No place, unknown, or undetermined 1785"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013475",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013475&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013475",
+        "holder": "莞城圖書館",
+        "edition": "钤印本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1013475": {
+      "label": "莞城圖書館藏本：钤印本"
+    }
+  }
 }

@@ -36,7 +36,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-12-04 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）近似題名經兩輪獨立複核確為同書異寫（卷數、撰人、朝代、部類不矛盾），補 indexed_by（匹配檔 A6；書名未帶作者，以朝代、卷數、部類複核）。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-12-04 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）近似題名經兩輪獨立複核確為同書異寫（卷數、撰人、朝代、部類不矛盾），補 indexed_by（匹配檔 A6；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "measures": [
     {
       "unit": "卷",
@@ -64,12 +64,33 @@
       ],
       "id": "commons",
       "url": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E4%BB%B2%E6%99%AF%E5%82%B7%E5%AF%92%E8%AB%96%E8%B2%AB%E7%8F%A0%E9%9B%86%28%E4%B8%80%29.djvu"
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1401046",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1401046&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1401046",
+        "holder": "吳江區圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "period": "qing",
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.1.0",
-  "revised_at": "2026-12-04"
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "gujinlc-1401046": {
+      "label": "吳江區圖書館藏本：刻本"
+    }
+  }
 }

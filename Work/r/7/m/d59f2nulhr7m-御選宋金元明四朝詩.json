@@ -82,9 +82,25 @@
         "harvard_record": "990080612190203941",
         "edition": "China 1709"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013979",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013979&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013979",
+        "holder": "天津圖書館",
+        "edition": "刻本"
+      }
     }
   ],
-  "ai_note": "從 1ev3d5r4oaeio 合併。原註：作者 \"清張豫章等奉敕編\" 補自《國立故宮博物院善本舊籍》目錄。\n\n2026-08-20 磁鐵拆解專項（全域，卷數定其一）：整理本原以本 work 之 id 兼繫下列 1 節，各以卷數定其主，今各歸之：《《御定四朝詩》•三百一十二卷》→《御定四朝詩》`1ev3beniec9a8`。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 lane-B 併條（rule=A）：併 d59f2q7lhi4g《御定四朝詩》 入本條。GUJI-405 题名变体(Selene/Sabine)\n\n2026-10-15 GUJI-405（Selene 復核、Sabine 認可，Elias 執行）：校 juan_count 12→312（與 description「三百一十二卷」及《欽定四庫全書總目》著錄相合；12 乃 312 之截斷）；併入同書題名變體《御定四朝詩》d59f2q7lhi4g；摛藻堂薈要本之御選元詩、御選明詩另立 Work（d59fwdlbx6v4、d59fwdlbx6v5），御選宋詩歸 d59f2n1osk5c。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。",
+  "ai_note": "從 1ev3d5r4oaeio 合併。原註：作者 \"清張豫章等奉敕編\" 補自《國立故宮博物院善本舊籍》目錄。\n\n2026-08-20 磁鐵拆解專項（全域，卷數定其一）：整理本原以本 work 之 id 兼繫下列 1 節，各以卷數定其主，今各歸之：《《御定四朝詩》•三百一十二卷》→《御定四朝詩》`1ev3beniec9a8`。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 lane-B 併條（rule=A）：併 d59f2q7lhi4g《御定四朝詩》 入本條。GUJI-405 题名变体(Selene/Sabine)\n\n2026-10-15 GUJI-405（Selene 復核、Sabine 認可，Elias 執行）：校 juan_count 12→312（與 description「三百一十二卷」及《欽定四庫全書總目》著錄相合；12 乃 312 之截斷）；併入同書題名變體《御定四朝詩》d59f2q7lhi4g；摛藻堂薈要本之御選元詩、御選明詩另立 Work（d59fwdlbx6v4、d59fwdlbx6v5），御選宋詩歸 d59f2n1osk5c。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "period": "qing",
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
@@ -97,11 +113,16 @@
       "欽定四庫全書總目"
     ]
   },
-  "revision": "1.1.0",
-  "revised_at": "2026-11-16",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "period_upper": "qing",
   "period_upper_basis": "catalog_bound：所繫諸志中最緊者為《欽定四庫全書總目》（清紀昀等（1782）），故不晚於 qing",
   "additional_titles": [
     "御定四朝詩"
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1013979": {
+      "label": "天津圖書館藏本：刻本"
+    }
+  }
 }

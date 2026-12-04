@@ -30,8 +30,8 @@
       "summary": "共 1 個版本：明隆慶五年張大忠刻藍印本（吉林省圖書館、湖南省圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：kqwuieexzzz2owdw\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
-  "revision": "1.1.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：kqwuieexzzz2owdw\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -50,11 +50,30 @@
         "call_number": "△261/19",
         "edition": "明隆慶五年（1571）張大忠刻藍印本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1047722",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1047722&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1047722",
+        "holder": "湖南圖書館",
+        "edition": ""
+      }
     }
   ],
   "resource_groups": {
     "hnlib-163": {
       "label": "湖南圖書館藏本：明隆慶五年（1571）張大忠刻藍印本"
+    },
+    "gujinlc-1047722": {
+      "label": "湖南圖書館藏本："
     }
   }
 }

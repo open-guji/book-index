@@ -30,9 +30,9 @@
       "summary": "共 8 個版本：（上海圖書館、國家圖書館）；（上海圖書館、北京師範大學圖書館、國家圖書館、清華大學圖書館、首都圖書館）；（北京大學圖書館、首都圖書館、上海圖書館、國家圖書館）；（上海圖書館、國家圖書館）；皇清經解本（馆藏未载）；清嘉慶十五年刻本（天津圖書館、國家圖書館）；清乾隆十四年刻本（南京圖書館）；四庫全書本（馆藏未载）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3ptx82fzr3hvjica、qbohqedirsh4a2hc、p5y0o3apsetfux1n、slfgv1wenp67gfj6\nauto-split:存疑未并\nE6 第 523 批新建（hold 清零：jyiyi；原 hold 原因：）\n第 525 批追加版本，源記錄：b8pxfv2myuecodxm、2v5ty0xx4ekrlegm、gazk51h6mqx1468q、x56sehcuiwziaz68",
-  "revision": "1.3.0",
-  "revised_at": "2026-11-14",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3ptx82fzr3hvjica、qbohqedirsh4a2hc、p5y0o3apsetfux1n、slfgv1wenp67gfj6\nauto-split:存疑未并\nE6 第 523 批新建（hold 清零：jyiyi；原 hold 原因：）\n第 525 批追加版本，源記錄：b8pxfv2myuecodxm、2v5ty0xx4ekrlegm、gazk51h6mqx1468q、x56sehcuiwziaz68\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.4.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlk",
@@ -127,6 +127,27 @@
         "year": "[出版地不詳] 廣東學海堂 清道光九年[1829]",
         "note": "本链接为扫描册 第1冊；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013172",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013172&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013172",
+        "holder": "蘇州圖書館",
+        "edition": "稿本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1013172": {
+      "label": "蘇州圖書館藏本：稿本"
+    }
+  }
 }

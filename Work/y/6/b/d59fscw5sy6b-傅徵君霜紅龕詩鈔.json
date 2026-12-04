@@ -30,9 +30,9 @@
       "summary": "共 3 個版本：茂雪堂叢書本（國家圖書館）；張氏適園叢書初集本（馆藏未载）；清乾隆三十二年河東劉贄仰止軒刻本（國家圖書館、天津圖書館、中國科學院圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：0pn548vlzbzia6kk、kcbl4epu4amcliou、jxuoybso3rk3ug3b\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-26",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：0pn548vlzbzia6kk、kcbl4epu4amcliou、jxuoybso3rk3ug3b\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "loc",
@@ -47,6 +47,27 @@
         "iiif_manifest": "https://www.loc.gov/item/2014514125/manifest.json",
         "edition": "清乾隆三十二年仰止軒藏板刻本 1767"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1402522",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1402522&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1402522",
+        "holder": "慕湘藏書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1402522": {
+      "label": "慕湘藏書館藏本：刻本"
+    }
+  }
 }

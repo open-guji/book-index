@@ -52,9 +52,9 @@
       "清史稿藝文志"
     ]
   },
-  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-11-12 L5 馆藏挂接：存疑档中候选可定的行，复核者逐条选同书（题名全等、责任者相合，抽检异书 0），按确定档规则补挂（影像）。",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-12",
+  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-11-12 L5 馆藏挂接：存疑档中候选可定的行，复核者逐条选同书（题名全等、责任者相合，抽检异书 0），按确定档规则补挂（影像）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -77,6 +77,46 @@
         "iiif_manifest": "https://www.loc.gov/item/2012402488/manifest.json",
         "edition": "[China : s.n.], Qing Tongzhi 7 nian [1868] 1868"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1012807",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1012807&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1012807",
+        "holder": "重慶市江津區圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013316",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013316&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013316",
+        "holder": "紹興圖書館",
+        "edition": "稿本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1012807": {
+      "label": "重慶市江津區圖書館藏本：刻本"
+    },
+    "gujinlc-1013316": {
+      "label": "紹興圖書館藏本：稿本"
+    }
+  }
 }

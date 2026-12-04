@@ -29,7 +29,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-01 調研確認：本篇為姚覲元編《清代禁毀書目四種》（`d59f2msxivi8`）之一種，補 subtype=chapter 及 part_of 關聯。光緒十年（1884）合刻入《咫進齋叢書》第三集。archive.org 上四子篇無各自獨立掃描條目，僅以合訂本整體形式存在（`02091247.cn`），Book 資源掛於母書。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-01 調研確認：本篇為姚覲元編《清代禁毀書目四種》（`d59f2msxivi8`）之一種，補 subtype=chapter 及 part_of 關聯。光緒十年（1884）合刻入《咫進齋叢書》第三集。archive.org 上四子篇無各自獨立掃描條目，僅以合訂本整體形式存在（`02091247.cn`），Book 資源掛於母書。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "measures": [
     {
       "unit": "卷",
@@ -49,14 +49,30 @@
       "types": [
         "image"
       ]
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013297",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013297&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013297",
+        "holder": "紹興圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "period": "qing",
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.1.0",
-  "revised_at": "2026-08-31",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "contained_in": [
     {
       "id": "8rld0ts2thj4",
@@ -73,5 +89,10 @@
       "relation": "related",
       "note": "史部E另立（anon）：總目記錄「禁書總目」（無作者）與既有 Work 題名相同或相近而不可證同書（无作者疑同书（题名同、卷数相符，无作者可证，另立＋related）），判為不同著作（不並）；互為相關。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1013297": {
+      "label": "紹興圖書館藏本：刻本"
+    }
+  }
 }

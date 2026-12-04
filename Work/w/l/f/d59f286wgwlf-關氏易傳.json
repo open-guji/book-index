@@ -221,6 +221,22 @@
         "call_no": "T 9100 0335 (1)",
         "edition": "China 1465"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1400302",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1400302&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1400302",
+        "holder": "福建省圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "measures": [
@@ -232,9 +248,9 @@
   "measure_info": "一卷",
   "period": "nanbeichao",
   "period_basis": "據 authors[0].dynasty「北魏」",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-15",
-  "ai_note": "2026-09-05 《補魏書藝文志》整理：收《補魏書藝文志》一節。本志作「關朗　關氏易傳一卷」。撰人相符（關氏易傳）\n\n2026-09-06 qa-sweep/nanbeichao：N9 description 補全（本輪 J 類，著錄 ≥4 源者全補，法同 2026-08-24「N6 description 補全」）：本條之著錄為多源而無描述，然本條未繫實物（books 空），諸志所給者亦止於題、撰人、卷數三事，別無可撰之內容——「未繫實物」是本庫之現狀，不等於其書必亡；存佚之判由 loss_status 承載，此處不代為之判。故本條之description 由**所繫著錄之引文撮述而成**——撰人及其代、本庫所取之卷數、諸志卷數之異同，皆逐字可回本條 indexed_by 覆按。所據止此，未覆核原書，亦未旁徵他書為之敷衍。\n\nGUJI-377：《總目》稱阮逸偽作「關朗易傳」，即本書。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
+  "ai_note": "2026-09-05 《補魏書藝文志》整理：收《補魏書藝文志》一節。本志作「關朗　關氏易傳一卷」。撰人相符（關氏易傳）\n\n2026-09-06 qa-sweep/nanbeichao：N9 description 補全（本輪 J 類，著錄 ≥4 源者全補，法同 2026-08-24「N6 description 補全」）：本條之著錄為多源而無描述，然本條未繫實物（books 空），諸志所給者亦止於題、撰人、卷數三事，別無可撰之內容——「未繫實物」是本庫之現狀，不等於其書必亡；存佚之判由 loss_status 承載，此處不代為之判。故本條之description 由**所繫著錄之引文撮述而成**——撰人及其代、本庫所取之卷數、諸志卷數之異同，皆逐字可回本條 indexed_by 覆按。所據止此，未覆核原書，亦未旁徵他書為之敷衍。\n\nGUJI-377：《總目》稱阮逸偽作「關朗易傳」，即本書。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "description": {
     "text": "北魏關朗撰，一卷。《欽定四庫全書總目》、《續修四庫全書》、《四庫全書存目叢書》、《補魏書藝文志》皆作一卷。本條見於4家著錄：《欽定四庫全書總目》、《續修四庫全書》、《四庫全書存目叢書》、《補魏書藝文志》。",
     "sources": [
@@ -246,5 +262,10 @@
   },
   "additional_titles": [
     "關朗易傳"
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1400302": {
+      "label": "福建省圖書館藏本：刻本"
+    }
+  }
 }

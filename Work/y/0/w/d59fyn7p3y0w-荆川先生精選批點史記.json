@@ -30,8 +30,8 @@
       "summary": "共 5 個版本：明刻本（重慶市圖書館）；明刻本（國家圖書館、南京圖書館）；明萬曆間刻本（山東省圖書館、上海圖書館、南京圖書館）；明萬曆十二年毛在等刻本（國家圖書館）；明萬曆五年童子山刻本（上海圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ioiv86k1vocxd7bl、zvouhkasv5s4hwir、7x6coc00z32dcjnm、yui0co1r55bxlwea、nwululusvm1r0idn\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 440 批新建（hold 清零：串3余量；原 hold 原因：hold）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.3.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ioiv86k1vocxd7bl、zvouhkasv5s4hwir、7x6coc00z32dcjnm、yui0co1r55bxlwea、nwululusvm1r0idn\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 440 批新建（hold 清零：串3余量；原 hold 原因：hold）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.4.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -80,11 +80,30 @@
         "call_number": "0647",
         "edition": "明(1368-1644)刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1398286",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1398286&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1398286",
+        "holder": "威海市文登區圖書館（館藏）山東省圖書館（掃描）",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "sdlib-152213020240037": {
       "label": "威海市文登區圖書館藏本：明(1368-1644)刻本"
+    },
+    "gujinlc-1398286": {
+      "label": "威海市文登區圖書館（館藏）山東省圖書館（掃描）藏本：刻本"
     }
   }
 }

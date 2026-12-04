@@ -38,9 +38,9 @@
       "summary": "共 1 個版本：（中國科學院圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3wh4bo2oxhq71kox\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n\n2026-10-26 A11-去重方案4 併條（rule=去重方案部分4a-α：叢書子目（總目未著撰人）按所屬叢書撰者推定責任者，與同題單行本 Work 首位責任者同人，A 档机械并）：併 d59fyxd6qyv4《牂柯客談》 入本條。同題：單行本《牂柯客談》曾廉（清）；《牂柯客談》（d59fyxd6qyv4）为叢書子目，所屬叢書《邵陽曾氏三種》（8rldorq1gpab）撰者曾廉（清）；卷數同；單行本 Work 已有同叢書版本 Book「邵陽曾氏三種本」\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
-  "revision": "1.2.0",
-  "revised_at": "2026-12-03",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3wh4bo2oxhq71kox\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n\n2026-10-26 A11-去重方案4 併條（rule=去重方案部分4a-α：叢書子目（總目未著撰人）按所屬叢書撰者推定責任者，與同題單行本 Work 首位責任者同人，A 档机械并）：併 d59fyxd6qyv4《牂柯客談》 入本條。同題：單行本《牂柯客談》曾廉（清）；《牂柯客談》（d59fyxd6qyv4）为叢書子目，所屬叢書《邵陽曾氏三種》（8rldorq1gpab）撰者曾廉（清）；卷數同；單行本 Work 已有同叢書版本 Book「邵陽曾氏三種本」\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "harvard",
@@ -58,11 +58,30 @@
         "call_no": "3076 0.8603",
         "edition": "China 1906"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1000407",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1000407&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1000407",
+        "holder": "国家图书馆",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "harvard-990055847350203941": {
       "label": "哈佛燕京藏本（書目）：China 1906"
+    },
+    "gujinlc-1000407": {
+      "label": "国家图书馆藏本：刻本"
     }
   }
 }
