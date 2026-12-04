@@ -12,6 +12,7 @@ MAP = {
  '釋那連提耶舍':'hixifzux093a','那連提耶舍':'hixifzux093a','商羯羅主':'hixiz0ee4b3a','寶貴':'hixio58pps7y','釋寶貴':'hixio58pps7y',
  '天親':'hixiz0ee4b3l','馬鳴':'hixin5l2goap','釋懷海':'hixifzuy97cz','慧沼':'hixifzux094k','婆藪槃豆':'hixifzuy97ea','釋法海':'hixhd2h9brwb',
  '釋曇無讖':'hixhd2h9bqvb','陶弘景':'hixhd2h9bf93','元康':'hixio4r1vdgz',
+ '無着':'hixiyyr15odq','大域龍':'hixiz0ee4b82','釋般剌密帝會':'hixifzux093t','邵傳':'hixhgyrw4xof',  # 無着＝無著異體；大域龍＝陳那（Dignāga）異名；「般剌密帝會」為「會譯」粘連；邵傳＝邵傅形近
  '顧錫疇':'hixhd2h9be7v','邵傅':'hixhgyrw4xof','楊齊賢':'hixhd2h9bf9s','蕭士贇':'hixhd2h9bh4v','沈德潛':'hixhd2h9bcu8','茅坤':'hixhd2h9begy','邵寶':'hixhd2h9be2k',
 }
 live = set()
@@ -31,4 +32,4 @@ for f in glob.glob('Work/*/*/*/*.json'):
     if ch and '--apply' in sys.argv: jio.save(f, d, fmt)
 print('挂接', n, '位', '' if '--apply' in sys.argv else '（乾跑）')
 if '--apply' in sys.argv:
-    open('.claude/qa/suitang-ji-jingzheng/r2/台账-attach-r2.tsv', 'w', encoding='utf-8').write('id\ttitle\tname\tentity_id\n' + '\n'.join('\t'.join(r) for r in rows) + '\n')
+    open('.claude/qa/suitang-ji-jingzheng/r2/台账-attach-r2b.tsv', 'w', encoding='utf-8').write('id\ttitle\tname\tentity_id\n' + '\n'.join('\t'.join(r) for r in rows) + '\n')
