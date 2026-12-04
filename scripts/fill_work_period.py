@@ -16,7 +16,7 @@ AMB={'宋','魏','周','梁','吳','蜀','陳','齊','秦'}
 RQ='順治 康熙 雍正 乾隆 嘉慶 道光 咸豐 同治 光緒 宣統'.split()
 RM='洪武 建文 永樂 洪熙 宣德 正統 景泰 天順 成化 弘治 正德 嘉靖 隆慶 萬曆 萬歷 泰昌 天啟 崇禎'.split()
 NOTEDYN={'清':'qing','明':'ming','元':'liao-jin-yuan','唐':'sui-tang'}
-TODAY='2026-11-02'
+TODAY='2026-12-04'
 def bracket(t):
     m=re.match(r'^[\[［【(（]([^\]］】)）]{1,6})[\]］】)）]',t)
     if not m: return None
@@ -49,7 +49,8 @@ def main():
             e=E.get(a0.get('entity_id') or '')
             if e and e.get('period') and not e.get('merged_into') and not dy:  # 撰人朝代闕才据 Entity；authors 已写朝代者属 dyn 路线（已停用）
                 eb=e.get('period_basis') or ''
-                if re.search('所繫|從所繫',eb): stat['skip_circular']+=1
+                if not e.get('dynasty'): stat['skip_ent_nodynasty']+=1
+                elif re.search('所繫|從所繫',eb): stat['skip_circular']+=1
                 elif e.get('dynasty') in AMB: stat['skip_amb']+=1
                 else: c.append(('ent',e['period'],f'撰人朝代闕，據其 Entity {e["id"]}「{e.get("primary_name")}」dynasty「{e.get("dynasty")}」period {e["period"]}（其 dynasty 出處：{(e.get("dynasty_basis") or "未記")[:40]}）（A11 {TODAY} 補）'))
         if not c:
