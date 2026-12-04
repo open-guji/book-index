@@ -90,6 +90,7 @@ LANE_MACHINE = {
     "a12-p4": 1980, "a12-p5": 1981, "a12-p7": 1982, "a12-l5": 1983, "a12-p10": 1951,
     "a12-2i": 1905, "a12-o7": 1959, "a12-b33": 1957, "a12-q3": 1958, "a12-l8": 1956, "a12-l5b": 1954,
     "a12-l7": 1949, "a12-b28": 1953, "a12-l6": 1952,
+    "a12-seal": 1960,  # A12 印章／印主補建（2026-12-04 登記；只鑄 Entity）
     "a12-m14": 1984,   # A12 正史列傳 M14 清（清史稿列傳；諸王傳、待裁補建）（2026-12-04 登記；1984 自 10-26 起即為本欄用號，全庫現有 1984 號 id 皆本欄所鑄）
     "a12-o9": 1938, "a12-b55": 1938, "a12-o11": 1938,  # 与 wake-c 同号（Book／Entity 分开）；三条 Entity 线互相同号，只留 o11
     "a12-b56": 1939, "a12-2h": 1937, "a12-b51": 1936,   # 与 wake-d／b／a 同号，只许 Entity
@@ -110,7 +111,7 @@ LANE_KINDS = {
     "wake-a": {"Book"}, "wake-b": {"Book"}, "wake-c": {"Book"}, "wake-d": {"Book"},
     "wake-e": {"Book"}, "wake-f": {"Book"}, "wake-g": {"Book"}, "wake-h": {"Book"},
     "a11-pm-sjy2": {"Work", "Entity"},
-    "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"},
+    "a12-seal": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"},
 }
 RETIRED = {
     "a11-pm-sjy", "a11-bookpart", "a11-laozi", "a12-l9", "a12-o9", "a12-b55",
