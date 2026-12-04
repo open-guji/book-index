@@ -4,7 +4,16 @@
   "type": "entity",
   "subtype": "people",
   "primary_name": "徐師仁",
-  "alt_names": [],
+  "alt_names": [
+    {
+      "name": "從信",
+      "type": "字"
+    },
+    {
+      "name": "從聖",
+      "type": "字"
+    }
+  ],
   "dynasty": "南宋",
   "dynasty_basis": "據 A33 b13 清單與《欽定四庫全書總目》原文上下文判定",
   "period": "song",
@@ -18,14 +27,24 @@
       }
     ]
   },
-  "ai_note": "GUJI-252（A12 實體）據 A33 b13 清單（第73至77冊長尾專名，2026-10-30）新建，書中見於第 77 册。\n查重：已按 primary_name、alt_names（含墓碑）全庫查，無同名同人。",
+  "ai_note": "GUJI-252（A12 實體）據 A33 b13 清單（第73至77冊長尾專名，2026-10-30）新建，書中見於第 77 册。\n查重：已按 primary_name、alt_names（含墓碑）全庫查，無同名同人。\n\n2026-12-04 宋精整二輪·作者（C1）：據 CBDB 11367（api 2026-12-04 抓取，原始數據存項目檔）補空槽：dates、native_place、wikidata_id、alt_names+2；既有之值一概未動。",
   "external_ids": {
-    "cbdb_id": 11367
+    "cbdb_id": 11367,
+    "wikidata_id": "Q45371200"
   },
   "external_ids_meta": {
     "cbdb_match": "auto_v2",
     "cbdb_source": "v2:name+period"
   },
-  "revision": "1.0.1",
-  "revised_at": "2026-11-01"
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
+  "dates": {
+    "floruit": [
+      1079,
+      1079
+    ],
+    "basis": "cbdb:index_year"
+  },
+  "native_place": "莆田",
+  "native_place_basis": "CBDB 11367 index_addr（2026-12-04 宋精整二輪·作者 CBDB enrich）"
 }

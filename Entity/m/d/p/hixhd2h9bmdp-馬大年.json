@@ -30,15 +30,15 @@
     "cbdb_match": "manual",
     "cbdb_source": "pending_accept: relaxed_unique cbdb_dy=15"
   },
-  "ai_note": "拆出同名異代之人物 1jae2gjvgxkbb（清馬大年）：本記錄原兼繫兩人之書。清馬大年。與宋馬大年同名異代。\n2026-08-24 補繫 entity：新收 2 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=531265 補入空槽——籍貫「揚州」。既有之值一概未動。\nA12 b03（2026-10-29）據《四庫全書總目》第54册補異體／訛名「嬾眞子」。",
+  "ai_note": "拆出同名異代之人物 1jae2gjvgxkbb（清馬大年）：本記錄原兼繫兩人之書。清馬大年。與宋馬大年同名異代。\n2026-08-24 補繫 entity：新收 2 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=531265 補入空槽——籍貫「揚州」。既有之值一概未動。\nA12 b03（2026-10-29）據《四庫全書總目》第54册補異體／訛名「嬾眞子」。\n\n2026-12-04 宋精整二輪·作者（C1）：據 CBDB 531265（api 2026-12-04 抓取，原始數據存項目檔）補空槽：dates；既有之值一概未動。",
   "dynasty_basis": "synonym:period=song",
   "period": "song",
   "period_basis": "据 dynasty「宋」自动归并",
   "native_place": "揚州",
   "native_place_entity_id": "hixi4ugtgcn6",
   "native_place_basis": "CBDB 531265 index_addr（2026-09-06 CBDB enrich）",
-  "revision": "1.0.1",
-  "revised_at": "2026-11-13",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "description": {
     "sources": [
       {
@@ -57,5 +57,12 @@
         "details": "宋馬永卿撰。"
       }
     ]
+  },
+  "dates": {
+    "floruit": [
+      1079,
+      1079
+    ],
+    "basis": "cbdb:index_year"
   }
 }
