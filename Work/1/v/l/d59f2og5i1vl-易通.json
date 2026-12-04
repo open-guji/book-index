@@ -12,13 +12,7 @@
       "misattached_note": "2026-08-21 catalog_bound 覆驗：本節出《國史經籍志》（上限 ming），而本條為 modern 之作、撰人劉次源，著錄語與之全不相干——係同題異書誤併。所指何書，僅憑題名卷數無從斷，未別立 Work，記於 known-issues/著錄錯掛待建.json 待考。"
     }
   ],
-  "description": {
-    "text": "劉次源（中華民國）撰。二卷。見著錄於《國史經籍志》。其著錄之文，《國史經籍志》作「《易通》二卷」。本書惟《國史經籍志》一志著錄，別無他證。《國史經籍志》明焦竑撰——本書之目賴之以存。",
-    "sources": [
-      "國史經籍志"
-    ]
-  },
-  "ai_note": "从卷二 ambiguous 新建：unresolved 作者「民國劉次源撰」補自《國立故宮博物院善本舊籍》目錄。 | 從 1evke1mp2flkw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1ev0r91a4hxj4(趙以夫);1ev0r92tcvls0(方時化);1evgpmzikjyf4()（不同作者，故新建獨立 Work）。\n\n2026-08-21 著錄錯掛標記：本條所繫 1 節出於國史經籍志，其上限早於本條之 period，且著錄語與本條撰人全不相干，判為同題異書誤併，已標 misattached。計 period_upper 時跳之。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·A 類（基準句與實錄相牴）：period_basis 所引之值與 authors[0].dynasty 之實錄不符，今隨實錄改，period 不動。據：本條 authors[0].dynasty_basis 自書「synonym:民國->中華民國」——朝代名同義正規化改了 dynasty 而未回改 period_basis；「民國」與「中華民國」所指同一代，斷代（period=modern）不因之而異。原值：period_basis=「據 authors[0].dynasty「民國」」。",
+  "ai_note": "从卷二 ambiguous 新建：unresolved 作者「民國劉次源撰」補自《國立故宮博物院善本舊籍》目錄。 | 從 1evke1mp2flkw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1ev0r91a4hxj4(趙以夫);1ev0r92tcvls0(方時化);1evgpmzikjyf4()（不同作者，故新建獨立 Work）。\n\n2026-08-21 著錄錯掛標記：本條所繫 1 節出於國史經籍志，其上限早於本條之 period，且著錄語與本條撰人全不相干，判為同題異書誤併，已標 misattached。計 period_upper 時跳之。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·A 類（基準句與實錄相牴）：period_basis 所引之值與 authors[0].dynasty 之實錄不符，今隨實錄改，period 不動。據：本條 authors[0].dynasty_basis 自書「synonym:民國->中華民國」——朝代名同義正規化改了 dynasty 而未回改 period_basis；「民國」與「中華民國」所指同一代，斷代（period=modern）不因之而異。原值：period_basis=「據 authors[0].dynasty「民國」」。\n\n2026-12-04 精整·民國批1：撤「機讀樣板體」description（只復述本條 indexed_by 之著錄語，且稱「本書之目賴之以存」，於今存或未考之書為誤）。原文：「劉次源（中華民國）撰。二卷。見著錄於《國史經籍志》。其著錄之文，《國史經籍志》作「《易通》二卷」。本書惟《國史經籍志》一志著錄，別無他證。《國史經籍志》明焦竑撰——本書之目賴之以存。」，可逆。",
   "id": "d59f2og5i1vl",
   "measures": [
     {
@@ -39,6 +33,6 @@
   ],
   "period": "modern",
   "period_basis": "據 authors[0].dynasty「中華民國」",
-  "revision": "1.0.0",
-  "revised_at": "2026-09-06"
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04"
 }
