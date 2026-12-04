@@ -119,6 +119,22 @@
         "call_no": "T 152 4821",
         "edition": "China 1687"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1012403",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1012403&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1012403",
+        "holder": "廣東省立中山圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "measures": [
@@ -132,7 +148,7 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "description": {
     "text": "黃佐（明）撰。二十卷。見著錄於《欽定四庫全書總目》《四庫全書存目叢書》《經義考》。《四庫全書存目叢書》列於集部；《經義考》列於擬經。諸家按語稱其佚文見引於《文心雕龍》。《欽定四庫全書總目》清乾隆間館臣修；《經義考》清朱彝尊撰——本書之目賴之以存。",
     "sources": [
@@ -141,6 +157,11 @@
       "經義考"
     ]
   },
-  "revision": "1.4.0",
-  "revised_at": "2026-11-15"
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "gujinlc-1012403": {
+      "label": "廣東省立中山圖書館藏本：刻本"
+    }
+  }
 }

@@ -29,9 +29,9 @@
       "summary": "共 1 個版本：清光緒十四年硯北山房木活字印本（國家圖書館、天津圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：vurekn0un62es73q\n責任者 role 非撰著作（總目原串：題清硯北主人輯），按總目原 role 保留人名，未改寫為「撰」\nE6 第 1 批新建（hold 清零：a1 R-A1；原 hold 原因：anonymous_author）\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
-  "revision": "1.1.0",
-  "revised_at": "2026-12-03",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：vurekn0un62es73q\n責任者 role 非撰著作（總目原串：題清硯北主人輯），按總目原 role 保留人名，未改寫為「撰」\nE6 第 1 批新建（hold 清零：a1 R-A1；原 hold 原因：anonymous_author）\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "commons",
@@ -63,11 +63,30 @@
         "call_no": "3039 1108",
         "edition": "China 1888"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1016009",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1016009&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1016009",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "harvard-990090964300203941": {
       "label": "哈佛燕京藏本（書目）：China 1888"
+    },
+    "gujinlc-1016009": {
+      "label": "國家圖書館藏本：刻本"
     }
   }
 }

@@ -30,8 +30,8 @@
       "summary": "共 1 個版本：明刻本（南京圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：wj1qsdlqw2z16rc4\nauto-split:存疑未并\nE6 第 601 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
-  "revision": "1.1.0",
+  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：wj1qsdlqw2z16rc4\nauto-split:存疑未并\nE6 第 601 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -50,11 +50,30 @@
         "call_number": "13817-13832",
         "edition": "清刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1047674",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1047674&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1047674",
+        "holder": "衡陽市圖書館",
+        "edition": ""
+      }
     }
   ],
   "resource_groups": {
     "hnlib-1819": {
       "label": "衡陽市圖書館藏本：清刻本"
+    },
+    "gujinlc-1047674": {
+      "label": "衡陽市圖書館藏本："
     }
   }
 }

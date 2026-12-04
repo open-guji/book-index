@@ -118,6 +118,22 @@
       "types": [
         "image"
       ]
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1011143",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1011143&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1011143",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "additional_titles": [
@@ -130,7 +146,7 @@
     }
   ],
   "measure_info": "十卷",
-  "ai_note": "作者 \"唐孔穎達撰\" 補自《續修四庫全書》目錄。 | 從 1evka8a7feozk 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-08-24 隋唐 T5·版本著錄語之改寫（有著錄源者）：本條原 desc 是版本著錄語（「本書收入《國立故宮博物院善本舊籍》…」之形）——過了五十字之門檻而一個字都沒說這本書是什麼（skill 坑 17）。今於其前補一段據所繫著錄機械撮述之文（撰人、卷數、諸志異同、敘錄之要點），**原版本語留於其後**——版本之記於有實物之書自是要緊，非可刪者。",
+  "ai_note": "作者 \"唐孔穎達撰\" 補自《續修四庫全書》目錄。 | 從 1evka8a7feozk 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-08-24 隋唐 T5·版本著錄語之改寫（有著錄源者）：本條原 desc 是版本著錄語（「本書收入《國立故宮博物院善本舊籍》…」之形）——過了五十字之門檻而一個字都沒說這本書是什麼（skill 坑 17）。今於其前補一段據所繫著錄機械撮述之文（撰人、卷數、諸志異同、敘錄之要點），**原版本語留於其後**——版本之記於有實物之書自是要緊，非可刪者。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "related_works": [
     {
       "id": "d59ezakdey2o",
@@ -154,6 +170,11 @@
   "period_basis": "據 authors[0].dynasty「唐」",
   "dynasty": "唐",
   "dynasty_basis": "author_propagation",
-  "revision": "1.0.0",
-  "revised_at": "2026-08-24"
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "gujinlc-1011143": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

@@ -30,9 +30,9 @@
       "summary": "共 1 個版本：明嘉靖三十六年自刻本（浙江圖書館、北京大學圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nbg65wjvu6tyzh06\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 403 批新建（hold 清零：史部E判定表 J-anon 另立；原 hold 原因：记录无作者、目标 Work 有作者且卷数不符／缺：不能证同作者，默认另立＋related）\n\nL5 哈佛燕京补全挂接",
-  "revision": "1.1.0",
-  "revised_at": "2026-11-15",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nbg65wjvu6tyzh06\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 403 批新建（hold 清零：史部E判定表 J-anon 另立；原 hold 原因：记录无作者、目标 Work 有作者且卷数不符／缺：不能证同作者，默认另立＋related）\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "harvard",
@@ -47,6 +47,46 @@
         "call_no": "T 2516 3124",
         "edition": "China 1557"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1012688",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1012688&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1012688",
+        "holder": "陝西省圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1399008",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1399008&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1399008",
+        "holder": "哈佛大學哈佛燕京圖書館",
+        "edition": ""
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1012688": {
+      "label": "陝西省圖書館藏本：刻本"
+    },
+    "gujinlc-1399008": {
+      "label": "哈佛大學哈佛燕京圖書館藏本："
+    }
+  }
 }

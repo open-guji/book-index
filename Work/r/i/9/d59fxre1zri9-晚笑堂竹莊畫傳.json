@@ -30,9 +30,9 @@
       "summary": "共 2 個版本：清乾隆間刻本（上海圖書館、天津圖書館、北京大學圖書館、南京圖書館）；清五車樓刻本（天津圖書館、國家圖書館、南京圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：vsvinewp1h4yx5qe、7qfbolraudkzava7\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 國書 3 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md（第二轮）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\nL5 奎章閣中國本挂接\n\nL5 哈佛燕京挂接",
-  "revision": "1.8.0",
-  "revised_at": "2026-11-15",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：vsvinewp1h4yx5qe、7qfbolraudkzava7\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 國書 3 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md（第二轮）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 柏林國圖 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\nL5 奎章閣中國本挂接\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.9.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nat-archives-jp",
@@ -212,6 +212,27 @@
         "edition": "清（1644-1911）五車樓刻本 3冊；1函",
         "note": "本链接为扫描册 第1冊；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1399045",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1399045&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1399045",
+        "holder": "哈佛大學哈佛燕京圖書館",
+        "edition": ""
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1399045": {
+      "label": "哈佛大學哈佛燕京圖書館藏本："
+    }
+  }
 }

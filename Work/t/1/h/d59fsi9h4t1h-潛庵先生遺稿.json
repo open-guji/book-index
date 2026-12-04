@@ -46,8 +46,8 @@
       "summary": "共 1 個版本：（荆州市圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：k40yhmvvo2c7uqfq、mysqvsn4llw2vsfw、nhfwjo4s6hxaz2ug\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A11-去重方案4 併條（rule=去重方案部分4a-α：叢書子目（總目未著撰人）按所屬叢書撰者推定責任者，與同題單行本 Work 首位責任者同人，A 档机械并）：併 d59fyy504f0h《潛庵先生遺稿》 入本條。同題：單行本《潛庵先生遺稿》湯斌（清）；《潛庵先生遺稿》（d59fyy504f0h）为叢書子目，所屬叢書《湯文正公遺書六種》（8rldosgop43l）撰者湯斌（清）；卷數同\n\n2026-11-13 L0 併條（rule=L0 第三轮 近似题名（繁简异体／刊刻前缀）同撰人：子 agent 判 A，盲检 28/30 SAME（2 UNSURE 属 B 档，B 档整体不并））：併 d59fyxn7wow1《潛菴先生遺稿》 入本條。N99:庵/菴；同湯斌、同五卷\n\nL5 奎章閣中國本挂接\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.7.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：k40yhmvvo2c7uqfq、mysqvsn4llw2vsfw、nhfwjo4s6hxaz2ug\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A11-去重方案4 併條（rule=去重方案部分4a-α：叢書子目（總目未著撰人）按所屬叢書撰者推定責任者，與同題單行本 Work 首位責任者同人，A 档机械并）：併 d59fyy504f0h《潛庵先生遺稿》 入本條。同題：單行本《潛庵先生遺稿》湯斌（清）；《潛庵先生遺稿》（d59fyy504f0h）为叢書子目，所屬叢書《湯文正公遺書六種》（8rldosgop43l）撰者湯斌（清）；卷數同\n\n2026-11-13 L0 併條（rule=L0 第三轮 近似题名（繁简异体／刊刻前缀）同撰人：子 agent 判 A，盲检 28/30 SAME（2 UNSURE 属 B 档，B 档整体不并））：併 d59fyxn7wow1《潛菴先生遺稿》 入本條。N99:庵/菴；同湯斌、同五卷\n\nL5 奎章閣中國本挂接\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.8.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -137,6 +137,22 @@
         "call_number": "省一批",
         "edition": "刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1402536",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1402536&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1402536",
+        "holder": "慕湘藏書館",
+        "edition": "刻本"
+      }
     }
   ],
   "additional_titles": [
@@ -144,6 +160,9 @@
   ],
   "resource_groups": {
     "sdlib-550613020250018": {
+      "label": "慕湘藏書館藏本：刻本"
+    },
+    "gujinlc-1402536": {
       "label": "慕湘藏書館藏本：刻本"
     }
   }

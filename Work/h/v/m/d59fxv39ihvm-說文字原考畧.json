@@ -37,8 +37,8 @@
       "page": "81"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：c3uvk8uspu1rrr2e\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 343 批新建（hold 清零：E-N-anon-clean；原 hold 原因：no_main_author）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md §存疑升档。\n\n2026-11-13 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名經異體字歸一後唯一同題，朝代、卷數、部類相合，補 indexed_by（書名未帶作者，以朝代、卷數、部類及庫內作者複核）。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.6.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：c3uvk8uspu1rrr2e\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nE6 第 343 批新建（hold 清零：E-N-anon-clean；原 hold 原因：no_main_author）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md §存疑升档。\n\n2026-11-13 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名經異體字歸一後唯一同題，朝代、卷數、部類相合，補 indexed_by（書名未帶作者，以朝代、卷數、部類及庫內作者複核）。\n\n2026-11-16 L5 哈佛燕京挂接（存疑复核）：补挂 1 条，两名审核各自独立判为同书方挂。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.7.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -149,11 +149,30 @@
         "call_number": "835",
         "edition": "清乾隆五十七年(1792)南城吳氏刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1398165",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1398165&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1398165",
+        "holder": "煙臺慕湘藏書館",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "sdlib-550613020240072": {
       "label": "煙臺慕湘藏書館藏本：清乾隆五十七年(1792)南城吳氏刻本"
+    },
+    "gujinlc-1398165": {
+      "label": "煙臺慕湘藏書館藏本：刻本"
     }
   }
 }

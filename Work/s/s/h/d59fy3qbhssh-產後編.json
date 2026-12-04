@@ -38,9 +38,9 @@
       "summary": "共 1 個版本：（南京圖書館）"
     }
   ],
-  "ai_note": "【叢書子目新建·未比对到单行本】叢書线（GUJI-526）：叢書子目新建，未比对到单行本（已按題名＋作者＋朝代全局预查）；所屬叢書記錄 oz4x8knaf6s3f7q0（叢書集成初編四千一百七種）\n叢書线（GUJI-526）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：howuo5fl4f27yrvh\n同題同作者同朝代並條（A档）（源 Work 1exola99nlv5s《產後編》已並入；其作者寫法：傅山）",
-  "revision": "1.0.0",
-  "revised_at": "2026-10-18",
+  "ai_note": "【叢書子目新建·未比对到单行本】叢書线（GUJI-526）：叢書子目新建，未比对到单行本（已按題名＋作者＋朝代全局预查）；所屬叢書記錄 oz4x8knaf6s3f7q0（叢書集成初編四千一百七種）\n叢書线（GUJI-526）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：howuo5fl4f27yrvh\n同題同作者同朝代並條（A档）（源 Work 1exola99nlv5s《產後編》已並入；其作者寫法：傅山）\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "commons",
@@ -56,6 +56,46 @@
         "year": "民國25[1936]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1016208",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1016208&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1016208",
+        "holder": "鹽城市圖書館",
+        "edition": "石印本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1400871",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1400871&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1400871",
+        "holder": "廣州圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1016208": {
+      "label": "鹽城市圖書館藏本：石印本"
+    },
+    "gujinlc-1400871": {
+      "label": "廣州圖書館藏本：刻本"
+    }
+  }
 }

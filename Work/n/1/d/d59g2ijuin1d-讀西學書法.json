@@ -10,10 +10,10 @@
       "entity_id": "hixhd2h9bi1l"
     }
   ],
-  "ai_note": "2026-10-26 資源 A7（缺 Work 書目複核）據國圖中華古籍資源庫著錄新建：題名「讀西學書法」、責任者「梁啟超撰」。對現庫同作者近題、不論作者同題兩輪查無同書後立條；責任者由國圖著錄串解析。依據見 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md",
+  "ai_note": "2026-10-26 資源 A7（缺 Work 書目複核）據國圖中華古籍資源庫著錄新建：題名「讀西學書法」、責任者「梁啟超撰」。對現庫同作者近題、不論作者同題兩輪查無同書後立條；責任者由國圖著錄串解析。依據見 book-index-manager docs/馆藏资源挂接/报告/A7-缺Work复核与补挂-20261026.md\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "period": "modern",
   "period_basis": "撰人朝代闕，據其 Entity hixhd2h9bi1l「梁啟超」dynasty「中華民國」period modern（其 dynasty 出處：cbdb:691198 梁啓超（1873–1929））（A11 2026-12-04 補）",
-  "revision": "1.1.0",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -30,6 +30,27 @@
         "year": "三味堂 清光緒23年[1897]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015523",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015523&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015523",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015523": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

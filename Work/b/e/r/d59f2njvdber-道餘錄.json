@@ -16,14 +16,14 @@
       "中華再造善本"
     ]
   },
-  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\nL5 哈佛燕京挂接",
+  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
   "id": "d59f2njvdber",
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-15",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "kokusho",
@@ -61,6 +61,22 @@
         "call_no": "T 1804 0247 (3)",
         "edition": "China 1618"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1401360",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1401360&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1401360",
+        "holder": "南京圖書館",
+        "edition": "抄本"
+      }
     }
   ],
   "indexed_by": [
@@ -95,5 +111,10 @@
       "section": "釋家",
       "juan_count": "一卷"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1401360": {
+      "label": "南京圖書館藏本：抄本"
+    }
+  }
 }
