@@ -10,7 +10,7 @@ bad=0
 for wid,text,note,srcs in B:
     p=glob.glob(f'Work/{wid[-3]}/{wid[-2]}/{wid[-1]}/{wid}-*.json')[0]
     d,fmt=jio.load(p)
-    have={e.get('source') for e in d.get('indexed_by') or []}
+    have={e.get('source') for e in d.get('indexed_by') or []}|set((d.get('description') or {}).get('sources') or [])
     miss=[s for s in srcs if s not in have]
     if miss: print('SRC DROP',wid,d['title'],miss); srcs=[x for x in srcs if x in have]
     old=(d.get('description') or {}).get('text','').strip()
