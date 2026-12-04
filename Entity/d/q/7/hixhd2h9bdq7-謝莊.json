@@ -12,13 +12,27 @@
   },
   "type": "entity",
   "native_place": "祁陽",
-  "revision": "1.0.1",
+  "revision": "1.0.2",
   "primary_name": "謝莊",
   "period": "nanbeichao",
   "period_basis": "據 dynasty「南朝宋」自動歸併（2026-08-24 補）",
   "native_place_basis": "CBDB 537159 index_addr（2026-09-06 CBDB enrich）",
   "id": "hixhd2h9bdq7",
-  "revised_at": "2026-09-04",
+  "revised_at": "2026-12-03",
+  "relations": [
+    {
+      "type": "父",
+      "entity_id": "hixhd2h9bi81",
+      "basis": "《梁書》本傳明載親屬；傳主按本傳出處錨定，對方按姓名在同朝代唯一錨定",
+      "sources": [
+        {
+          "name": "梁書",
+          "type": "text",
+          "details": "卷十五列傳〈謝朏〉：祖弘微，宋太常卿，父莊，右光祿大夫，並有名前代。"
+        }
+      ]
+    }
+  ],
   "ai_note": "2026-08-24 補繫 entity：新收 2 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-04 「坑32」批次逐條核查：新收 1 部 work 之繫（據別集類「人名＋集」書名體例補其撰人而回填反向）。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=537159 補入空槽——籍貫「祁陽」。既有之值一概未動。\n\n2026-09-05 《補南北史藝文志》整理：收《左氏列國篇 及 木圖》(d59f9c0tnjm1)。\n\n2026-09-06 CBDB 朝代衝突逐條裁：改繫 537159 → 468185。本條所繫十二書含《月賦》《宋孝武宣貴妃誄》《謝莊集》，是南朝宋謝莊（421-466）之作。CBDB 同名三人：468185 繫「宋(劉)」、537159 繫「宋」（趙宋，即原挂者）、479860 繫「明」——唯 468185 之代與本條相合。原值可逆：{\"cbdb_id\": 537159, \"cbdb_match\": \"auto\"}",
   "description": {
     "sources": [
