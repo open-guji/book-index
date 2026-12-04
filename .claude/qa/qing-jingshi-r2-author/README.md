@@ -8,3 +8,10 @@
 Entity 有實錄 death<1600 而作者位屬清系的剔除；機構名、佚名剔除；作者位 dynasty 與本條 author_info 所載不符者（如《[順治]潁上縣志》徐必達）不挂，列入 attach-hold-非清位.tsv。
 結果：挂 343 個作者位（attach-plan.tsv 逐條附 Work、作者位、Entity 朝代／生卒／CBDB、author_info）；每條 Work bump 小版本、ai_note 記一筆。
 未挂：無同名人物約 508 位次（多為鄉土志修纂者，須按 U5 口徑另行新建）、同名多人約 161、同名而朝代不容約 125。
+
+## C-2 新建作者 Entity（plan_new.py → ../dedup-u5-author-gap/apply_u5.py）
+口徑同 WP-9 書籍層新建（`wp9-quality/author-create/plan_books_new.py`），只把範圍從「書籍層首位作者位」擴到分母內 Work 的任一作者位：
+全庫人物／機構 Entity 主名與別名（宽歸一）皆無同名、作者位有 dynasty、非機構／神號／室名別號／缺字名／域外朝代／已撤回名單者，按（名，dynasty）聚類新建；
+同名同代多部而含硃卷／譜牒／志書者拆單位建（同 U5）。
+結果：新建 73 個人物 Entity（清 72、金 1），掛 78 個作者位；台賬 新建作者/台賬/created.json。
+不建（登記於 stats）：機構 168、名字不合（缺字、帶括注等）131、室名別號 10、神號或氏 13、已撤回 22、疑粘連 2、名前帶國別朝代 2。
