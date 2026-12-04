@@ -15,8 +15,34 @@
   "ai_note": "2026-08-24 舊唐志逐條抽撰人：新收 2 部 work 之繫。\n2026-08-24 補繫 entity：新收 2 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 CBDB 朝代衝突逐條裁：卸除 cbdb_id=577867。本條 dynasty「南朝陳」與 CBDB 該號之代（朝代[conflict] 我:南朝陳 CBDB:宋(dy=15)）相隔六十年以上，且 CBDB 中同名者無一與本條之代相合，判為同名異代之誤配。 原值悉錄於此，可逆：{\"cbdb_id\": 577867, \"cbdb_match\": \"manual\", \"cbdb_source\": \"pending_accept: wc=2 unique, cbdb_dy=15 (None-None)\"}\nA12 b16（2026-10-30）據《四庫全書總目》第91册補別名「徐孝穆」。",
   "period": "nanbeichao",
   "period_basis": "據 dynasty「南朝陳」自動歸併（2026-08-24 補）",
-  "revision": "1.2.1",
-  "revised_at": "2026-11-11",
+  "revision": "1.2.2",
+  "revised_at": "2026-12-03",
+  "relations": [
+    {
+      "type": "子",
+      "entity_id": "hixicu053vvd",
+      "basis": "《陳書》本傳明載親屬；傳主按本傳出處錨定，對方按姓名在同朝代唯一錨定",
+      "sources": [
+        {
+          "name": "陳書",
+          "type": "text",
+          "details": "卷二十六列傳〈徐陵〉：祖超之，齊鬱林太守，梁員外散騎常侍。父摛，梁戎昭將軍、太子左衛率，贈侍中、太子詹事，諡貞子。"
+        }
+      ]
+    },
+    {
+      "type": "兄",
+      "entity_id": "hixhd2h9bitt",
+      "basis": "《陳書》本傳明載親屬；傳主按本傳出處錨定，對方按姓名在同朝代唯一錨定",
+      "sources": [
+        {
+          "name": "陳書",
+          "type": "text",
+          "details": "卷二十六列傳〈徐孝克〉：孝克，陵之第三弟也。"
+        }
+      ]
+    }
+  ],
   "description": {
     "sources": [
       {
