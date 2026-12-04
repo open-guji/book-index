@@ -17,7 +17,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
   "measures": [
     {
       "unit": "冊",
@@ -34,8 +34,8 @@
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-12",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-03",
   "resources": [
     {
       "name": "维基共享资源",
@@ -72,6 +72,22 @@
         "shelfmark": "4 L.sin. D 339-A V,33",
         "edition": "[S.l.] 1876"
       }
+    },
+    {
+      "id": "harvard",
+      "group": "harvard-990074868610203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://hdl.handle.net/2027/hvd.32044068027721",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "harvard_record": "990074868610203941",
+        "call_no": "3269 2930.85",
+        "edition": "China 1877"
+      }
     }
   ],
   "indexed_by": [
@@ -98,5 +114,10 @@
       "page": "3--79"
     }
   ],
-  "region": "河北省/張家口地區"
+  "region": "河北省/張家口地區",
+  "resource_groups": {
+    "harvard-990074868610203941": {
+      "label": "哈佛燕京藏本：China 1877"
+    }
+  }
 }
