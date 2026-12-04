@@ -30,8 +30,8 @@
       "summary": "共 4 個版本：清宣統二年貴池劉氏暖紅室彙刻傳奇本（國家圖書館、上海圖書館）；清刻本（國家圖書館）；明本衙刻本（國家圖書館）；明末刻本（上海圖書館、國家圖書館、天津圖書館、北京大學圖書館、南京圖書館、東北師範大學圖書館、吉林省圖書館、復旦大學圖書館、臺灣圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：az03iv1oe7u8u2jz、2il1c14ygx1y865x、65a1uyrbbv3e3xek、d6w1insfhxcxjvmm\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.4.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：az03iv1oe7u8u2jz、2il1c14ygx1y865x、65a1uyrbbv3e3xek、d6w1insfhxcxjvmm\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -91,7 +91,17 @@
         "holder": "煙臺慕湘藏書館",
         "call_number": "2560",
         "edition": "刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷上"
+        },
+        {
+          "volume": 2,
+          "description": "卷下"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

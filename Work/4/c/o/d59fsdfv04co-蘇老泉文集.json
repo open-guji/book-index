@@ -31,8 +31,8 @@
       "summary": "共 3 個版本：明刻本（北京大學圖書館）；明淩濛初刻朱墨套印本（國家圖書館、北京大學圖書館、湖北省圖書館、南京圖書館、山東省圖書館、遼寧省圖書館、上海圖書館）；明刻本（國家圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：pnat2ir5bj7mh5ll、e75gef4aam6l1vq2、rljyiy7gf627mis8\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.4.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：pnat2ir5bj7mh5ll、e75gef4aam6l1vq2、rljyiy7gf627mis8\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -91,7 +91,33 @@
         "sdlib_record": "150013020250103",
         "holder": "山東省圖書館",
         "edition": "明淩蒙初其他"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至二"
+        },
+        {
+          "volume": 2,
+          "description": "卷三至四"
+        },
+        {
+          "volume": 3,
+          "description": "卷五至七"
+        },
+        {
+          "volume": 4,
+          "description": "卷八至九"
+        },
+        {
+          "volume": 5,
+          "description": "卷十至十一"
+        },
+        {
+          "volume": 6,
+          "description": "卷十二至十三"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

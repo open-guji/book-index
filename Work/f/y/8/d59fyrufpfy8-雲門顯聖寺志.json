@@ -38,8 +38,8 @@
       "summary": "共 1 個版本：清乾隆間刻嘉慶十七年續刻本（上海圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nu7a3prjhm4l0pnp、8dlp8ekaly6dfxo0\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n第 440 批追加版本，源記錄：4xm5rtg1636e1eco\n\n国图數字古籍重配挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.3.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：nu7a3prjhm4l0pnp、8dlp8ekaly6dfxo0\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n第 440 批追加版本，源記錄：4xm5rtg1636e1eco\n\n国图數字古籍重配挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.4.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -85,7 +85,17 @@
         "holder": "煙臺慕湘藏書館",
         "call_number": "1277",
         "edition": "刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至卷九"
+        },
+        {
+          "volume": 2,
+          "description": "卷十至卷十六"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

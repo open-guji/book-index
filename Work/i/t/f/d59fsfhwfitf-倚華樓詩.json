@@ -30,8 +30,8 @@
       "summary": "共 3 個版本：清乾隆間刻本（中國科學院圖書館、國家圖書館）；濟南朱氏詩文彙編本（馆藏未载）；（青島市圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：am0vvssvp04e63tw、sxwiba2qt00q18aa\nE3 第 42 批追加（规则层入簇·追加）：新增 1 个 Book，總目分类「集部/總集類/氏族之屬」，源記錄：3hymxdpge467c5f4；分类未改。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.1.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：am0vvssvp04e63tw、sxwiba2qt00q18aa\nE3 第 42 批追加（规则层入簇·追加）：新增 1 个 Book，總目分类「集部/總集類/氏族之屬」，源記錄：3hymxdpge467c5f4；分类未改。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -49,7 +49,13 @@
         "holder": "濟南市圖書館",
         "call_number": "0480",
         "edition": "清乾隆二十六年(1761)刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至四"
+        }
+      ]
     }
   ],
   "resource_groups": {

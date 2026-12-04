@@ -41,8 +41,8 @@
       "summary": "共 3 個版本：清康熙間刻本（國家圖書館）；清康熙間積秀堂刻本（國家圖書館）；清康熙間大觀堂刻本（煙臺市圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ngdrqriw405es0n2、seg0oow42k8gmfng、de6zwmncqjn5epif\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-10-16 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 2 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条、美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.4.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：ngdrqriw405es0n2、seg0oow42k8gmfng、de6zwmncqjn5epif\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-10-16 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 2 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条、美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -136,7 +136,105 @@
         "holder": "濟南市圖書館",
         "call_number": "省二批",
         "edition": "清康熙文光堂刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "例言、總目、卷一至二"
+        },
+        {
+          "volume": 2,
+          "description": "卷三"
+        },
+        {
+          "volume": 3,
+          "description": "卷四"
+        },
+        {
+          "volume": 4,
+          "description": "卷五"
+        },
+        {
+          "volume": 5,
+          "description": "卷六"
+        },
+        {
+          "volume": 6,
+          "description": "卷七"
+        },
+        {
+          "volume": 7,
+          "description": "卷八至九"
+        },
+        {
+          "volume": 8,
+          "description": "卷十至十一"
+        },
+        {
+          "volume": 9,
+          "description": "卷十二"
+        },
+        {
+          "volume": 10,
+          "description": "卷十三"
+        },
+        {
+          "volume": 11,
+          "description": "卷十四"
+        },
+        {
+          "volume": 12,
+          "description": "卷十五"
+        },
+        {
+          "volume": 13,
+          "description": "卷十六"
+        },
+        {
+          "volume": 14,
+          "description": "卷十七"
+        },
+        {
+          "volume": 15,
+          "description": "卷十八"
+        },
+        {
+          "volume": 16,
+          "description": "卷十九"
+        },
+        {
+          "volume": 17,
+          "description": "卷二十至二十一"
+        },
+        {
+          "volume": 18,
+          "description": "卷二十二至二十三"
+        },
+        {
+          "volume": 19,
+          "description": "卷二十四"
+        },
+        {
+          "volume": 20,
+          "description": "卷二十五"
+        },
+        {
+          "volume": 21,
+          "description": "卷二十六"
+        },
+        {
+          "volume": 22,
+          "description": "卷二十七"
+        },
+        {
+          "volume": 23,
+          "description": "卷二十八至二十九"
+        },
+        {
+          "volume": 24,
+          "description": "卷三十"
+        }
+      ]
     }
   ],
   "resource_groups": {

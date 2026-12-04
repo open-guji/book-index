@@ -36,8 +36,8 @@
       "summary": "共 4 個版本：清咸豐八年經綸堂刻本（北京大學圖書館）；明萬曆二十二年金陵書林唐謙刻本（湖南省圖書館、復旦大學圖書館、南京圖書館、安徽省圖書館、河南省圖書館、重慶市圖書館、山東省圖書館）；清刻本（國家圖書館）；清乾隆五十二年金閶書業堂刻本（國家圖書館、中國科學院圖書館、北京大學圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：atxu31nmjj8bmsw5、8rwhx8nk3cgdrnt1、uqm1ia6ytla1c0p7、uzbldfee5b8ft1ss\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題陸位（删補），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 國書 3 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
-  "revision": "1.5.0",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：atxu31nmjj8bmsw5、8rwhx8nk3cgdrnt1、uqm1ia6ytla1c0p7、uzbldfee5b8ft1ss\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題陸位（删補），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 國書 3 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.6.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -115,7 +115,29 @@
         "holder": "濰坊市圖書館",
         "call_number": "1015",
         "edition": "明萬曆二十二年(1594)唐謙刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "新編評註通玄先生張果星宗大全卷之一至二"
+        },
+        {
+          "volume": 2,
+          "description": "新編評註通玄先生張果星宗大全卷之三至四"
+        },
+        {
+          "volume": 3,
+          "description": "新編評註通玄先生張果星宗大全卷之五至六"
+        },
+        {
+          "volume": 4,
+          "description": "新編評註通玄先生張果星宗大全卷之七至八"
+        },
+        {
+          "volume": 5,
+          "description": "新編評註通玄先生張果星宗大全卷之九至十"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

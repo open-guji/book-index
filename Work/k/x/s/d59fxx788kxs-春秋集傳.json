@@ -69,8 +69,8 @@
       "經義考"
     ]
   },
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rhgm2zxp31zkjxw5\nauto-split:存疑未并\nE6 第 525 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 A11-去重方案3a 併條（rule=去重方案部分3a-2：同题同首位责任者 B 档逐组复核并）：併 d59f2gk61af5《春秋集傳》 入本條。同题同首位责任者：《春秋集傳》楊時秀(明,30卷,1版本)／《春秋集傳》楊時秀(元,30卷,0版本)；B 档逐组复核判同一作品：楊時秀春秋集傳三十卷，明清/元朝代屬著錄分歧；flags=dyn_gap1\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.5.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rhgm2zxp31zkjxw5\nauto-split:存疑未并\nE6 第 525 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 A11-去重方案3a 併條（rule=去重方案部分3a-2：同题同首位责任者 B 档逐组复核并）：併 d59f2gk61af5《春秋集傳》 入本條。同题同首位责任者：《春秋集傳》楊時秀(明,30卷,1版本)／《春秋集傳》楊時秀(元,30卷,0版本)；B 档逐组复核判同一作品：楊時秀春秋集傳三十卷，明清/元朝代屬著錄分歧；flags=dyn_gap1\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.6.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -115,7 +115,49 @@
         "sdlib_record": "150013020250066",
         "holder": "山東省圖書館",
         "edition": "明嘉靖二十六年(1547)汪秋卿刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至三"
+        },
+        {
+          "volume": 2,
+          "description": "卷四至七"
+        },
+        {
+          "volume": 3,
+          "description": "卷八至十一"
+        },
+        {
+          "volume": 4,
+          "description": "卷十二至十三"
+        },
+        {
+          "volume": 5,
+          "description": "卷十四至十七"
+        },
+        {
+          "volume": 6,
+          "description": "卷十八至二十"
+        },
+        {
+          "volume": 7,
+          "description": "卷二十一至二十二"
+        },
+        {
+          "volume": 8,
+          "description": "卷二十三至二十四"
+        },
+        {
+          "volume": 9,
+          "description": "卷二十五至二十六"
+        },
+        {
+          "volume": 10,
+          "description": "卷二十七至三十"
+        }
+      ]
     },
     {
       "id": "nlc-guji",
