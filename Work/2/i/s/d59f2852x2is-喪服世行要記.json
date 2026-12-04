@@ -35,13 +35,7 @@
       "juan_count": "十卷"
     }
   ],
-  "description": {
-    "text": "《國史經籍志》收錄。",
-    "sources": [
-      "國史經籍志"
-    ]
-  },
-  "ai_note": "missing_reason: 作者冲突 work=王逡之 vs anno=齊王逸\n\nN3 壞名正名（2026-08-24 南北朝斷代與壞名專項）：authors 之名有朝代前綴／官銜／著錄語混入，或形訛、簡體回轉之誤，今據本條 indexed_by 之著錄原文逐條回正，判據記於 authors[].name_basis。\n\nN4 撰人朝代回填（2026-08-24）：authors[].dynasty 原闕而其 entity 已有其代，今取之——「核人不核書」，定人之代則其書之代隨定。判據記於 authors[].dynasty_basis。",
+  "ai_note": "missing_reason: 作者冲突 work=王逡之 vs anno=齊王逸\n\nN3 壞名正名（2026-08-24 南北朝斷代與壞名專項）：authors 之名有朝代前綴／官銜／著錄語混入，或形訛、簡體回轉之誤，今據本條 indexed_by 之著錄原文逐條回正，判據記於 authors[].name_basis。\n\nN4 撰人朝代回填（2026-08-24）：authors[].dynasty 原闕而其 entity 已有其代，今取之——「核人不核書」，定人之代則其書之代隨定。判據記於 authors[].dynasty_basis。\n\n2026-12-04 南北朝精整：撤回機讀樣板體 description（只由著錄題名、撰人、卷數拼裝，無提要材料），原文為「《國史經籍志》收錄。」。",
   "id": "d59f2852x2is",
   "measures": [
     {
@@ -58,6 +52,6 @@
   "loss_status_evidence": {
     "basis": "2026-12-04 推断，未逐条覆核：本条仅见于《國史經籍志》、《補南齊書經籍志》、《通志藝文略》著录，不见于《中國古籍總目》、四库、续修四库等现存书目，库中无 Book、无资源链接。库中虽有同题现存条，但撰人不同（本条：王逸），判为另一部书，不并。依「几乎没有直接引用即全佚」判为 lost；后见引用或传本，改 partially_extant／extant。"
   },
-  "revision": "1.1.0",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04"
 }
