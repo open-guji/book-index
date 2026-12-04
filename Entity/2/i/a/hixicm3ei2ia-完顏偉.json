@@ -17,21 +17,17 @@
       }
     ]
   },
-  "ai_note": "去重方案部分 2.3（2026-10-26）據正式庫 Work 作者位新建：《天人一貫圖說》之責任者「完顏偉」（1 個作者位，朝代「清」），按名＋朝代聚合；庫中無同名人物條。《中國古籍總目》person_uri 一名一號，只作溯源，非同人證據。CBDB 有同名同朝代一人（57803），未經時地核對，暫不寫 cbdb_id。",
-  "external_ids": {
-    "cbdb_id": 57803
-  },
-  "external_ids_meta": {
-    "cbdb_match": "auto_v2",
-    "cbdb_source": "v2:name+period"
-  },
-  "revision": "1.0.2",
-  "revised_at": "2026-11-15",
+  "ai_note": "去重方案部分 2.3（2026-10-26）據正式庫 Work 作者位新建：《天人一貫圖說》之責任者「完顏偉」（1 個作者位，朝代「清」），按名＋朝代聚合；庫中無同名人物條。《中國古籍總目》person_uri 一名一號，只作溯源，非同人證據。CBDB 有同名同朝代一人（57803），未經時地核對，暫不寫 cbdb_id。\n\n2026-12-04 清代經史第二輪作者考證：原繫 CBDB 57803（完顏偉，–1748，內務府鑲黃旗包衣）與本條自身著作之最早版本年（[1816, 1876]）相斥（卒於最早版本年前逾120年），判為誤配，解除 cbdb_id（列入 suppressed_fields，補空槽腳本勿再回填）；同時刪由其轉錄之 wikidata_id（如有）。證據見 .claude/qa/qing-jingshi-r2-author/cbdb-unlink-evidence.tsv。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "dates": {
     "floruit": [
       1816,
       1876
     ],
     "basis": "據版本年推：《天人一貫圖說》現存最早著錄版本年1876，約活動於1816–1876間（推定，非生卒）"
-  }
+  },
+  "suppressed_fields": [
+    "cbdb_id"
+  ]
 }

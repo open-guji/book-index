@@ -14,3 +14,8 @@ Entity 有實錄 death<1600 而作者位屬清系的剔除；機構名、佚名�
 - dynasty 与 period 自相矛盾：日本×5 按 common.md 域外朝代 period 留空；王琛、劉鐸 period 由 ming 改 qing。
 - 不动：跨明清人物（如歸起先、金之俊、徐孚遠、洪承疇等）。旧账有两种口径（熊文舉＝明末清初／qing；徐士俊、鄭敷教、程智＝明），待用户统一后再批量处理。
 - 待核（CBDB 生卒在明、总目记清，证据不足未动）：許獬《四書合喙鳴》（光绪九年刻）、劉定之《孝經啓蒙》（稿本）。
+## B-3 CBDB 全量核对（unlink_cbdb.py，证据 cbdb-unlink-evidence.tsv）
+2026-12-04 用 CBDB 公开 API 取回分母内作者 Entity 的全部 9,611 个 cbdb_id（原始数据 `/mnt/project-files/jingzheng/qing-jingshi-r2/cbdb-raw-20261204.jsonl.gz`，含 BasicInfo／别名／地址／著作）。核对结果：
+- 链接来源：auto_v2「name+period」5,972 条最弱；含 work_recall／work／manual 的较可信。「著作题名命中 CBDB PersonTexts」或来源含 work／manual 者 1,276 条为已佐证，其中缺生卒需补者仅 16 条——已佐证链接此前已补过空槽，故本轮不批量补生卒／字号（未佐证的 8,310 条补入会引入约一成错误）。
+- 未佐证链接中，CBDB 生卒与本条自身著作最早版本年相斥者 40 条（17 条生于最早版本年之后；23 条卒于最早版本年前逾 120 年），判为误配，解除 cbdb_id（suppressed_fields）。
+- 复核方法可复用：误链率估算——有版本年窗口者约 10% 与 CBDB 生卒不相容，窗口宽约 60 年、清代跨 270 年，故随机误链约一半会「碰巧相容」，实际误链率约 20% 量级；对未佐证链接补空槽须另找佐证（著作题名命中、籍贯、同时代人关系）。
