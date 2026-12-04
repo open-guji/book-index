@@ -36,8 +36,22 @@
     "cbdb_source": "name_exact+dy_match+unique（批B-前置.tsv）"
   },
   "ai_note": "批B（overview#588）：据帝王年号对照表（唐）与需求单建档；CBDB 93105 名＋朝代唯一吻合，与对照表两源互证。\n\n2026-10-26 A12 L6 帝王稱號：補廟號、帝號別名（唐懿宗、昭聖恭惠孝皇帝），據維基百科補身份、說明；回填年號條 ruler.entity_id。",
-  "revision": "1.0.1",
-  "revised_at": "2026-10-26",
+  "revision": "1.0.2",
+  "revised_at": "2026-12-03",
+  "relations": [
+    {
+      "type": "子",
+      "entity_id": "hixikflqo1xt",
+      "basis": "《舊唐書》本傳明載親屬；傳主按本傳出處錨定，對方按姓名在同朝代唯一錨定",
+      "sources": [
+        {
+          "name": "舊唐書",
+          "type": "text",
+          "details": "卷一百八十三列傳〈李漼〉：懿宗，則天伯父士逸之孫也。父元忠，高宗時仕至倉部郎中。"
+        }
+      ]
+    }
+  ],
   "title_or_office": "皇帝",
   "description": {
     "text": "唐朝皇帝，年號咸通（860–874）。",
