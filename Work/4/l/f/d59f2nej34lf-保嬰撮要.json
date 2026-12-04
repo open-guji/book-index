@@ -237,6 +237,24 @@
         "iiif_manifest": "https://www.digital.archives.go.jp/api/iiif/4917322/manifest.json",
         "extent": "20冊"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585768945905666",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585768945905666",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585768945905666",
+        "edition": "明萬曆刻本",
+        "call_number": "2138",
+        "census_no": "620000-1101-0007824"
+      }
     }
   ],
   "measures": [
@@ -254,7 +272,7 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。；3c 責任者名勘誤（2026-10-25）：authors[0]「薜鎧」→「薛鎧」\n\n2026-11-15 L0 併條（rule=L0 第十四輪：以前標「存疑」未並之 Work 對，經兩道獨立逐對複核（第二道開庫原文核對）皆判同一部者並之）：併 d59f6elc2adg《保嬰撮要》 入本條。兩道獨立複核皆判同一部：薛鎧保嬰撮要，A已含明志二十卷，B十卷續十卷合二十",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。；3c 責任者名勘誤（2026-10-25）：authors[0]「薜鎧」→「薛鎧」\n\n2026-11-15 L0 併條（rule=L0 第十四輪：以前標「存疑」未並之 Work 對，經兩道獨立逐對複核（第二道開庫原文核對）皆判同一部者並之）：併 d59f6elc2adg《保嬰撮要》 入本條。兩道獨立複核皆判同一部：薛鎧保嬰撮要，A已含明志二十卷，B十卷續十卷合二十\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "description": {
     "text": "薜鎧（明）撰。八卷；諸志所著之數有異，別作二十卷。見著錄於《欽定四庫全書總目》《明史藝文志》。其著錄之文，《明史藝文志》作「薛鎧《保嬰撮要》二十卷」。《欽定四庫全書總目》清乾隆間館臣修；《明史藝文志》清張廷玉等修——本書之目賴之以存。",
     "sources": [
@@ -262,8 +280,13 @@
       "明史藝文志"
     ]
   },
-  "revision": "1.0.1",
-  "revised_at": "2026-10-25",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "period_upper": "qing",
-  "period_upper_basis": "catalog_bound：唯一著錄源《千頃堂書目》成書於清初（黃虞稷 1629-1691），故不晚於 qing；書內小注無朝代線索，period 留 null 不猜"
+  "period_upper_basis": "catalog_bound：唯一著錄源《千頃堂書目》成書於清初（黃虞稷 1629-1691），故不晚於 qing；書內小注無朝代線索，period 留 null 不猜",
+  "resource_groups": {
+    "gslib-1951585768945905666": {
+      "label": "甘肅省圖書館藏本（書目）：明萬曆刻本"
+    }
+  }
 }

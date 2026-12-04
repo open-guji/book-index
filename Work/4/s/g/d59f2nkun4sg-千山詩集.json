@@ -17,14 +17,14 @@
       "中華再造善本"
     ]
   },
-  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 版本著錄語補其體類（坑 #17）：本條原 description 只是版本著錄語，而 indexed_by 空（其所出之館藏／影印叢編目錄不入志書之列），無著錄可撮。今所補者三事，皆不出本條已有之資料：撰人與其代（取 authors）、卷冊之數（取 measure_info），與**從題名之形所推之體類**。**體類之說是「此體之書通例如此」，非「本書目次如此」**——未讀其書而斷其目次即是臆造，故措辭用「……之屬，其體例分……」。原版本著錄語留其後不動。**未覆核原書**。",
+  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 版本著錄語補其體類（坑 #17）：本條原 description 只是版本著錄語，而 indexed_by 空（其所出之館藏／影印叢編目錄不入志書之列），無著錄可撮。今所補者三事，皆不出本條已有之資料：撰人與其代（取 authors）、卷冊之數（取 measure_info），與**從題名之形所推之體類**。**體類之說是「此體之書通例如此」，非「本書目次如此」**——未讀其書而斷其目次即是臆造，故措辭用「……之屬，其體例分……」。原版本著錄語留其後不動。**未覆核原書**。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "id": "d59f2nkun4sg",
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基共享资源",
@@ -33,6 +33,24 @@
       ],
       "id": "commons",
       "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E5%B1%B1%E8%A9%A9%E9%9B%86%28%E4%B8%80%29.djvu"
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585758401425410",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585758401425410",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585758401425410",
+        "edition": "清刻本",
+        "call_number": "847.1/33",
+        "census_no": "620000-1101-0005301"
+      }
     }
   ],
   "indexed_by": [
@@ -44,5 +62,10 @@
       "section": "集部/別集類/清代之屬/清前期",
       "summary": "共 3 個版本：清康熙四十二年刻本（中國科學院圖書館）；清康熙四十二年刻本（中國科學院圖書館）；清刻本（復旦大學圖書館、中國科學院圖書館、廣東省中山圖書館、國家圖書館）"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585758401425410": {
+      "label": "甘肅省圖書館藏本（書目）：清刻本"
+    }
+  }
 }

@@ -28,7 +28,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·H 類：撰人名由「美歐潑登撰」正為「歐潑登」。剝去國別前綴與役字後綴，entity_id 已正確繫連（本欄僅清 name 之飾語）。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·H 類：撰人名由「美歐潑登撰」正為「歐潑登」。剝去國別前綴與役字後綴，entity_id 已正確繫連（本欄僅清 name 之飾語）。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "measures": [
     {
       "unit": "卷",
@@ -48,19 +48,42 @@
       "types": [
         "image"
       ]
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585784309641217",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585784309641217",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585784309641217",
+        "edition": "清光緒刻本",
+        "call_number": "596.9/423",
+        "census_no": "620000-1101-0012067"
+      }
     }
   ],
   "period_upper": "qing",
   "period_upper_basis": "collection_bound：本書收入《續修四庫全書》——其書收錄止於辛亥（1911）以前之著作，故不晚於 qing",
   "period": "qing",
   "period_basis": "影印清末江南製造總局刻本，為晚清譯印西書（2026-08-24 R3 引文定代）",
-  "revision": "1.0.0",
-  "revised_at": "2026-09-06",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "related_works": [
     {
       "id": "d59fy1i8i29s",
       "relation": "related",
       "note": "總目子部另立（auto-split:同名未并）"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585784309641217": {
+      "label": "甘肅省圖書館藏本（書目）：清光緒刻本"
+    }
+  }
 }

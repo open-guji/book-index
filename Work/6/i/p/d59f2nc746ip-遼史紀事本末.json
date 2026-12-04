@@ -189,6 +189,42 @@
         "edition": "",
         "series": "歷代紀事本末九種"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585781772087299",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585781772087299",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585781772087299",
+        "edition": "清光緒刻本",
+        "call_number": "625.403/290.001",
+        "census_no": "620000-1101-0011369"
+      }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585793029599234",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585793029599234",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585793029599234",
+        "edition": "清光緒刻本",
+        "call_number": "625.403/290.003",
+        "census_no": "620000-1101-0014969"
+      }
     }
   ],
   "description": {
@@ -197,7 +233,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "從 1evkao5s8uigw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：31hyr4yqszzba(李有棠)（不同作者，故新建獨立 Work）。 | 從 1evkpyq7v8a9s 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 故觀011291-011294）。阶段 5 兜底建立。\n\n2026-08-19 卷數欄全庫比對：本條 juan_count 原作 12，與著錄原文（清史稿藝文志：「遼史紀事本末」）所載之 40 卷不合，今據原文訂正。\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。",
+  "ai_note": "從 1evkao5s8uigw 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：31hyr4yqszzba(李有棠)（不同作者，故新建獨立 Work）。 | 從 1evkpyq7v8a9s 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入（catalog: 故觀011291-011294）。阶段 5 兜底建立。\n\n2026-08-19 卷數欄全庫比對：本條 juan_count 原作 12，與著錄原文（清史稿藝文志：「遼史紀事本末」）所載之 40 卷不合，今據原文訂正。\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 2 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "related_works": [
     {
       "id": "d59f2gosq0ht",
@@ -208,6 +244,14 @@
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.6.0",
-  "revised_at": "2026-11-14"
+  "revision": "1.7.0",
+  "revised_at": "2026-12-04",
+  "resource_groups": {
+    "gslib-1951585781772087299": {
+      "label": "甘肅省圖書館藏本（書目）：清光緒刻本"
+    },
+    "gslib-1951585793029599234": {
+      "label": "甘肅省圖書館藏本（書目）：清光緒刻本"
+    }
+  }
 }
