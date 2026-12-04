@@ -11,6 +11,7 @@ ROOT = os.path.abspath(os.path.join(QA, '..', '..'))
 sys.path[:0] = [QA, os.path.join(QA, 'dedup-u5-author-gap')]
 import plan_u5 as U  # noqa: E402
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
+NODYN = '--nodyn' in sys.argv   # 只处理作者位无 dynasty 者（用户 12-04 定：无朝代作者也建）
 idx = collections.defaultdict(set)
 for f in glob.glob(os.path.join(ROOT, 'Entity/*/*/*/*.json')):
     d = json.load(open(f, encoding='utf-8'))
@@ -31,8 +32,8 @@ for p in glob.glob(os.path.join(ROOT, 'Work/*/*/*/*.json')):
     if idx.get(U.loose(n)): continue
     def hold(why): held[why] += 1
     if n in withdrawn: hold('已撤回'); continue
-    if not dy: hold('无dynasty'); continue
-    if dy in FOREIGN_DY or dy.endswith('時代'): hold('域外朝代'); continue
+    if NODYN != (not dy): continue
+    if dy and (dy in FOREIGN_DY or dy.endswith('時代')): hold('域外朝代'); continue
     if not re.fullmatch('[㐀-鿿\U00020000-\U0002ffff]{2,6}', n) or U.BROKEN.search(n): hold('名字不合'); continue
     if (len(n) >= 4 and U.ORG4.search(n)) or (len(n) == 3 and U.ORG3.search(n)): hold('机构'); continue
     if U.DEITY.search(n) or (len(n) <= 3 and n.endswith('公')) or (len(n) == 3 and n.endswith('氏')) or (len(n) == 2 and (n.endswith('氏') or n[0] == n[1])): hold('神号或氏'); continue
@@ -43,13 +44,13 @@ for p in glob.glob(os.path.join(ROOT, 'Work/*/*/*/*.json')):
     if re.search('[囗□]', n) or re.search(r'(堂|齋|斋|軒|閣|樓|館|室|廬|園|亭|庵|菴|山房|書屋|主人|居士|道人|散人|山人|老人|老叟|大師|叟|子|氏)$', n) or '氏' in n: hold('室名別號或尊稱'); continue
     t = d.get('title') or ''
     kind = 'exam' if re.search(r'硃卷|貢卷|試卷|闈墨|履歷', t) else 'pu' if re.search(r'譜|乘|家傳|族|世系', t) else 'zhi' if re.search(r'志|鄉土', t) else 'other'
-    groups[(n, dy)].append({'path': os.path.relpath(p, ROOT), 'id': d['id'], 'title': t, 'slot': 0, 'name': n, 'dynasty': dy, 'role': a.get('role'), 'author_info': '', 'summary': '', '_k': kind})
+    groups[(n, dy)].append({'path': os.path.relpath(p, ROOT), 'id': d['id'], 'title': t, 'slot': 0, 'name': n, 'dynasty': dy or None, 'role': a.get('role'), 'author_info': '', 'summary': '', '_k': kind})
 plan = []
 for (n, dy), ss in groups.items():
     split = len(ss) >= 2 and any(s['_k'] != 'other' for s in ss)
     for chunk in ([[s] for s in ss] if split else [ss]):
         for s in chunk: s.pop('_k', None)
-        plan.append({'name': n, 'dynasty': dy, 'cd': U.coarse2(dy), 'cbdb': None, 'cbdb_cand': None, 'cbdb_n': 0, 'uris': [], 'namesakes': [], 'slots': chunk})
+        plan.append({'name': n, 'dynasty': dy or None, 'cd': U.coarse2(dy) if dy else None, 'cbdb': None, 'cbdb_cand': None, 'cbdb_n': 0, 'uris': [], 'namesakes': [], 'slots': chunk})
 plan.sort(key=lambda g: (str(g['cd']), g['name']))
 json.dump(plan, open(os.path.join(out, 'plan.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('新建人数', len(plan), '作者位', sum(len(g['slots']) for g in plan), '不建', dict(held))
