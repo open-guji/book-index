@@ -21,7 +21,7 @@ for wid,per,dyn,why in F:
     if apply:
         d['period']=per; d['period_basis']='2026-12-04 隋唐精整改：'+why+'；原據 authors[0].dynasty 之機械推導不可靠。'
         d['dynasty']=dyn; d['dynasty_basis']='據'+why
-        d.pop('period_upper',None)
+        d.pop('period_upper',None); d.pop('period_upper_basis',None)
         jio.addnote(d,f'2026-12-04 隋唐精整：period {old}→{per}。依據：{why}。撰人 Entity 朝代誤（姓氏或機械傳播）本輪不改，列第二輪作者考證。')
         rv=(d.get('revision') or '1.0.0').split('.'); d['revision']='%s.%d.0'%(rv[0],int(rv[1])+1); d['revised_at']='2026-12-04'
         jio.save(p,d,fmt)
