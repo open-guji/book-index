@@ -55,9 +55,9 @@
       "summary": "共 2 個版本：明刻本（國家圖書館、山東省圖書館）；明正德十二年劉弘毅慎獨齋刻本（上海圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：252yruoxpx1lmxjy\n合并 1exjujwze2mte（作者排序不同的重复）：其 Book 改指本 Work；1exjujwze2mte 已删。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 C3韩越续 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3韩越续-KORCIS存疑與越南余量-20261026.md。\n\n2026-11-13 R4 甘肃省图挂接：存疑档经独立复核后补挂 甘肅省圖 1 条（影像；仅书目元数据与详情页链接，未下载影像）。依据——「大宋眉山蘇氏家傳心學文集大全七十卷」（2004309787943800833）：题名全等，著者唯一相合。",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-13",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：252yruoxpx1lmxjy\n合并 1exjujwze2mte（作者排序不同的重复）：其 Book 改指本 Work；1exjujwze2mte 已删。\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-内閣NDL存疑升档-20261026.md。\n\n2026-10-26 C3韩越续 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3韩越续-KORCIS存疑與越南余量-20261026.md。\n\n2026-11-13 R4 甘肃省图挂接：存疑档经独立复核后补挂 甘肅省圖 1 条（影像；仅书目元数据与详情页链接，未下载影像）。依据——「大宋眉山蘇氏家傳心學文集大全七十卷」（2004309787943800833）：题名全等，著者唯一相合。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -161,6 +161,46 @@
         "year": "明[1368-1644]",
         "note": "本链接为扫描册 第1冊；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1016690",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1016690&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1016690",
+        "holder": "四川省圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1400612",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1400612&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1400612",
+        "holder": "甘肅省圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1016690": {
+      "label": "四川省圖書館藏本：刻本"
+    },
+    "gujinlc-1400612": {
+      "label": "甘肅省圖書館藏本：刻本"
+    }
+  }
 }

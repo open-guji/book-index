@@ -30,9 +30,9 @@
       "summary": "共 2 個版本：（上海圖書館、國家圖書館）；（天津圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：oku38m7o76y5c7ed、nrb0yyllxs0odc4o\nE6 第 406 批新建（hold 清零：史部E判定表 J-yiyi-另立-08.tsv；原 hold 原因：auto-split:存疑未并（tier=存疑，按新档建，无候选））\n\n2026-10-24 國圖數字方志／趙城金藏／家譜重配（存疑檔）：逐條裁決後補掛國圖影像資源（子 agent 讀 Work 文件核對；抽檢錯掛 0）。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-24",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：oku38m7o76y5c7ed、nrb0yyllxs0odc4o\nE6 第 406 批新建（hold 清零：史部E判定表 J-yiyi-另立-08.tsv；原 hold 原因：auto-split:存疑未并（tier=存疑，按新档建，无候选））\n\n2026-10-24 國圖數字方志／趙城金藏／家譜重配（存疑檔）：逐條裁決後補掛國圖影像資源（子 agent 讀 Work 文件核對；抽檢錯掛 0）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 3 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -61,6 +61,65 @@
         "year": "明崇禎2年[1629]",
         "note": "本链接为扫描册 卷一；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1000642",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1000642&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1000642",
+        "holder": "国家图书馆",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1013522",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1013522&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1013522",
+        "holder": "隴西縣圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1400584",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1400584&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1400584",
+        "holder": "甘肅省圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1000642": {
+      "label": "国家图书馆藏本：刻本"
+    },
+    "gujinlc-1013522": {
+      "label": "隴西縣圖書館藏本：刻本"
+    },
+    "gujinlc-1400584": {
+      "label": "甘肅省圖書館藏本：刻本"
+    }
+  }
 }

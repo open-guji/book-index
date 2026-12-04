@@ -17,7 +17,7 @@
       "中華再造善本"
     ]
   },
-  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 | 從 1evkalgkho8ao 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。",
+  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。 | 從 1evkalgkho8ao 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "id": "d59f2hpp80e8",
   "measures": [
     {
@@ -30,8 +30,8 @@
   "dynasty_basis": "据唯一 author.dynasty「北宋」补全",
   "period": "song",
   "period_basis": "据唯一 author.dynasty「北宋」自动归并",
-  "revision": "1.5.0",
-  "revised_at": "2026-11-13",
+  "revision": "1.6.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基文库",
@@ -143,6 +143,22 @@
         "edition": "光緒十四年 據覆元延祐雲閒本刊 光緒十四年",
         "extent": "二卷"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015109",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015109&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015109",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "indexed_by": [
@@ -154,5 +170,10 @@
       "section": "集部/詞類/別集之屬",
       "summary": "共 2 個版本：清抄本（上海圖書館）；四印齋所刻詞本（馆藏未载）"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015109": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

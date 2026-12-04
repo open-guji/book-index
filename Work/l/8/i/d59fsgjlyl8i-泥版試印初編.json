@@ -30,9 +30,9 @@
       "summary": "共 2 個版本：清道光二十四年泥活字印本（國家圖書館）；清道光二十四年泥活字印本（安徽省圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：zt3j6jkcmtbl716x、r1fcd416qsytf62r",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-09",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：zt3j6jkcmtbl716x、r1fcd416qsytf62r\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -61,6 +61,46 @@
         "year": "清道光二十四年[1844]",
         "note": "本链接为扫描册 1；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1000996",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1000996&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1000996",
+        "holder": "廣東省立中山圖書館",
+        "edition": "泥活字印本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1012267",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1012267&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1012267",
+        "holder": "安徽省圖書館",
+        "edition": "活字印本-泥活字印本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1000996": {
+      "label": "廣東省立中山圖書館藏本：泥活字印本"
+    },
+    "gujinlc-1012267": {
+      "label": "安徽省圖書館藏本：活字印本-泥活字印本"
+    }
+  }
 }

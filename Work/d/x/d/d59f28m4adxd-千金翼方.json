@@ -217,6 +217,22 @@
         "edition": "中華4(1915)刊"
       },
       "details": "KORCIS 書目著錄，該館藏有此書，無原文影像；url 為 Open API 詳情（XML，非人讀頁）"
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1016704",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1016704&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1016704",
+        "holder": "四川省图书馆",
+        "edition": "刻本"
+      }
     }
   ],
   "authors": [
@@ -228,7 +244,7 @@
       "name_basis": "2026-08-24 補繫 entity：本條 authors 舊有名「孫思邈」而無 entity_id，今繫 `1j967da97jm1i`——庫中 primary_name 同之者唯一。其代「隋」與本書已定之代「sui-tang」相合。"
     }
   ],
-  "ai_note": "作者「唐孫思邈撰」補自《國立故宮博物院善本舊籍》目錄。 | 從 1evkac363crgg 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1evcs0x51s8w0()（不同作者，故新建獨立 Work）。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-08-20 卷數補全專項：本條原無 juan_count，而所繫著錄之 title_info 以本書之題起首而綴卷數，全庫諸著錄所給之數一致（三十卷），今據以補。\n\n2026-09-06 qa-sweep/suitang·批15 G·重出併條（坑28：清題後撞庫）：孫思邈《千金翼方》——同人同題同繫一 entity，keeper juan 較備（三十卷，出新唐志／宋志／崇文總目三源），本條（故宮善本三十卷本殘卷十三卷）移入為異本記存。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-7-余量内閣/内閣余量批3-4_核对报告.md。",
+  "ai_note": "作者「唐孫思邈撰」補自《國立故宮博物院善本舊籍》目錄。 | 從 1evkac363crgg 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1evcs0x51s8w0()（不同作者，故新建獨立 Work）。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-08-20 卷數補全專項：本條原無 juan_count，而所繫著錄之 title_info 以本書之題起首而綴卷數，全庫諸著錄所給之數一致（三十卷），今據以補。\n\n2026-09-06 qa-sweep/suitang·批15 G·重出併條（坑28：清題後撞庫）：孫思邈《千金翼方》——同人同題同繫一 entity，keeper juan 較備（三十卷，出新唐志／宋志／崇文總目三源），本條（故宮善本三十卷本殘卷十三卷）移入為異本記存。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-7-余量内閣/内閣余量批3-4_核对报告.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "description": {
     "text": "本書收入《國立故宮博物院善本舊籍》（統一編號 故觀001308-001319）。日本文政十二年覆刊元大德梅溪書院本。",
     "sources": [
@@ -246,9 +262,14 @@
     }
   ],
   "measure_info": "三十卷",
-  "revision": "1.4.0",
-  "revised_at": "2026-11-13",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "additional_titles": [
     "千金翼方三十卷考異"
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1016704": {
+      "label": "四川省图书馆藏本：刻本"
+    }
+  }
 }

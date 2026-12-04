@@ -30,9 +30,9 @@
       "summary": "共 3 個版本：清光緒十七年長沙胡鴻浚、胡鴻賓刻本（國家圖書館、南京圖書館、浙江圖書館、上海圖書館）；清光緒四年松桂園刻本（北京大學圖書館）；清光緒四年會元堂刻本（天津圖書館、南京圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：tvt16jk0hpegshvc、1gxuqyqfadefsnca、dfunl0c7grz54i0x\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-24",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：tvt16jk0hpegshvc、1gxuqyqfadefsnca、dfunl0c7grz54i0x\nE6 第 421 批新建（hold 清零：M-new；原 hold 原因：）\n\n2026-10-24 國圖數字方志／趙城金藏重配：按確定檔補掛國圖影像資源（獨立抽檢錯掛 0）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -62,6 +62,27 @@
         "year": "清光緒17年[1891]",
         "note": "本链接为扫描册 卷一；不代表全书齐备。"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1011699",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1011699&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1011699",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1011699": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

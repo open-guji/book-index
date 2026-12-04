@@ -30,8 +30,8 @@
       "summary": "共 1 個版本：明萬曆九年劉懷恕刻本（國家圖書館、北京大學圖書館、天津圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：a8hazhwr63jxi76t\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.4.0",
+  "ai_note": "E 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：a8hazhwr63jxi76t\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\nauto-split:存疑未并\nE6 第 602 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -91,11 +91,30 @@
         "call_number": "2489",
         "edition": "明萬曆九年(1581)劉懷恕刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1014016",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1014016&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1014016",
+        "holder": "威海市文登區圖書館（館藏）山東省圖書館（掃描）",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "sdlib-152213020240042": {
       "label": "威海市文登區圖書館藏本：明萬曆九年(1581)劉懷恕刻本"
+    },
+    "gujinlc-1014016": {
+      "label": "威海市文登區圖書館（館藏）山東省圖書館（掃描）藏本：刻本"
     }
   }
 }

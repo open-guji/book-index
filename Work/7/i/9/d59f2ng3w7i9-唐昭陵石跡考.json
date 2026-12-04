@@ -45,9 +45,9 @@
       "中國古籍總目"
     ]
   },
-  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-27 A11-去重新-待並條 併條（rule=去重新-待並條：史部E存疑另立留下的待並條链接逐条复核，同一责任者＋题名异写／省称＋卷数相合者并（B 档，子 agent 初判＋本串复核＋独立抽检））：併 d59fxu3iuakg《唐昭陵石蹟考畧》 入本條。待並條逐条定论同书：《唐昭陵石跡考》林侗／《唐昭陵石蹟考畧》林侗；同 entity 林侗，唐昭陵石跡考五卷即石蹟考畧五卷，跡／蹟異體，卷數相合",
-  "revision": "1.2.0",
-  "revised_at": "2026-10-27",
+  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-27 A11-去重新-待並條 併條（rule=去重新-待並條：史部E存疑另立留下的待並條链接逐条复核，同一责任者＋题名异写／省称＋卷数相合者并（B 档，子 agent 初判＋本串复核＋独立抽检））：併 d59fxu3iuakg《唐昭陵石蹟考畧》 入本條。待並條逐条定论同书：《唐昭陵石跡考》林侗／《唐昭陵石蹟考畧》林侗；同 entity 林侗，唐昭陵石跡考五卷即石蹟考畧五卷，跡／蹟異體，卷數相合\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 3 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -99,9 +99,68 @@
         "nlc_fid": "002318843",
         "edition": "石埭徐士愷?自得齋   清光緒20年[1894]"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015315",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015315&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015315",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015316",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015316&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015316",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015401",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015401&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015401",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "additional_titles": [
     "唐昭陵石蹟考畧"
-  ]
+  ],
+  "resource_groups": {
+    "gujinlc-1015315": {
+      "label": "國家圖書館藏本：刻本"
+    },
+    "gujinlc-1015316": {
+      "label": "國家圖書館藏本：刻本"
+    },
+    "gujinlc-1015401": {
+      "label": "國家圖書館藏本：刻本"
+    }
+  }
 }

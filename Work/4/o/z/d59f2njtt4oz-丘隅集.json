@@ -72,10 +72,10 @@
   "measure_info": "十九卷",
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
-  "ai_note": "合併：題名「喬世寧丘隅集」撰人折入題首（來源：國史經籍志），與本條同書（撰人「喬世寧」已見本條 authors[]），裸題「丘隅集」全庫僅此一見，無同名之異書，逕併——撰人字首式重出候選（2026-08-07 深查，經人核可批次處理）。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題且別集類年代類目與 Work 時代相合，補 indexed_by（匹配檔 A3；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。",
+  "ai_note": "合併：題名「喬世寧丘隅集」撰人折入題首（來源：國史經籍志），與本條同書（撰人「喬世寧」已見本條 authors[]），裸題「丘隅集」全庫僅此一見，無同名之異書，逕併——撰人字首式重出候選（2026-08-07 深查，經人核可批次處理）。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題且別集類年代類目與 Work 時代相合，補 indexed_by（匹配檔 A3；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 湖南古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（hunan 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "1.4.0",
+  "revision": "1.5.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -155,11 +155,30 @@
         "call_number": "善436/49",
         "edition": "明嘉靖刻本"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1398119",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1398119&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1398119",
+        "holder": "福建省圖書館",
+        "edition": "刻本"
+      }
     }
   ],
   "resource_groups": {
     "hnlib-1893": {
       "label": "湖南圖書館藏本：明嘉靖刻本"
+    },
+    "gujinlc-1398119": {
+      "label": "福建省圖書館藏本：刻本"
     }
   }
 }

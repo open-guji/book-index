@@ -30,9 +30,9 @@
       "summary": "共 3 個版本：清同治三年崇川文成堂刻本（國家圖書館）；清咸豐十一年江陰季氏刻本（國家圖書館、上海圖書館）；歷代名人年譜大成本（遼寧省圖書館、上海圖書館、北京大學圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3r3uc8k1s81s8nub、sq2xc75pd4j04ysa、gpj0b7sjuzutuovq\n\n国图數字古籍重配挂接\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。",
-  "revision": "1.2.0",
-  "revised_at": "2026-12-03",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3r3uc8k1s81s8nub、sq2xc75pd4j04ysa、gpj0b7sjuzutuovq\n\n国图數字古籍重配挂接\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "revision": "1.3.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -90,11 +90,49 @@
         "call_no": "2278 2446",
         "edition": "China 1864"
       }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015741",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015741&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015741",
+        "holder": "國家圖書館",
+        "edition": "刻本"
+      }
+    },
+    {
+      "id": "nlc-guji",
+      "group": "gujinlc-1015742",
+      "group_role": "origin",
+      "name": "中華古籍智慧化服務平台（國家圖書館 guji.nlc.cn）",
+      "short_name": "國圖新站",
+      "url": "https://guji.nlc.cn/resource/resourceDetail?id=1015742&type=ziyuan",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "gujinlc_record": "1015742",
+        "holder": "國家圖書館",
+        "edition": "刻本 重印"
+      }
     }
   ],
   "resource_groups": {
     "harvard-990049710010203941": {
       "label": "哈佛燕京藏本：China 1864"
+    },
+    "gujinlc-1015741": {
+      "label": "國家圖書館藏本：刻本"
+    },
+    "gujinlc-1015742": {
+      "label": "國家圖書館藏本：刻本 重印"
     }
   }
 }
