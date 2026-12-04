@@ -42,7 +42,7 @@ for wid, text, srcs, note in B:
         if 'description' not in new: new['description'] = {'text': text, 'sources': srcs}
         n = '2026-12-04 清·子部精整：' + ('改寫 description（原為機讀樣板體或過簡），' if oldt else '補 description，') + '據本條 indexed_by 所載《四庫全書總目》提要等著錄原文與總目版本著錄寫成，未引庫外材料。'
         if oldt: n += ' 原 description：' + oldt
-        if note: n += ' 待核：' + note
+        if note and '存入 ai_note' not in note: n += ' 待核：' + note
         jio.addnote(new, n)
         rv = (d.get('revision') or '1.0.0').split('.'); new['revision'] = '%s.%d.0' % (rv[0], int(rv[1]) + 1); new['revised_at'] = TODAY
         jio.save(p, new, fmt)
