@@ -33,7 +33,7 @@ edit(fp['hixhgyrw4vgi'],f,'補籍貫「長洲」（CBDB 566522 index_addr，姓�
 # 4 吳居厚 误挂 CBDB
 def f(d):
     assert d['external_ids']['cbdb_id']==41082
-    del d['external_ids']['cbdb_id']
+    del d['external_ids']['cbdb_id']; d['suppressed_fields']=['cbdb_id']
     m=d.get('external_ids_meta') or {}
     for k in ('cbdb_match','cbdb_source'): m.pop(k,None)
     if not m: d.pop('external_ids_meta',None)
