@@ -34,16 +34,9 @@
       }
     ]
   },
-  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/2ub71sh6jkye8lag）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。\n2026-11-02 退回：此前據正史傳首名字唯一匹配補的籍貫／生卒，條無該史出處、無獨立佐證，校準錯配率約 22%，撤回待有硬證再補。\n\n2026-11-13 P5：據《晚晴簃詩匯》卷149小傳補籍貫（旁證：字號；全庫同名同代候選1人）。\n\n2026-11-13 P5：據《晚晴簃詩匯》卷149小傳補出處（旁證：字號、籍貫；全庫同名同代候選1人）。",
-  "external_ids": {
-    "cbdb_id": 54432
-  },
-  "external_ids_meta": {
-    "cbdb_match": "auto_v2",
-    "cbdb_source": "v2:name+period"
-  },
-  "revision": "1.0.5",
-  "revised_at": "2026-11-15",
+  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/2ub71sh6jkye8lag）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。\n2026-11-02 退回：此前據正史傳首名字唯一匹配補的籍貫／生卒，條無該史出處、無獨立佐證，校準錯配率約 22%，撤回待有硬證再補。\n\n2026-11-13 P5：據《晚晴簃詩匯》卷149小傳補籍貫（旁證：字號；全庫同名同代候選1人）。\n\n2026-11-13 P5：據《晚晴簃詩匯》卷149小傳補出處（旁證：字號、籍貫；全庫同名同代候選1人）。\n\n2026-12-04 清代經史第二輪作者考證：原繫 CBDB 54432（張之萬，1811–1897，南皮）與本條自身著作之最早版本年（[1616, 1644]）相斥（生於最早版本年之後），判為誤配，解除 cbdb_id（列入 suppressed_fields，補空槽腳本勿再回填）；同時刪由其轉錄之 wikidata_id（如有）。證據見 .claude/qa/qing-jingshi-r2-author/cbdb-unlink-evidence.tsv。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "native_place_entity_id": "hixicl89kv7j",
   "dates": {
     "floruit": [
@@ -51,5 +44,8 @@
       1644
     ],
     "basis": "據版本年推：《月季花譜》現存最早著錄版本年1644，約活動於1616–1644間（推定，非生卒）"
-  }
+  },
+  "suppressed_fields": [
+    "cbdb_id"
+  ]
 }
