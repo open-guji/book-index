@@ -25,7 +25,6 @@
     }
   ],
   "id": "d59f2q4mf3sw",
-  "loss_status": "lost",
   "ai_note": "loss_status 判為 lost，據本記錄之描述／著錄語：「自太公而下註傳尤多今集諸家之説合為一書若太公范蠡鬼谷子諸葛亮張良李筌李合李鑒李鋭」。此值為機讀所生（scripts/loss_status.py），非逐條精校，覆核時以本欄之據為準。\n\n2026-08-20 卷數補全專項：本條原無 juan_count，而所繫著錄之 title_info 以本書之題起首而綴卷數，全庫諸著錄所給之數一致（一卷），今據以補。\n\n2026-08-25 無斷代批次收尾（坑32）：本條所繫著錄止於題與卷數，不著撰人，故 authors 明寫空陣列——空陣列即「已考而無撰人」，與「缺鍵＝未考／未填」相別（SCHEMA〈無撰人 Work 非缺陷〉，全庫兩萬七千餘條無撰人，志書體例本不著）。**此謂「本條之著錄不著撰人」，非謂其書必無撰人可考**——他日若得他源之證（本傳、提要、輯本序之屬），仍當補之。\n\n2026-11-13 L0 併條（rule=L0 第四轮 近似题名（一侧／两侧无撰人）：子 agent 判 A，机械剔除撰人不一、前判存疑与仅凭书目著录题名卷数者，盲检 34/40 SAME（6 UNSURE 一类已整体剔除））：併 d59fyj8p6874《集註陰符經》 入本條。N56:同一卷，崇文總目述十一家集注含李筌，與總目原始責任者串「唐李筌等」相合",
   "measures": [
     {
@@ -36,8 +35,13 @@
   "measure_info": "一卷",
   "period_upper": "sui-tang",
   "period_upper_basis": "catalog_bound：所繫諸志中最緊者為《新唐書藝文志》（宋歐陽修等（1060），著錄唐代著述），故不晚於 sui-tang",
-  "revision": "1.0.0",
-  "revised_at": "2026-08-25",
+  "loss_status": "partially_extant",
+  "loss_status_evidence": {
+    "basis": "2026-12-04 复核：原判 lost，但库中已有该书的 Book（辑本、丛书本或传本），文本可读，不符合「几乎没有直接引用」的全佚判准，改为 partially_extant。",
+    "note": "是否有完整传本未逐条核；若有完整传本，改 extant。"
+  },
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "dynasty": "唐",
   "dynasty_basis": "與 period 同源判定，見 period_basis（该条朝代与时代轴出自同一依据）",
   "period": "sui-tang",

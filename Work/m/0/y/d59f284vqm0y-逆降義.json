@@ -3,7 +3,6 @@
   "type": "work",
   "title": "逆降義",
   "id": "d59f284vqm0y",
-  "loss_status": "lost",
   "measure_info": "三卷",
   "indexed_by": [
     {
@@ -48,8 +47,13 @@
   "dynasty_basis": "author_propagation:唯一作者朝代",
   "period": "nanbeichao",
   "period_basis": "據 authors[0].dynasty「南朝宋」——撰人自《隋書經籍志》注文逐題抽出（見 authors[].name_basis）。本條原上限 nanbeichao，今得撰人，定作 nanbeichao。",
-  "revision": "1.0.0",
-  "revised_at": "2026-08-24",
+  "loss_status": "partially_extant",
+  "loss_status_evidence": {
+    "basis": "2026-12-04 复核：原判 lost，但库中已有该书的 Book（辑本、丛书本或传本），文本可读，不符合「几乎没有直接引用」的全佚判准，改为 partially_extant。",
+    "note": "是否有完整传本未逐条核；若有完整传本，改 extant。"
+  },
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "measures": [
     {
       "unit": "卷",
