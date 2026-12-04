@@ -49,14 +49,7 @@
       "juan_count": "十二卷"
     }
   ],
-  "description": {
-    "text": "王哲撰。十二卷。見著錄於《國史經籍志》《經義考》。《經義考》列於春秋。其著錄之文，《國史經籍志》作「《春秋通義》十二卷（王哲）」。《國史經籍志》明焦竑撰；《經義考》清朱彝尊撰——本書之目賴之以存。",
-    "sources": [
-      "國史經籍志",
-      "經義考"
-    ]
-  },
-  "ai_note": "从卷二 ambiguous 新建：unresolved\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j96h8rw86pzc`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-08-25 J22：loss_status 據《經義考》「佚」判之——見 loss_status_basis。\n\n2026-09-06 qa-sweep/ming U 類訂正（撤回本道稍早 C 批之誤判）：period「ming」→「song」，撰人代「明」→「北宋」。《春秋通義》實為北宋王晢（1011–1093）之作，非明人王哲。原值：period=\"ming\"，dynasty=\"明\"。",
+  "ai_note": "从卷二 ambiguous 新建：unresolved\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j96h8rw86pzc`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-08-25 J22：loss_status 據《經義考》「佚」判之——見 loss_status_basis。\n\n2026-09-06 qa-sweep/ming U 類訂正（撤回本道稍早 C 批之誤判）：period「ming」→「song」，撰人代「明」→「北宋」。《春秋通義》實為北宋王晢（1011–1093）之作，非明人王哲。原值：period=\"ming\"，dynasty=\"明\"。\n\n2026-12-04 宋精整：撤回機讀樣板體 description（純由題名、撰人、卷數與著錄語拼裝，無提要材料；原文見 .claude/qa/song-jingzheng/撤回样板体清单.tsv）。",
   "id": "d59f2ne361ab",
   "measures": [
     {
@@ -75,6 +68,6 @@
   "loss_status_evidence": {
     "basis": "據《經義考》按語判「佚」（朱彝尊十七世紀之見聞）——本條別無「四庫全書存目叢書」「續修四庫全書」等今人整理重印全本之源與之牴觸，可信。"
   },
-  "revision": "1.0.0",
-  "revised_at": "2026-08-25"
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04"
 }

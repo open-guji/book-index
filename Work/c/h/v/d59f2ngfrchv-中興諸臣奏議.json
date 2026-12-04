@@ -31,15 +31,9 @@
   ],
   "period": "song",
   "period_basis": "2026-09-06 qa-sweep/ming C 類·斷代訂正：本條著錄於《宋史藝文志》——該志錄宋人之作。撰人「李壁」出宋志頂真格所抽（見 authors[].name_basis）。本條舊 period=ming，其 period_basis 自書「據撰人「李壁」（entity `1j96keljsyadc`，代「明」）」，而今 production 之同一 entity hixhd2h9bnlf 代作「宋」，所據之值已不存。今改依著錄。原值：period=「ming」、dynasty=「明」。",
-  "description": {
-    "text": "李壁撰。見著錄於《宋史藝文志》。其著錄之文，《宋史藝文志》作「（（洪適、遵、邁撰））李壁《中興諸臣奏議》四百五十卷」。本書惟《宋史藝文志》一志著錄，別無他證。《宋史藝文志》元脫脫等修——本書之目賴之以存。",
-    "sources": [
-      "宋史藝文志"
-    ]
-  },
-  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j96keljsyadc`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-09-06 qa-sweep/ming C 類·斷代訂正：period「ming」→「song」。據見 period_basis。",
+  "ai_note": "2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-08-25 J21：authors[0].dynasty 缺值，據所繫 entity `1j96keljsyadc`.dynasty「明」propagate 補齊；work.dynasty 同步。\n\n2026-09-06 qa-sweep/ming C 類·斷代訂正：period「ming」→「song」。據見 period_basis。\n\n2026-12-04 宋精整：撤回機讀樣板體 description（純由題名、撰人、卷數與著錄語拼裝，無提要材料；原文見 .claude/qa/song-jingzheng/撤回样板体清单.tsv）。",
   "dynasty": "趙宋",
   "dynasty_basis": "author_propagation:authors 已判「趙宋」",
-  "revision": "1.0.0",
-  "revised_at": "2026-08-25"
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04"
 }
