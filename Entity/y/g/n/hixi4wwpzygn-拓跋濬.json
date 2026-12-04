@@ -9,8 +9,9 @@
   "native_place": "平城",
   "native_place_basis": "CBDB 31008 index_addr（2026-11-01 A 档补）",
   "dates": {
-    "death": 466,
-    "basis": "CBDB 生卒（批A-前置.tsv）"
+    "death": 465,
+    "basis": "CBDB 生卒（批A-前置.tsv）；維基百科（zh）；A12 2026-12-04 改：維基百科與 Wikidata 同作此年（原值疑為農曆紀年）",
+    "birth": 440
   },
   "period": "nanbeichao",
   "external_ids": {
@@ -21,20 +22,35 @@
     "cbdb_match": "auto_dy_unique",
     "cbdb_source": "name_exact+dy_match+unique（批A-前置.tsv）"
   },
-  "ai_note": "批A（overview#588）：據帝王年號對照表（北魏）與需求單建檔；CBDB 31008 名＋朝代唯一吻合，與對照表兩源互證。 2026-10-13 修：CBDB 生年空值曾誤寫為 0，已撤去 birth，僅留 death。\n\n2026-10-26 A12 L6 帝王稱號：補廟號、帝號別名（北魏文成帝），補身份、說明（據本庫年號條）；回填年號條 ruler.entity_id。 帝號通稱據本庫年號條說明補；維基中文條目未讀，廟號、諡號全稱多待補。\n\n2026-11-01 A 檔補字段：據所繫 cbdb_id=31008（有硬證：書名／生卒／別名對上）補入空槽——籍貫「平城」。既有之值一概未動。\n\n2026-11-01 A 檔補 Wikidata：經 Wikidata P497（CBDB ID）反查 cbdb_id=31008，唯一對應 Q1074798，且 Wikidata 標籤與本條名稱相符。",
-  "revision": "1.0.3",
-  "revised_at": "2026-11-01",
+  "ai_note": "批A（overview#588）：據帝王年號對照表（北魏）與需求單建檔；CBDB 31008 名＋朝代唯一吻合，與對照表兩源互證。 2026-10-13 修：CBDB 生年空值曾誤寫為 0，已撤去 birth，僅留 death。\n\n2026-10-26 A12 L6 帝王稱號：補廟號、帝號別名（北魏文成帝），補身份、說明（據本庫年號條）；回填年號條 ruler.entity_id。 帝號通稱據本庫年號條說明補；維基中文條目未讀，廟號、諡號全稱多待補。\n\n2026-11-01 A 檔補字段：據所繫 cbdb_id=31008（有硬證：書名／生卒／別名對上）補入空槽——籍貫「平城」。既有之值一概未動。\n\n2026-11-01 A 檔補 Wikidata：經 Wikidata P497（CBDB ID）反查 cbdb_id=31008，唯一對應 Q1074798，且 Wikidata 標籤與本條名稱相符。\n\n2026-12-04 A12 帝王整理：據中文維基百科〈魏文成帝〉信息框，補諡號文成皇帝、廟號高宗；補生440；更正卒年466改465（維基百科與 Wikidata 同；原值疑為農曆紀年）；說明補在位年。",
+  "revision": "1.0.4",
+  "revised_at": "2026-12-04",
   "alt_names": [
     {
       "name": "北魏文成帝",
       "type": "別名",
       "note": "通稱"
+    },
+    {
+      "name": "文成皇帝",
+      "type": "諡號"
+    },
+    {
+      "name": "高宗",
+      "type": "廟號",
+      "ambiguous": true
     }
   ],
   "title_or_office": "皇帝",
   "description": {
-    "text": "北魏皇帝，年號興安（452–454）、興光（454–455）、太安（455–459）、和平（460–465）。",
-    "sources": []
+    "text": "北魏皇帝，年號興安（452–454）、興光（454–455）、太安（455–459）、和平（460–465）。在位452–465。",
+    "sources": [
+      {
+        "name": "維基百科",
+        "type": "url",
+        "details": "https://zh.wikipedia.org/wiki/魏文成帝"
+      }
+    ]
   },
   "native_place_entity_id": "hixicnvjgfy1"
 }
