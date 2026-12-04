@@ -80,6 +80,9 @@ def plan(books, ents, seal_ids):
                     continue
                 text, color, shape = items[0]
                 hit = by_text.get(sc.norm(text), [])
+                if len(hit) > 1:   # 同文异印：条上形色俱全且与书上著录相合的恰一枚才取；否则不写
+                    ok = [h for h in hit if classify(text, color, shape, h, info) == 'ok']
+                    hit = ok if len(ok) == 1 else hit
                 if len(hit) != 1 or hit[0] not in seal_ids:
                     continue
                 sid = hit[0]
