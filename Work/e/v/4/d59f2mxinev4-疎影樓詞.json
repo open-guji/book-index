@@ -17,7 +17,7 @@
       "書目答問"
     ]
   },
-  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·G 類重出併條（坑28）：`d59f2mw5n5kx`（\"疎影樓詞五卷(存四卷)\"） 併入本條——皆同一撰人（entity_id 相同）之同書異刻／異目著錄，剝去卷數殘綴後題名相同（「奏議一卷首」「附錄」「續集」「補遺」「卷首」之屬皆版本著錄語綴於題末，非別書）。indexed_by／resources 已去重併入，Books 已改指本條，被併者之記錄檔與索引項刪去，其 entity.works 之對應項移除。",
+  "ai_note": "本 Work 條目從《中華再造善本》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·G 類重出併條（坑28）：`d59f2mw5n5kx`（\"疎影樓詞五卷(存四卷)\"） 併入本條——皆同一撰人（entity_id 相同）之同書異刻／異目著錄，剝去卷數殘綴後題名相同（「奏議一卷首」「附錄」「續集」「補遺」「卷首」之屬皆版本著錄語綴於題末，非別書）。indexed_by／resources 已去重併入，Books 已改指本條，被併者之記錄檔與索引項刪去，其 entity.works 之對應項移除。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "id": "d59f2mxinev4",
   "indexed_by": [
     {
@@ -56,8 +56,8 @@
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "wikimedia-commons-xuxiu",
@@ -69,6 +69,29 @@
       "types": [
         "image"
       ]
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585774989897730",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585774989897730",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585774989897730",
+        "edition": "清道光刻本",
+        "call_number": "847.7/994.5",
+        "census_no": "620000-1101-0009592"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585774989897730": {
+      "label": "甘肅省圖書館藏本（書目）：清道光刻本"
+    }
+  }
 }

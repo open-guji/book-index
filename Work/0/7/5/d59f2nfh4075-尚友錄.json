@@ -245,6 +245,24 @@
         "call_no": "T 2257 0277",
         "edition": "No place, unknown, or undetermined 1666"
       }
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585770418106369",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585770418106369",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585770418106369",
+        "edition": "明天啟刻本",
+        "call_number": "2756",
+        "census_no": "620000-1101-0008194"
+      }
     }
   ],
   "measures": [
@@ -258,7 +276,7 @@
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条、柏林國圖 1 条、美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接",
+  "ai_note": "[ming-round1: author.dynasty 集合=['明'] → dynasty=明]\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-10-15 R3 馆藏挂接：按确定档补挂 內閣文庫 3 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条、柏林國圖 1 条、美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "description": {
     "text": "廖用賢（明）編。二十二卷。見著錄於《欽定四庫全書總目》《四庫全書存目叢書》。《四庫全書存目叢書》列於子部。其著錄之文，《四庫全書存目叢書》作「《尚友錄》二十二卷」。《欽定四庫全書總目》清乾隆間館臣修——本書之目賴之以存。",
     "sources": [
@@ -266,13 +284,18 @@
       "四庫全書存目叢書"
     ]
   },
-  "revision": "1.4.0",
-  "revised_at": "2026-11-15",
+  "revision": "1.5.0",
+  "revised_at": "2026-12-04",
   "related_works": [
     {
       "id": "d59fyvbt1q80",
       "relation": "related",
       "note": "史部E另立（anon）：總目記錄「尚友錄」（無作者）與既有 Work 題名相同或相近而不可證同書（记录无作者、目标 Work 有作者且卷数不符／缺：不能证同作者，默认另立＋related），判為不同著作（不並）；互為相關。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585770418106369": {
+      "label": "甘肅省圖書館藏本（書目）：明天啟刻本"
+    }
+  }
 }

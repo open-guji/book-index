@@ -59,9 +59,9 @@
   "period_upper_basis": "catalog_bound：所繫諸志中最緊者為《隋書經籍志》（唐長孫無忌等，成於顯慶元年（656）），故不晚於 sui-tang",
   "period": "qin-han",
   "period_basis": "撰人朝代闕，據其 Entity「戴德」之 period 傳播；上限 sui-tang 覆驗不相斥（2026-08-22 C1）",
-  "ai_note": "2026-08-24 兩漢H8（斷代收尾）：撰人 dynasty 補正——戴德補「西漢」。無考者仍留空／留「漢」，不強判。\n\n2026-09-07 題之歸一：原題作「夏小正戴德撰」，撰人「戴德」誤入題中。撰人當在 authors，入題則同書異錄、匹配落空（經驗 3.64）。今題取「夏小正」，原題存 additional_titles。\n\n2026-11-13 L0 併條（rule=L0 D待并：book-text 引用已同步改指 keeper 后并）：併 d59fybd3g740《夏小正》 入本條。原登 D待并（判同书、兩側被 book-text 引用）；book-text 引用與文本已由 A33 改歸 keeper（dev 5a32c3b2）。說郛子目role異常串「戴德傳」，戴德條總目版本表列「說郛本」，總目互見",
-  "revision": "1.0.1",
-  "revised_at": "2026-09-07",
+  "ai_note": "2026-08-24 兩漢H8（斷代收尾）：撰人 dynasty 補正——戴德補「西漢」。無考者仍留空／留「漢」，不強判。\n\n2026-09-07 題之歸一：原題作「夏小正戴德撰」，撰人「戴德」誤入題中。撰人當在 authors，入題則同書異錄、匹配落空（經驗 3.64）。今題取「夏小正」，原題存 additional_titles。\n\n2026-11-13 L0 併條（rule=L0 D待并：book-text 引用已同步改指 keeper 后并）：併 d59fybd3g740《夏小正》 入本條。原登 D待并（判同书、兩側被 book-text 引用）；book-text 引用與文本已由 A33 改歸 keeper（dev 5a32c3b2）。說郛子目role異常串「戴德傳」，戴德條總目版本表列「說郛本」，總目互見\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-04",
   "additional_titles": [
     "夏小正戴德撰"
   ],
@@ -73,6 +73,24 @@
       ],
       "id": "commons",
       "url": "https://commons.wikimedia.org/wiki/File:CADAL11201690_%E5%A4%8F%E5%B0%8F%E6%AD%A3.djvu"
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585753947074561",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585753947074561",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585753947074561",
+        "edition": "清道光刻本",
+        "call_number": "094.462/21.34",
+        "census_no": "620000-1101-0004179"
+      }
     }
   ],
   "related_works": [
@@ -81,5 +99,10 @@
       "relation": "related",
       "note": "叢書子目（GUJI-94 叢書22，Sabine 10-16）：與同題既有 Work 互設 related，未並；二者是否同書待核。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585753947074561": {
+      "label": "甘肅省圖書館藏本（書目）：清道光刻本"
+    }
+  }
 }

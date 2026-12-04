@@ -45,7 +45,7 @@
       "續修四庫全書"
     ]
   },
-  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·A 類（基準句引不存在之值）：本條 period_basis 稱「據 authors[0].dynasty「清」」而 authors[0]（錢謙益）原無 dynasty 一鍵，是引一不存在之值為據。病源在連書之撰人拆分：本條著錄作「(清)錢謙益撰(清)錢曾箋註」，其式為「(清)甲某撰(清)乙某注」，拆為二人時代字只落到後一人（錢曾），前一人漏之。今據**本條著錄原文所冠之「(清)」**補 authors[0].dynasty=「清」，基準句遂與實錄相符，period=qing 不動（索引 dynasty 本已作「清」，與此相符，無須回寫）。原值：authors[0] 無 dynasty 鍵。",
+  "ai_note": "本 Work 條目從《續修四庫全書》目錄錄入。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-06 qa-sweep/qing·A 類（基準句引不存在之值）：本條 period_basis 稱「據 authors[0].dynasty「清」」而 authors[0]（錢謙益）原無 dynasty 一鍵，是引一不存在之值為據。病源在連書之撰人拆分：本條著錄作「(清)錢謙益撰(清)錢曾箋註」，其式為「(清)甲某撰(清)乙某注」，拆為二人時代字只落到後一人（錢曾），前一人漏之。今據**本條著錄原文所冠之「(清)」**補 authors[0].dynasty=「清」，基準句遂與實錄相符，period=qing 不動（索引 dynasty 本已作「清」，與此相符，無須回寫）。原值：authors[0] 無 dynasty 鍵。\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 1 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
   "measures": [
     {
       "unit": "卷",
@@ -65,19 +65,42 @@
       "types": [
         "image"
       ]
+    },
+    {
+      "id": "gslib",
+      "group": "gslib-1951585779649769474",
+      "group_role": "origin",
+      "name": "甘肅省圖書館古籍普查著錄",
+      "short_name": "甘肅古籍",
+      "url": "https://zszy.gslib.com.cn/toCensusBook/1951585779649769474",
+      "types": [
+        "catalog"
+      ],
+      "details": "甘肅省圖書館古籍普查書目著錄，無線上影像",
+      "metadata": {
+        "gslib_record": "1951585779649769474",
+        "edition": "清宣統鉛印本",
+        "call_number": "821.17/935",
+        "census_no": "620000-1101-0010762"
+      }
     }
   ],
   "period": "qing",
   "period_basis": "據 authors[0].dynasty「清」",
   "dynasty": "清",
   "dynasty_basis": "qing_round1:period=qing 且非通用作者 dynasty 唯一为「清」",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "related_works": [
     {
       "id": "d59fyf8rty4g",
       "relation": "related",
       "note": "P11 批1（Sabine 判定）：總目題名「投筆集一卷」較候選 Work「投筆集箋注」多出限定（箋注），判為不同著作（選本／批本／注本等），不並；互為相關。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "gslib-1951585779649769474": {
+      "label": "甘肅省圖書館藏本（書目）：清宣統鉛印本"
+    }
+  }
 }
