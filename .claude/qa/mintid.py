@@ -100,6 +100,7 @@ LANE_MACHINE = {
     "sj-place": 1964,   # SJ 史记专名复核：库无地名补建（2026-12-04 登記；領前實掃全庫 1964 為 0 條；只鑄 Entity）
     "a12-reign": 1909,   # A12 年號補建（漢文景前元／後元等；2026-12-04 登記；領前實掃全庫 1909 為 0 條）
     "qtw-people": 1963,   # 全唐文 001–060 库无同名3–4字完整人名新建（2026-12-04；领前实扫全库 1963 为 0 条）
+    "song-r2-author": 1965,  # 宋代精整第二轮·作者：据經義考等补撰人时新建人物（2026-12-04 登記；領前實掃全庫 Entity 1965 號為 0 條；1964 已被 sj-place 領用）
     "a11-jinshi": 1904,  # A11 金石简帛等非书籍载体：原石／原器 Book 与新出碑志 Work（2026-11-30；领前实扫全库 1904 为 0 条）
 }
 
@@ -114,7 +115,7 @@ LANE_KINDS = {
     "wake-a": {"Book"}, "wake-b": {"Book"}, "wake-c": {"Book"}, "wake-d": {"Book"},
     "wake-e": {"Book"}, "wake-f": {"Book"}, "wake-g": {"Book"}, "wake-h": {"Book"},
     "a11-pm-sjy2": {"Work", "Entity"},
-    "sj-place": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"},
+    "sj-place": {"Entity"}, "song-r2-author": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"},
 }
 RETIRED = {
     "a11-pm-sjy", "a11-bookpart", "a11-laozi", "a12-l9", "a12-o9", "a12-b55",
