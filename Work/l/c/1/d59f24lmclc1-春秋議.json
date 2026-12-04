@@ -46,6 +46,18 @@
       "author_info": "何休",
       "section": "傳論",
       "juan_count": "十卷"
+    },
+    {
+      "source": "經義考",
+      "source_bid": "d59f2mel8d1d",
+      "title_info": "《春秋議》",
+      "summary": "隋志十卷",
+      "section": "春秋",
+      "juan": "卷一百七十二",
+      "page": "KR2n0011_WYG_172-17a",
+      "attested_status": "lost",
+      "attested_status_raw": "佚",
+      "attested_status_note": "此是朱彝尊所判，非本庫之判，故不改本記錄之 loss_status。四庫御製題論此書曰「所注闕佚未見者，今四庫所録往往其書尚存」——其判是十七世紀一人之見聞。「未見」尤非亡佚，是朱氏未見其書。"
     }
   ],
   "description": {
@@ -76,10 +88,16 @@
   "measure_info": "十卷",
   "period": "qin-han",
   "period_basis": "據 authors[0].dynasty「東漢」（原authors[0]缺dynasty欄位，2026-08-11西漢探勘延伸階段據所繫Entity補入）",
-  "ai_note": "2026-08-24 簡轉繁（三分判準，見 known-issues/簡轉繁過度轉換.md）：description 中無歧義之簡體逕轉（义问）；繁體本字一律不轉（占卜之占、閭里之里、辟穀之辟、凌氏之凌、咸豐之咸、群之通行體、注疏之注、秘之通行體）。\n\n2026-09-07 題之歸一：原題作「春秋議何休撰」，撰人「何休」誤入題中。撰人當在 authors，入題則同書異錄、匹配落空（經驗 3.64）。今題取「春秋議」，原題存 additional_titles。\n\n2026-09-26 K3道《補後漢書藝文志》（侯康）整理：收「何休春秋議十卷」一节，撰人有据。\n\n2026-12-04 秦漢精整批3-A：改寫 description，據本條 indexed_by 所載各志著錄原文寫成，未引庫外材料。原 description「何休撰。）徐邈《答春秋穀梁義》三卷薄叔玄《問穀梁義》二卷（梁四卷。」。 待核：原 description 為隋志他條注文的斷句殘片，已換寫。",
+  "ai_note": "2026-08-24 簡轉繁（三分判準，見 known-issues/簡轉繁過度轉換.md）：description 中無歧義之簡體逕轉（义问）；繁體本字一律不轉（占卜之占、閭里之里、辟穀之辟、凌氏之凌、咸豐之咸、群之通行體、注疏之注、秘之通行體）。\n\n2026-09-07 題之歸一：原題作「春秋議何休撰」，撰人「何休」誤入題中。撰人當在 authors，入題則同書異錄、匹配落空（經驗 3.64）。今題取「春秋議」，原題存 additional_titles。\n\n2026-09-26 K3道《補後漢書藝文志》（侯康）整理：收「何休春秋議十卷」一节，撰人有据。\n\n2026-12-04 秦漢精整批3-A：改寫 description，據本條 indexed_by 所載各志著錄原文寫成，未引庫外材料。原 description「何休撰。）徐邈《答春秋穀梁義》三卷薄叔玄《問穀梁義》二卷（梁四卷。」。 待核：原 description 為隋志他條注文的斷句殘片，已換寫。\n\n2026-12-04 lane-B 併條（rule=同題同卷）：併 d59f2prfn5z4《春秋議》 入本條。春秋議：經義考引隋志十卷即此",
   "revision": "1.3.0",
   "revised_at": "2026-12-04",
   "additional_titles": [
     "春秋議何休撰"
-  ]
+  ],
+  "period_upper": "sui-tang",
+  "period_upper_basis": "catalog_bound：《經義考》之著錄語作「隋志十卷」，是朱彝尊記《隋書·經籍志》著錄本書。一書見於某志，其時代不得晚於該志（SCHEMA〈period_upper〉上限之六源第一），故上限 sui-tang。**只是上限，不得當下限用**——早期志書亡佚極多，一部漢代之書可能遲至《宋史·藝文志》方首見著錄。此是轉引：所據非該志原文，是朱彝尊之引，覆按時當回原志。",
+  "loss_status": "lost",
+  "loss_status_evidence": {
+    "basis": "2026-12-01 推断，未逐条覆核：本条仅见于《經義考》著录，不见于《中國古籍總目》、四库、续修四库等现存书目，库中无 Book、无资源链接，无同题现存条；《经义考》判为佚。依「几乎没有直接引用即全佚」判为 lost；后见引用或传本，改 partially_extant／extant。"
+  }
 }

@@ -30,9 +30,9 @@
       "summary": "共 2 個版本：清道光十三年蔣文勳梅花庵刻本（上海圖書館、南京圖書館、天津圖書館、北京大學圖書館）；清抄本（國家圖書館、南京圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：u2uzxema363jvqfx、0adi1x4kns0aqwwg\nE6 第 414 批新建（hold 清零：E；原 hold 原因：-）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-26",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：u2uzxema363jvqfx、0adi1x4kns0aqwwg\nE6 第 414 批新建（hold 清零：E；原 hold 原因：-）\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 NDL 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "ndl",
@@ -46,6 +46,27 @@
         "ndl_record": "pid2609216",
         "edition": "道光13刊(梅華菴藏板)"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-er_xiang_qin_pu",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/er_xiang_qin_pu/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "er_xiang_qin_pu",
+        "holder": "日本国立国会图书馆",
+        "edition": "清道光十三年（癸巳 1833）刊本"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-er_xiang_qin_pu": {
+      "label": "日本国立国会图书馆藏本：清道光十三年（癸巳 1833）刊本"
+    }
+  }
 }

@@ -22,7 +22,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1evjy74f1njsw(王德信關漢卿)（不同作者，故新建獨立 Work）。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 6 取自 `measure_info`「六冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-10-02 lane-B 併條（rule=T64同書重條）：併 d59f2j5992bl《西廂記》 入本條。西廂記×2：題同；撰人王實甫＝王德信（元；再造善本條 ai_note「元王德信（實甫）撰，關漢卿續其第五本」），關漢卿續為再造善本條所載之役；版本同為凌氏朱墨套印本（故宮條「明烏程凌氏刊朱墨套印本」、再造善本條「明淩濛初刻朱墨套印本」）。保留 d59f2j4v7dvl（authors 帶 entity_id，繫 Book 2 部）。\n\n2026-10-02 T64 善後：併入之再造善本條（王德信撰、關漢卿續）所載「關漢卿續」之役，補入 authors（未繫 entity_id，同原條）；「王德信」即王實甫（entity 已併）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 索引中尚有同名異書：1evjy74f1njsw(王德信關漢卿)（不同作者，故新建獨立 Work）。 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 6 取自 `measure_info`「六冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-10-02 lane-B 併條（rule=T64同書重條）：併 d59f2j5992bl《西廂記》 入本條。西廂記×2：題同；撰人王實甫＝王德信（元；再造善本條 ai_note「元王德信（實甫）撰，關漢卿續其第五本」），關漢卿續為再造善本條所載之役；版本同為凌氏朱墨套印本（故宮條「明烏程凌氏刊朱墨套印本」、再造善本條「明淩濛初刻朱墨套印本」）。保留 d59f2j4v7dvl（authors 帶 entity_id，繫 Book 2 部）。\n\n2026-10-02 T64 善後：併入之再造善本條（王德信撰、關漢卿續）所載「關漢卿續」之役，補入 authors（未繫 entity_id，同原條）；「王德信」即王實甫（entity 已併）。\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 巴伐利亞 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 書格 馆藏挂接：按确定档补挂 書格 1 条（影像）。依据见 book_index_json library_data/书格；书格页「收藏来源」原馆链接直连＋匹配引擎确定档。",
   "measures": [
     {
       "unit": "冊",
@@ -35,8 +35,8 @@
   "period_basis": "據 authors[0].dynasty「元」",
   "dynasty": "元",
   "dynasty_basis": "author_propagation",
-  "revision": "1.6.0",
-  "revised_at": "2026-11-15",
+  "revision": "1.7.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "name": "维基文库",
@@ -210,6 +210,22 @@
         "call_no": "TJ 5668 1007 (1-2)",
         "edition": "Japan 1894"
       }
+    },
+    {
+      "id": "shuge",
+      "group": "shuge-xi_xiang_ji",
+      "group_role": "origin",
+      "name": "書格",
+      "short_name": "書格",
+      "url": "https://www.shuge.org/view/xi_xiang_ji/",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "shuge_slug": "xi_xiang_ji",
+        "holder": "日本内阁文库",
+        "edition": "明末乌程凌氏刊朱墨套印本"
+      }
     }
   ],
   "indexed_by": [
@@ -228,5 +244,10 @@
       "relation": "related",
       "note": "總目記錄無具名主責任者（記佚名），與既有 Work 題名相同，依錄入優先與 Sabine 規則不據題名並，另立；互為相關，待有責任者證據再議。"
     }
-  ]
+  ],
+  "resource_groups": {
+    "shuge-xi_xiang_ji": {
+      "label": "日本内阁文库藏本：明末乌程凌氏刊朱墨套印本"
+    }
+  }
 }
