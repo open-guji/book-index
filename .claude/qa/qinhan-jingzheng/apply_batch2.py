@@ -21,15 +21,16 @@ for wid,text,note,srcs in B:
     if miss: print('SRC DROP',wid,d['title'],miss); srcs=[x for x in srcs if x in have]
     if not srcs: print('NO SRC',wid,d['title']); bad+=1; continue
     old=((d.get('description') or {}).get('text') or '').strip()
+    if text is None: FORCE.add(wid); text=old
     if len(old)>=30 and wid not in FORCE: print('HAS DESC',wid,d['title'],len(old)); bad+=1; continue
-    if not (50<=len(text)<=350): print('LEN',wid,d['title'],len(text))
+    if not (50<=len(text)<=350) and len(text)!=len(old): print('LEN',wid,d['title'],len(text))
     if apply:
         new={}
         for k,v in d.items():
             if k=='description': new[k]={'text':text,'sources':srcs}; continue
             if k in ('ai_note','revision') and 'description' not in new: new['description']={'text':text,'sources':srcs}
             new[k]=v
-        n=f'2026-12-04 秦漢精整{label}：{"改寫" if old else "補"} description，據本條 indexed_by 所載各志著錄原文寫成，未引庫外材料。'+(f'原 description「{old}」。' if old else '')
+        n=(f'2026-12-04 秦漢精整{label}：補 description.sources（正文不動），據本條 indexed_by。' if text==old else f'2026-12-04 秦漢精整{label}：{"改寫" if old else "補"} description，據本條 indexed_by 所載各志著錄原文寫成，未引庫外材料。'+(f'原 description「{old[:120]}」。' if old else ''))
         if note: n+=' 待核：'+note
         jio.addnote(new,n)
         rv=(d.get('revision') or '1.0.0').split('.'); new['revision']='%s.%d.0'%(rv[0],int(rv[1])+1); new['revised_at']=TODAY
