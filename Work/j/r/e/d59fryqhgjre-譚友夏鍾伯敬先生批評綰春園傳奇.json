@@ -30,9 +30,9 @@
       "summary": "共 1 個版本：明末還麟齋刻還讀齋印本（上海圖書館、國家圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rjzbpm4qxq417ahs\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-24",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：rjzbpm4qxq417ahs\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-12-04 哈佛燕京存疑升档 馆藏挂接：按确定档补挂 哈佛燕京 1 条（影像或书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京存疑升档-20261204.md。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-04",
   "resources": [
     {
       "id": "nlc",
@@ -46,6 +46,27 @@
         "nlc_fid": "412000001252",
         "edition": "明[1368-1644]"
       }
+    },
+    {
+      "id": "harvard",
+      "group": "harvard-990101611620203941",
+      "group_role": "origin",
+      "name": "哈佛大學圖書館 哈佛燕京圖書館",
+      "short_name": "哈佛",
+      "url": "https://nrs.harvard.edu/urn-3:FHCL:3589303",
+      "types": [
+        "image"
+      ],
+      "metadata": {
+        "harvard_record": "990101611620203941",
+        "call_no": "T 5690 3129",
+        "edition": "China 1911"
+      }
     }
-  ]
+  ],
+  "resource_groups": {
+    "harvard-990101611620203941": {
+      "label": "哈佛燕京藏本：China 1911"
+    }
+  }
 }
