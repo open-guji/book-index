@@ -45,7 +45,7 @@
       "juan_count": "一卷"
     }
   ],
-  "ai_note": "同名異書：已有 Work 作者為 [('後蒼', '清'), ('劉瓛', '')]，本條作者 姜氏（元），另建 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-10 撰人字首式重出候選覆核：1evgoqsti883k（撰人折入題名之異寫）併入本條（同題同撰人）。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-05 泛稱 entity 解繫：撰人「姜氏」係泛稱（有姓無名），解去所繫之 entity hixhd2h9bgxy 並撤其代——志書書「某氏」正因不知其名，泛稱不當立為一具體之人，其代亦無所據。（撰人之名仍存，志書原文如此。）\n\n2026-09-06 qa-sweep/liaojinyuan A 類「引不存在之值為據」：period_basis 舊句作「據 authors[0].dynasty「元」」，而 authors[0]（姜氏）本無 dynasty 一欄（PITFALLS 坑 1 第三型）。今改依著錄立據——《補遼金元藝文志》「元姜氏孝經說一卷」，著錄語自帶朝代字「元」，period 不改。同時據此補 authors[0].dynasty「元」。原值：period_basis「據 authors[0].dynasty「元」」、authors[0].dynasty 闕。",
+  "ai_note": "同名異書：已有 Work 作者為 [('後蒼', '清'), ('劉瓛', '')]，本條作者 姜氏（元），另建 [ljy-round1: dynasty null→元; 據 author.dynasty 集合補「元」]\n\n2026-08-10 撰人字首式重出候選覆核：1evgoqsti883k（撰人折入題名之異寫）併入本條（同題同撰人）。\n\n2026-08-24 J11 description 撮自本條所繫之著錄：本欄之文由撰人、卷數、著錄諸志、志按所稱之佚文出處與輯家、存佚五節綴成，**每節皆據本條 indexed_by 之引文，不出其外，亦不臆造**。凡著錄所無者一字不書。此即 curate-dynasty S3〈借力志書〉之法——本時段有姚振宗《三國藝文志》與丁國鈞《補晉書藝文志》二部斷代志之整理本在庫，其按語備載卷數異同、佚文出處與輯家，正可為佚書之 desc 所本。**未覆核原書**。\n\n2026-09-05 泛稱 entity 解繫：撰人「姜氏」係泛稱（有姓無名），解去所繫之 entity hixhd2h9bgxy 並撤其代——志書書「某氏」正因不知其名，泛稱不當立為一具體之人，其代亦無所據。（撰人之名仍存，志書原文如此。）\n\n2026-09-06 qa-sweep/liaojinyuan A 類「引不存在之值為據」：period_basis 舊句作「據 authors[0].dynasty「元」」，而 authors[0]（姜氏）本無 dynasty 一欄（PITFALLS 坑 1 第三型）。今改依著錄立據——《補遼金元藝文志》「元姜氏孝經說一卷」，著錄語自帶朝代字「元」，period 不改。同時據此補 authors[0].dynasty「元」。原值：period_basis「據 authors[0].dynasty「元」」、authors[0].dynasty 闕。\n\n2026-12-04 五代遼金元精整：撤回機讀樣板體 description（僅由撰人、卷數、著錄志書拼成，無實質事實，原文見 .claude/qa/wudai-liaojinyuan-jingzheng/撤回清单.tsv）。",
   "id": "d59f2glaxdky",
   "measures": [
     {
@@ -64,18 +64,10 @@
   "period_basis": "據著錄：《補遼金元藝文志》「元姜氏孝經說一卷」",
   "dynasty": "元",
   "dynasty_basis": "author_propagation",
-  "description": {
-    "text": "姜氏（元）撰。一卷。見著錄於《補遼金元藝文志》《國史經籍志》《經義考》。《經義考》列於孝經。其著錄之文，《國史經籍志》作「《姜氏孝經說》一卷」。本書為《孝經》之注釋，其文附原典以行。《國史經籍志》明焦竑撰；《經義考》清朱彝尊撰——本書之目賴之以存。",
-    "sources": [
-      "補遼金元藝文志",
-      "國史經籍志",
-      "經義考"
-    ]
-  },
   "loss_status": "lost",
   "loss_status_evidence": {
     "basis": "2026-12-04 推断，未逐条覆核：本条仅见于《千頃堂書目》、《國史經籍志》、《經義考》、《補遼金元藝文志》著录，不见于《中國古籍總目》、四库、续修四库等现存书目，库中无 Book、无资源链接。库中虽有同题现存条，但撰人不同（本条：姜氏），判为另一部书，不并。依「几乎没有直接引用即全佚」判为 lost；后见引用或传本，改 partially_extant／extant。"
   },
-  "revision": "1.1.0",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04"
 }
