@@ -154,4 +154,5 @@ def main():
                 d["revised_at"] = __import__("datetime").date.today().isoformat()
             open(p, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=ind) + ("\n" if raw.endswith("\n") else ""))
         print("写入", w_n)
-main()
+if __name__ == "__main__":
+    main()
