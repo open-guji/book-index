@@ -16,16 +16,8 @@
       }
     ]
   },
-  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/zoq2xo8cbbtuqfrv）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。\nwikidata_id Q45485612 據 Wikidata 中文標籤唯一匹配補（生卒落在朝代區間內，2026-12-04）。",
-  "external_ids": {
-    "cbdb_id": 76828,
-    "wikidata_id": "Q45485612"
-  },
-  "external_ids_meta": {
-    "cbdb_match": "auto_v2",
-    "cbdb_source": "v2:name+period"
-  },
-  "revision": "1.1.0",
+  "ai_note": "集部串（GUJI-239 作者实体补建）據《中國古籍總目》責任者（http://data.library.sh.cn/entity/person/zoq2xo8cbbtuqfrv）新建；著錄 1 處，同 uri 視為同一人；未對接 CBDB。\nwikidata_id Q45485612 據 Wikidata 中文標籤唯一匹配補（生卒落在朝代區間內，2026-12-04）。\n\n2026-12-04 清代經史第二輪作者考證：原繫 CBDB 76828（楊紹炯，1801–，高郵州）與本條自身著作之最早版本年（[1730, 1790]）相斥（生於最早版本年之後），判為誤配，解除 cbdb_id（列入 suppressed_fields，補空槽腳本勿再回填）；同時刪由其轉錄之 wikidata_id（如有）。證據見 .claude/qa/qing-jingshi-r2-author/cbdb-unlink-evidence.tsv。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "dates": {
     "floruit": [
@@ -33,5 +25,8 @@
       1790
     ],
     "basis": "據版本年推：《[浙江餘姚]餘姚楊氏宗譜》現存最早著錄版本年1790，約活動於1730–1790間（推定，非生卒）"
-  }
+  },
+  "suppressed_fields": [
+    "cbdb_id"
+  ]
 }
