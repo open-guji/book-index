@@ -16,7 +16,7 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 4 取自 `measure_info`「四冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "ai_note": "本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [sui-tang-round1: dynasty null->唐; 據唯一 author.dynasty「唐」補全]\n\n2026-09-08 撤 `juan_count`（W-juan_count 徑取冊數（欄名是卷而值是冊））：其值 4 取自 `measure_info`「四冊」——**是冊數，不是卷數**。`juan_count` 一欄之義是卷，冊與卷非一物（一冊可含數卷，一卷亦可分數冊），以冊充卷，下游凡按卷數計量者皆受其誤。撤之無所失：冊數在 `measures` 中以 `unit: 冊` 正記，**單位對的那一份還在，撤掉的只是單位錯的那一份**。**不代補卷數**——本條著錄只給了冊數，卷數本不可知；留空是「未著」，填一個數就成了「已考」，那是把不知道記成了知道。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 1 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\nL5 哈佛燕京挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
   "measures": [
     {
       "unit": "冊",
@@ -29,7 +29,7 @@
   "period_basis": "據 authors[0].dynasty「唐」",
   "dynasty": "唐",
   "dynasty_basis": "author_propagation",
-  "revision": "1.7.0",
+  "revision": "1.8.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -119,7 +119,25 @@
         "holder": "慕湘藏書館",
         "call_number": "省一批",
         "edition": "清康熙四十七年(1708)徐氏花溪草堂刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "序，目錄，卷一至卷二"
+        },
+        {
+          "volume": 2,
+          "description": "卷三至卷四"
+        },
+        {
+          "volume": 3,
+          "description": "卷五至卷七"
+        },
+        {
+          "volume": 4,
+          "description": "卷八至卷十"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

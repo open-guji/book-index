@@ -53,11 +53,11 @@
   "measure_info": "一百卷",
   "period_upper": "qing",
   "period_upper_basis": "catalog_bound：唯一著錄源《千頃堂書目》成書於清初（黃虞稷 1629-1691），故不晚於 qing；書內小注無朝代線索，period 留 null 不猜",
-  "ai_note": "撰人切分來源：又條承上。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批2_核对报告.md。\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題焦竑（輯），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 2 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 C3续 更正：臺灣國圖資源中 1 條為合作館藏本（影像經臺灣國圖平臺發佈），label 與 metadata.holder 改寫實際藏館。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 柏克萊 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（berkeley 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
+  "ai_note": "撰人切分來源：又條承上。\n\n2026-10-24 國圖數字古籍重配（存疑檔）：逐條人工式裁決後補掛國圖影像資源（子 agent 逐條核對；抽檢錯掛 0）。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批2_核对报告.md。\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題焦竑（輯），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-10-26 A8 馆藏挂接：按确定档补挂 美國國會 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A8-欧美六馆挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 2 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-10-26 C3续 更正：臺灣國圖資源中 1 條為合作館藏本（影像經臺灣國圖平臺發佈），label 與 metadata.holder 改寫實際藏館。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 柏克萊 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（berkeley 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
   "id": "d59f6ej2a41z",
   "period": "ming",
   "period_basis": "撰人朝代闕，據其 Entity hixhd2h9be0u「楊慎」dynasty「明」period ming（其 dynasty 出處：未記）（A11 2026-11-02 補）",
-  "revision": "1.12.0",
+  "revision": "1.13.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -174,7 +174,73 @@
         "holder": "青島市圖書館",
         "call_number": "省一批",
         "edition": "明萬曆四十五年(1617)刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至五"
+        },
+        {
+          "volume": 2,
+          "description": "卷六至十五"
+        },
+        {
+          "volume": 3,
+          "description": "卷十六至二十二"
+        },
+        {
+          "volume": 4,
+          "description": "卷二十三至二十七"
+        },
+        {
+          "volume": 5,
+          "description": "卷二十八至三十五"
+        },
+        {
+          "volume": 6,
+          "description": "卷三十六至四十二"
+        },
+        {
+          "volume": 7,
+          "description": "卷四十三至四十八"
+        },
+        {
+          "volume": 8,
+          "description": "卷四十九至五十三"
+        },
+        {
+          "volume": 9,
+          "description": "卷五十四至五十九"
+        },
+        {
+          "volume": 10,
+          "description": "卷六十至六十六"
+        },
+        {
+          "volume": 11,
+          "description": "卷六十七至七十四"
+        },
+        {
+          "volume": 12,
+          "description": "卷七十五至八十"
+        },
+        {
+          "volume": 13,
+          "description": "卷八十一至八十五"
+        },
+        {
+          "volume": 14,
+          "description": "卷八十六至九十"
+        },
+        {
+          "volume": 15,
+          "description": "卷九十一至九十四"
+        },
+        {
+          "volume": 16,
+          "description": "卷九十五至一百"
+        }
+      ]
     },
     {
       "id": "berkeley",

@@ -131,7 +131,29 @@
         "holder": "濟寧市兖州區圖書館",
         "call_number": "省二批",
         "edition": "明萬曆間(1573-1620)刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷前、卷一"
+        },
+        {
+          "volume": 2,
+          "description": "卷二"
+        },
+        {
+          "volume": 3,
+          "description": "卷三"
+        },
+        {
+          "volume": 4,
+          "description": "卷四"
+        },
+        {
+          "volume": 5,
+          "description": "卷五"
+        }
+      ]
     },
     {
       "id": "nlc-guji",
@@ -179,12 +201,12 @@
       "國立故宮博物院善本舊籍"
     ]
   },
-  "ai_note": "從 1evkam63vatxc 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhwkft42yo 與 11q37qv4c21hc 同指文淵閣寫本一實物，今併於後者。\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批2_核对报告.md。\n混两部书拆分（2026-11-01）：著录「《證治準繩》•一百二十卷」（欽定四庫全書總目）移到 d59f6eow1l37：四庫總目著錄的是《證治準繩》全書一百二十卷，歸 d59f6eow1l37\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
+  "ai_note": "從 1evkam63vatxc 合併。原註：本 Work 條目從《國立故宮博物院善本舊籍》目錄錄入。 [ming-round1: author.dynasty 集合=['明'] → dynasty=明] 2026-08-21 文淵閣四庫本雙錄歸併：所掛 Book 11qkhwkft42yo 與 11q37qv4c21hc 同指文淵閣寫本一實物，今併於後者。\n\n2026-10-14 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 馆藏资源挂接/计划/R3-首批核对报告-Rowan.md。\n\n2026-10-25 R3 馆藏挂接：按确定档补挂 早稲田 1 条（影像）。依据见 overview 项目进展/馆藏资源挂接/计划/R3-8-早稲田批/早稲田批2_核对报告.md。\n混两部书拆分（2026-11-01）：著录「《證治準繩》•一百二十卷」（欽定四庫全書總目）移到 d59f6eow1l37：四庫總目著錄的是《證治準繩》全書一百二十卷，歸 d59f6eow1l37\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
   "period": "ming",
   "period_basis": "據 authors[0].dynasty「明」",
   "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "revision": "2.2.0",
+  "revision": "2.3.0",
   "revised_at": "2026-12-04",
   "related_works": [
     {

@@ -30,8 +30,8 @@
       "summary": "共 1 個版本：清乾隆十三年刻本（浙江圖書館、復旦大學圖書館）"
     }
   ],
-  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：mpqu72mtfj1j0nhv\nauto-split:存疑未并\nE6 第 527 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.5.0",
+  "ai_note": "F 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：mpqu72mtfj1j0nhv\nauto-split:存疑未并\nE6 第 527 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n国图數字古籍重配挂接\n\n2026-10-26 R3 馆藏挂接：按确定档补挂 內閣文庫 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/A2-日本三馆重跑-20261026.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.6.0",
   "revised_at": "2026-12-04",
   "related_works": [
     {
@@ -167,7 +167,25 @@
         "holder": "濟南市圖書館",
         "call_number": "00693",
         "edition": "清乾隆五十年(1785)刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "序、凡例、目錄、卷一"
+        },
+        {
+          "volume": 2,
+          "description": "卷二"
+        },
+        {
+          "volume": 3,
+          "description": "卷三"
+        },
+        {
+          "volume": 4,
+          "description": "卷四"
+        }
+      ]
     }
   ],
   "resource_groups": {

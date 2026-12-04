@@ -38,8 +38,8 @@
       "page": "65"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3r8wnouizjbq57gz\n責任者 role 異常未寫入：陳鴻壽篆刻\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n2026-10-17 回修（Sylvie 抽检）：責任者「陳鴻壽篆刻」原被誤切為 name=陳鴻壽篆／role=刻，已整體還原為 name=陳鴻壽／role=篆刻\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。",
-  "revision": "1.3.0",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：3r8wnouizjbq57gz\n責任者 role 異常未寫入：陳鴻壽篆刻\nE6 第 481 批新建（hold 清零：s1 R-S1；原 hold 原因：secondary_roles_only）\n2026-10-17 回修（Sylvie 抽检）：責任者「陳鴻壽篆刻」原被誤切為 name=陳鴻壽篆／role=刻，已整體還原為 name=陳鴻壽／role=篆刻\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 1 条（影像）。依据见 book_index_json library_data/guji_nlc（名录六批∪智慧化精校，排除 AI 生成）与匹配引擎 gujinlc 适配器，只写确定档且仅限库内尚无国图旧站链接的 Work。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.4.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -57,7 +57,41 @@
         "holder": "威海市文登區圖書館",
         "call_number": "3021",
         "edition": "清道光元年(1821)其他"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 2,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 3,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 4,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 5,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 6,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 7,
+          "description": "種榆仙館印譜"
+        },
+        {
+          "volume": 8,
+          "description": "種榆仙館印譜"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

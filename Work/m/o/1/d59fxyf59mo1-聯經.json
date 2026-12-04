@@ -30,8 +30,8 @@
       "summary": "共 3 個版本：清乾隆五十五年補過堂刻本（天津圖書館、南京圖書館、國家圖書館）；清乾隆五十五年存德堂刻本（北京大學圖書館）；清乾隆四十三年刻本（北京師範大學圖書館、天津圖書館、南京大學圖書館、南京圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：o67czt2hdivuh3jb、cv3l55nxsg2gabej、pao7anfyxqvia07o\nE6 第 431 批新建（hold 清零：E；原 hold 原因：-）\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。",
-  "revision": "1.1.0",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：o67czt2hdivuh3jb、cv3l55nxsg2gabej、pao7anfyxqvia07o\nE6 第 431 批新建（hold 清零：E；原 hold 原因：-）\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.2.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -49,7 +49,25 @@
         "holder": "濟南市圖書館",
         "call_number": "1560",
         "edition": "清乾隆五十五年(1790)補過堂刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "聯經卷之一"
+        },
+        {
+          "volume": 2,
+          "description": "聯經卷之二"
+        },
+        {
+          "volume": 3,
+          "description": "聯經卷之三"
+        },
+        {
+          "volume": 4,
+          "description": "聯經卷之四"
+        }
+      ]
     }
   ],
   "resource_groups": {

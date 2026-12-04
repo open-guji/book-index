@@ -37,8 +37,8 @@
       "summary": "共 6 個版本：明萬曆三十九年章萬椿心遠軒刻本（北京大學圖書館、國家圖書館）；明萬曆間刻本（國家圖書館）；明刻朱墨套印本（上海圖書館）；清康熙三十三年刻本（上海圖書館）；明淩啓康刻套印本（國家圖書館、南京圖書館）；（山東省圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：yp33uhbf02jenflq、ohqxzjybvovxvusp、6w6olwyou21clzsh、7jn8k27p5c82yodd、sx8jcm8hq6ni2an3\n又见於集部/總集類（追加 1 个 Book，源記錄：suo0hgarxy4n72lo）；分类未改。\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題王納諫（輯並評），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 3 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 內閣文庫 1 条、國書 3 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 3 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.8.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：yp33uhbf02jenflq、ohqxzjybvovxvusp、6w6olwyou21clzsh、7jn8k27p5c82yodd、sx8jcm8hq6ni2an3\n又见於集部/總集類（追加 1 个 Book，源記錄：suo0hgarxy4n72lo）；分类未改。\n\n【馆藏线索补著者】日本館藏（國書／內閣／NDL）本另題王納諫（輯並評），本條著錄亦載，逐條覆核後補入 authors（2026-10-26）\n\n2026-10-26 C3-韓國KORCIS 馆藏挂接：按确定档补挂 韓國國中 1 条（影像）。依据见 book-index-manager docs/馆藏资源挂接/报告/C3-KORCIS挂接-20261026.md。\n\n2026-10-26 C3-臺灣國圖 馆藏挂接：按确定档补挂 臺灣國圖 3 条（影像）。依据见 open-guji/book-index-manager docs/馆藏资源挂接/报告/C3-臺灣國圖挂接-20261026.md。\n\n2026-11-01 A2存疑重判 馆藏挂接：按确定档补挂 內閣文庫 1 条、國書 3 条（影像）。依据见 bim docs/馆藏资源挂接/报告/A2-日本三馆存疑重判-20261101.md。\n\nL5 哈佛燕京补全挂接\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 3 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.9.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -201,7 +201,25 @@
         "sdlib_record": "550213020250001",
         "holder": "青島市博物館",
         "edition": "明萬曆(1573-1620)其他"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一"
+        },
+        {
+          "volume": 2,
+          "description": "卷二"
+        },
+        {
+          "volume": 3,
+          "description": "卷三"
+        },
+        {
+          "volume": 4,
+          "description": "卷四"
+        }
+      ]
     },
     {
       "id": "nlc-guji",

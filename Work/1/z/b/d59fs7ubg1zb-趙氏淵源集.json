@@ -38,8 +38,8 @@
       "page": "54"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：hyfjzwolt3kqhpgj、76kq3q8cmni272h7、8c0nq2okp5y17m4e\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。",
-  "revision": "1.6.0",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：hyfjzwolt3kqhpgj、76kq3q8cmni272h7、8c0nq2okp5y17m4e\n全版本無撰／著／作，Work.authors 取編／輯／纂／選之責任者\n\n2026-11-12 L1：據《續修四庫全書總目提要》（東方文化事業總委員會稿本）題名唯一同題，補 indexed_by（匹配檔 A；書名未帶作者，以朝代、卷數、部類複核）。\n\n2026-12-03 哈佛燕京缺Work 馆藏挂接：按确定档补挂 哈佛燕京 1 条（书目页）。依据见 book-index-manager docs/馆藏资源挂接/报告/哈佛燕京缺Work建條與挂接-20261202.md。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 山東古籍 1 条（影像）。依据见 book_index_json library_data/汉籍合璧 与 book-index-manager 匹配引擎（sdlib 适配器），只写确定档。\n\n2026-12-04 汉籍合璧 馆藏挂接：按确定档补挂 國圖新站 2 条（影像）。依据见 book_index_json library_data/guji_nlc 与匹配引擎 gujinlc 适配器，只写确定档（新旧站并存）。\n\n2026-12-04 山東古籍册目回填：按 sdlib_record 与源站册目精确对应，给山東古籍资源补 volumes（册序＋册题括号内的卷册范围原文）。册目逐条（层级、条目名、起始页）存 book_index_json library_data/sdlib/册目.jsonl，不入库。",
+  "revision": "1.7.0",
   "revised_at": "2026-12-04",
   "resources": [
     {
@@ -137,7 +137,29 @@
         "holder": "煙臺慕湘藏書館",
         "call_number": "2255",
         "edition": "古墨齋刻本"
-      }
+      },
+      "volumes": [
+        {
+          "volume": 1,
+          "description": "卷一至卷二"
+        },
+        {
+          "volume": 2,
+          "description": "卷三至卷四"
+        },
+        {
+          "volume": 3,
+          "description": "卷五至卷六"
+        },
+        {
+          "volume": 4,
+          "description": "卷七至卷八"
+        },
+        {
+          "volume": 5,
+          "description": "卷九至卷十"
+        }
+      ]
     },
     {
       "id": "nlc-guji",
