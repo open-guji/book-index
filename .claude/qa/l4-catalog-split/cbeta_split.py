@@ -14,7 +14,12 @@ BOOKS = {
     "2148": ("眾經目錄", "d59fyiq2zpxc"),      # 唐靜泰
     "2151": ("古今譯經圖紀", "d59f28lx3xfn"),
     "2152": ("續古今譯經圖紀", "d59f28k1dfk2"),
+    "2145": ("出三藏記集", "d59f285mw9aa"),
+    "2149": ("大唐內典錄", "d59f28jlrkeb"),
+    "2154": ("開元釋教錄", "d59f28knja4i"),
+    "2034": ("歷代三寶紀", "d59f28jv4op1"),
 }
+FILES = {"2034": "T49/T49n2034.xml"}
 F = str.maketrans({"彥": "彦", "徳": "德", "隠": "隱", "寗": "寧", "衞": "衛", "彌": "弥", "釋": "", "竺": "", "支": "支"})
 def fold(s): return s.translate(F).replace("沙門", "").replace("三藏", "").replace("法師", "")
 def tx(s): return re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", re.sub(r"<anchor[^>]*/>|<lb[^>]*/>|<pb[^>]*/>", "", s)))
@@ -23,7 +28,50 @@ def tkey(t):
     t = sp.norm(t)
     return re.sub(r"^(佛說|佛说)", "", t)
 
+CN = {c: i for i, c in enumerate("零一二三四五六七八九")}
+def cn2n(x):
+    x = x.replace("〇", "零"); n = 0; cur = 0
+    for c in x:
+        if c in CN: cur = CN[c]
+        elif c == "十": n += (cur or 1) * 10; cur = 0
+        elif c == "百": n += (cur or 1) * 100; cur = 0
+    return n + cur
+
+def parse_stream(n):
+    """经录（开元／内典／三宝／出三藏）：按词元流扫，译者由 byline 就近回挂：
+    右/已上 N 部|经 标记限定回挂的题名数；无标记只挂最近 1 条；失译 byline 清空待挂。"""
+    path = os.path.join(CB, "..", "T49", "T49n2034.xml") if n in FILES else os.path.join(CB, "T55n%s.xml" % n)
+    t = open(path, encoding="utf-8").read(); b = t[t.index("<body>"):]
+    b = re.sub(r"<anchor[^>]*/>|<lb[^>]*/>|<pb[^>]*/>|<space[^>]*/>|<milestone[^>]*/>", "", b)
+    tok = re.compile(r"<cb:mulu level=\"[12]\"[^>]*>([^<]*)</cb:mulu>"
+                     r"|<cb:jl_title>(.*?)</cb:jl_title>(?:\s*<cb:jl_juan[^>]*>(.*?)</cb:jl_juan>)?"
+                     r"|<cb:jl_byline([^>]*)>(.*?)</cb:jl_byline>"
+                     r"|(?:右|已上)[^，。<；、]{0,8}?([一二三四五六七八九十百]+)[部經論集]"
+                     r"|<note place=\"inline\">(.*?)</note>", re.S)
+    out = []; pend = []; sec = ""; N = None
+    for m in tok.finditer(b):
+        if m.group(1) is not None:
+            sec = m.group(1).strip(); continue
+        if m.group(2) is not None:
+            ti = tx(m.group(2)).strip("，。"); ju = tx(m.group(3) or "").strip("。，")
+            e = dict(sec=sec, title=ti, juan=ju, byline="", text="")
+            out.append(e); pend.append(e); N = None; continue
+        if m.group(5) is not None:
+            by = tx(m.group(5))
+            if "失譯" in m.group(4) or "失译" in by[:6]:
+                pend = []; N = None; continue
+            k = N if N else 1
+            for e in pend[-k:]:
+                if not e["byline"]: e["byline"] = by
+            pend = []; N = None; continue
+        if m.group(6) is not None:
+            N = cn2n(m.group(6)) or None; continue
+        if m.group(7) is not None and out:
+            if not out[-1]["text"]: out[-1]["text"] = tx(m.group(7))[:200]
+    return [e for e in out if len(e["title"]) >= 2]
+
 def parse(n):
+    if n in ("2145", "2149", "2154", "2034"): return parse_stream(n)
     t = open(os.path.join(CB, "T55n%s.xml" % n), encoding="utf-8").read()
     b = t[t.index("<body>"):]
     b = re.sub(r"<anchor[^>]*/>|<lb[^>]*/>|<pb[^>]*/>|<space[^>]*/>|<milestone[^>]*/>", "", b)
@@ -101,6 +149,9 @@ def main():
                 if e["juan"]: ent["juan_count"] = e["juan"]
                 if e["sec"]: ent["section"] = e["sec"]
                 ib.append(ent); w_n += 1
+            if d.get("revision"):
+                a_, b_, _c = d["revision"].split("."); d["revision"] = "%s.%d.0" % (a_, int(b_) + 1)   # indexed_by 属「算」，minor 级
+                d["revised_at"] = __import__("datetime").date.today().isoformat()
             open(p, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=ind) + ("\n" if raw.endswith("\n") else ""))
         print("写入", w_n)
 main()
