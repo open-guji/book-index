@@ -14,9 +14,9 @@
   "id": "hixhd2f8waij",
   "primary_name": "俞樾",
   "dynasty": "清",
-  "native_place_basis": "CBDB 30237 index_addr（2026-09-06 CBDB enrich）",
+  "native_place_basis": "《清代學人列傳》（殆知閣《清代學人列傳》）著錄「浙江德清人」（同名同代，籍貫相合）",
   "period_basis": "據 dynasty「清」自動歸併",
-  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條；去其指向不存在之 work 的懸空繫連 1 條（原值：[{\"work_id\": \"1ex3wu6ou89ok\", \"role\": \"撰\"}]）。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=30237 補入空槽——籍貫「德清」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6ssrrv6u。\n\n2026-10-26 去重 2.1续：並入同人重出條 hixhd2h9bovv，補入／訂正：alt_names 俞越(訛名)。",
+  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條；去其指向不存在之 work 的懸空繫連 1 條（原值：[{\"work_id\": \"1ex3wu6ou89ok\", \"role\": \"撰\"}]）。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=30237 補入空槽——籍貫「德清」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6ssrrv6u。\n\n2026-10-26 去重 2.1续：並入同人重出條 hixhd2h9bovv，補入／訂正：alt_names 俞越(訛名)。\n\n2026-12-06 A12：據殆知閣《清代學人列傳》（底本為清代學人列傳，簡體），同名同代（籍貫相合）。籍貫依據由 CBDB 換為本書（籍貫值未變）。",
   "period": "qing",
   "alt_names": [
     {
@@ -136,14 +136,19 @@
     "death": 1906,
     "basis": "現行字段"
   },
-  "revision": "1.1.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.1.1",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
         "name": "中國古籍總目",
         "type": "url",
         "details": "http://data.library.sh.cn/entity/person/spcqe9pp76ib1x6n"
+      },
+      {
+        "title": "《清代學人列傳》（殆知閣《清代學人列傳》）",
+        "source_bid": "d59gqfnud6v5",
+        "details": "俞樾（1821--1907），号曲园，浙江德清人。"
       }
     ]
   }

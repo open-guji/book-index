@@ -14,9 +14,9 @@
   "id": "hixhd2f8walf",
   "primary_name": "孫詒讓",
   "dynasty": "清",
-  "native_place_basis": "CBDB 64265 index_addr（2026-09-06 CBDB enrich）",
+  "native_place_basis": "《清代學人列傳》（殆知閣《清代學人列傳》）著錄「浙江瑞安人」（同名同代，字相合＋籍貫相合＋著作見於傳文）",
   "period_basis": "據 dynasty「清」自動歸併",
-  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條；去其指向不存在之 work 的懸空繫連 1 條（原值：[{\"work_id\": \"1ex3x09p93vuq\", \"role\": \"撰\"}]）。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=64265 補入空槽——籍貫「瑞安」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6ssrrv7o。",
+  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條；去其指向不存在之 work 的懸空繫連 1 條（原值：[{\"work_id\": \"1ex3x09p93vuq\", \"role\": \"撰\"}]）。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=64265 補入空槽——籍貫「瑞安」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6ssrrv7o。\n\n2026-12-06 A12：據殆知閣《清代學人列傳》（底本為清代學人列傳，簡體），同名同代（字相合＋籍貫相合＋著作見於傳文）。籍貫依據由 CBDB 換為本書（籍貫值未變）。",
   "period": "qing",
   "alt_names": [
     {
@@ -99,8 +99,8 @@
     "death": 1908,
     "basis": "現行字段"
   },
-  "revision": "1.1.2",
-  "revised_at": "2026-12-03",
+  "revision": "1.1.3",
+  "revised_at": "2026-12-06",
   "relations": [
     {
       "type": "子",
@@ -125,6 +125,11 @@
       {
         "name": "《清史稿·孫詒讓傳》",
         "details": "卷482，傳首：孫詒讓，字仲容，瑞安人。"
+      },
+      {
+        "title": "《清代學人列傳》（殆知閣《清代學人列傳》）",
+        "source_bid": "d59gqfnud6v5",
+        "details": "孙诒让（1848--1908），字仲容，浙江瑞安人。太仆依言之子。\n少好六艺古文，太仆讽之使为经世致远之学，诒让谓\"先汉诸黎献，夙义皭（ji"
       }
     ]
   }
