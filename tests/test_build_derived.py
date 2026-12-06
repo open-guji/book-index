@@ -404,7 +404,8 @@ def test_stats_counts_live_records_only(repo, tmp_path):
     r, P = run(repo, check_only=True)
     st = P['stats.json']
     assert st == base
-    assert set(st) == {'work', 'work_by_subtype', 'book', 'collection', 'entity'}
+    assert set(st) == {'work', 'work_by_subtype', 'book', 'collection', 'entity', 'facsimile', 'holding'}
+    assert st['facsimile'] <= st['book']
     assert st['work'] == sum(st['work_by_subtype'].values())
     live_books = [k for k, v in P.items() if k.startswith('entry/b') and not v.get('merged_into')]
     assert st['book'] == len(live_books)

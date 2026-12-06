@@ -20,6 +20,10 @@
 - Work `subtype` 加 `inscription`（铭刻）、`document`（文书）；成篇的碑志文仍用 `article`。
 - 纯增量，存量数据不动。目录库：bim `mapping.py` 加枚举 `book_carrier`、列 `book.carrier` 与 `ext_*` 七列，`schema/db/schema.sql` 重新生成；界面 Book 页显示载体与著录号，人物页把两种新细类归入单篇。
 
+## 2026-12-06　`stats.json` 加 `facsimile`、`holding`（纯增量，契约号不变）
+
+- 首页进度数字：`facsimile`＝有影印（resources 含 image）的存活 Book 数；`holding`＝存活 Book 的 provenance 项总数。
+
 ## 2026-11-19　build 加 `_build/stats.json`（契约 7）
 
 - 首页总数要「存活」记录数：`index/` 与网站 `meta.json` 照列 `merged_into` 墓碑（Work 含墓碑 91 万余），不宜直接当总数。build 新出 `stats.json`：`{work, work_by_subtype, book, collection, entity}`，只数本仓非墓碑记录，`work_by_subtype` 缺 subtype 记入 `book`。

@@ -19,7 +19,9 @@
     _build/lineage/<wid>.json       作品下版本圖（有承襲資料者）
     _build/_hubs.json               樞紐名稱表
     _build/stats.json               存活記錄計數（不含 merged_into 墓碑；首頁總數用）：
-                                    {"work","work_by_subtype":{subtype:n},"book","collection","entity"}
+                                    {"work","work_by_subtype":{subtype:n},"book","collection","entity",
+                                     "facsimile"（有影印的存活 Book 數：resources 有 types 含 image 者）,
+                                     "holding"（館藏著錄條數：存活 Book 的 provenance 項總數）}
     _build/report.json              校驗報告（確定性，無時間戳）
 
 性質：純函數、確定性（鍵排序、列表按固定鍵排序、緊湊 JSON），同源 → 逐字節同產物；
@@ -786,7 +788,11 @@ class Build:
         live = {t: [self.R[t][i] for i in self.own[t] if not self.R[t][i].get('merged_into')] for t in V.TYPES}
         by = collections.Counter(w.get('subtype') or 'book' for w in live['Work'])
         return {'work': len(live['Work']), 'work_by_subtype': dict(sorted(by.items())),
-                'book': len(live['Book']), 'collection': len(live['Collection']), 'entity': len(live['Entity'])}
+                'book': len(live['Book']), 'collection': len(live['Collection']), 'entity': len(live['Entity']),
+                # 首頁進度數字（2026-12-06 Web）：有影印（resources 含 image 類型）的版本數；館藏著錄（provenance 項）條數
+                'facsimile': sum(1 for x in live['Book'] if any(
+                    isinstance(r, dict) and 'image' in (r.get('types') or []) for r in (x.get('resources') or []))),
+                'holding': sum(len(x.get('provenance') or []) for x in live['Book'] if isinstance(x.get('provenance'), list))}
 
     def products(self, ids=None):
         """產生 {relpath: obj}。ids=None 為本倉全部。"""
