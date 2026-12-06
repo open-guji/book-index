@@ -14,6 +14,8 @@ SELECT 'place.polity_dynasty_id 悬空' chk, r.id, r.polity_dynasty_id FROM plac
 SELECT 'person_office.office_id 悬空' chk, r.owner_id, r.office_id FROM person_office r WHERE r.office_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM entity x WHERE x.id = r.office_id);
 SELECT 'person_office.place_id 悬空' chk, r.owner_id, r.place_id FROM person_office r WHERE r.place_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM entity x WHERE x.id = r.place_id);
 SELECT 'person_office.institution_id 悬空' chk, r.owner_id, r.institution_id FROM person_office r WHERE r.institution_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM entity x WHERE x.id = r.institution_id);
+SELECT 'person_place.place_id 悬空' chk, r.owner_id, r.place_id FROM person_place r WHERE r.place_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM entity x WHERE x.id = r.place_id);
+SELECT 'person_place_source.source_bid 悬空' chk, r.owner_id, r.source_bid FROM person_place_source r WHERE r.source_bid IS NOT NULL AND NOT EXISTS (SELECT 1 FROM work x WHERE x.id = r.source_bid) AND NOT EXISTS (SELECT 1 FROM book x WHERE x.id = r.source_bid);
 SELECT 'person_office_source.source_bid 悬空' chk, r.owner_id, r.source_bid FROM person_office_source r WHERE r.source_bid IS NOT NULL AND NOT EXISTS (SELECT 1 FROM work x WHERE x.id = r.source_bid) AND NOT EXISTS (SELECT 1 FROM book x WHERE x.id = r.source_bid);
 SELECT 'entity_relation.dst 悬空' chk, r.src, r.dst FROM entity_relation r WHERE r.dst IS NOT NULL AND NOT EXISTS (SELECT 1 FROM entity x WHERE x.id = r.dst);
 SELECT 'work_relation.dst 悬空' chk, r.src, r.dst FROM work_relation r WHERE r.dst IS NOT NULL AND NOT EXISTS (SELECT 1 FROM work x WHERE x.id = r.dst) AND NOT EXISTS (SELECT 1 FROM collection x WHERE x.id = r.dst);
