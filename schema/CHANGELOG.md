@@ -5,6 +5,13 @@
 ---
 
 
+## 2026-12-06　地名关联：Book `publication_info.place_id`、Work `subject_place_ids`（纯增量）
+
+- Book `publication_info` 加可选 `place_id`（刊刻地的 place 条，朝代条优先；`place` 文本照留）；Work 加可选 `subject_place_ids`（所志之地，暂只方志；`region` 照留）。Work、Collection 的 `publication_info` 不加 `place_id`。
+- 校验：B-P01（`place_id` 须指存在的 place，ERROR）、B-P02（指向墓碑，WARN，改指 `merged_into`）、W-P01（`subject_place_ids` 每项存在且为 place、无重复，ERROR；墓碑 WARN）。place 条合并时 `entity_merge.py` 同步改指这两处。
+- 目录库：bim `mapping.py` 加 `book.pub_place_id`、`work.subject_place_ids`（text[]）两列。
+- 数据由 A11 按 A12 的映射表（只取置信度「高」）写入；见 A12 草案 ai-team `domain/专名/规划/地名关联-schema草案-2026-12-06.md`。
+
 ## 2026-12-01　`loss_status` 判准简化；辑本→原书用 `derived_from`
 
 - `loss_status` 三档：`extant` 传世、`partially_extant` 部分流传（传本不全，或传本已无而别书有引用，不管有没有辑本）、`lost` 全佚（几乎没有直接引用）。不再由辑佚档之有无推导，辑佚档不再写 `loss_status`。

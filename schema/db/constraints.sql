@@ -40,6 +40,7 @@ ALTER TABLE authorship ADD CONSTRAINT authorship_entity_id_ref FOREIGN KEY (enti
 ALTER TABLE member_of ADD CONSTRAINT member_of_collection_id_ref FOREIGN KEY (collection_id) REFERENCES collection (id) DEFERRABLE NOT VALID;
 ALTER TABLE index_entry ADD CONSTRAINT index_entry_source_bid_ref FOREIGN KEY (source_bid) REFERENCES work (id) DEFERRABLE NOT VALID;
 ALTER TABLE book_seal_mark ADD CONSTRAINT book_seal_mark_seal_id_ref FOREIGN KEY (seal_id) REFERENCES entity (id) DEFERRABLE NOT VALID;
+ALTER TABLE book ADD CONSTRAINT book_pub_place_id_ref FOREIGN KEY (pub_place_id) REFERENCES entity (id) DEFERRABLE NOT VALID;
 ALTER TABLE book_base_edition ADD CONSTRAINT book_base_edition_book_id_ref FOREIGN KEY (book_id) REFERENCES book (id) DEFERRABLE NOT VALID;
 ALTER TABLE person ADD CONSTRAINT person_native_place_entity_id_ref FOREIGN KEY (native_place_entity_id) REFERENCES entity (id) DEFERRABLE NOT VALID;
 ALTER TABLE office ADD CONSTRAINT office_base_office_id_ref FOREIGN KEY (base_office_id) REFERENCES entity (id) DEFERRABLE NOT VALID;

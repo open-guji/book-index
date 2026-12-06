@@ -263,7 +263,8 @@ Work、Book、Collection 都可有 `resources[]`：这部书在外部站点上�
 | `year_iso` | string | 可选 | 公历年 | 数字字符串。**Book 已删**；Work、Collection 仍用 |
 | `details` | string | 可选 | 说明 | 自由文本 |
 | `publisher` | string | 可选 | 出版者 | 自由文本 |
-| `place` | string | 可选 | 出版地 | 自由文本 |
+| `place` | string | 可选 | 出版地 | 自由文本，原文照留 |
+| `place_id` | string | 可选 | 出版地的 place 条 id | **仅 Book**（2026-12-06 新增；Work、Collection 暂无）。指存在且未并的 place Entity，朝代条优先于跨朝条（同名古今异地须按 `dating` 选朝代条）；`place` 含多地时只写第一个有把握的。校验 B-P01／B-P02。只写源档里有依据的值，由 publisher `locations[].place_id` 推出来的派生值不落档 |
 
 `publication_info.year` 是自由文本，界面不据它排序；排序用 `dating`。Book 的年代只写 `dating`（S2-L）：数字年 → `dating.year`，`1264-1941` 式区间 → `dating.year_range`，其余文本 → `dating.text`；机器转入的 `certainty: inferred`（文本类 `uncertain`）、`source: catalog`。
 
