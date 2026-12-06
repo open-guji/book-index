@@ -8,14 +8,13 @@
     "cbdb_match": "manual",
     "cbdb_source": "pending_accept: auto_ambig cbdb_dy=20 (1700-None)"
   },
-  "native_place": "衡山",
-  "native_place_entity_id": "hixi61e9p0qs",
+  "native_place": "京山",
   "id": "hixhd2h9bi36",
   "primary_name": "李元",
   "dynasty": "清",
-  "native_place_basis": "CBDB 77004 index_addr（2026-09-06 CBDB enrich）",
+  "native_place_basis": "《清代學人列傳》（殆知閣《清代學人列傳》）著錄「湖北京山人」（同名同代，字相合；與原 CBDB 值「衡山」不同，據傳文改）",
   "period_basis": "據 dynasty「清」自動歸併",
-  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 2 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=77004 補入空槽——籍貫「衡山」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6em45n9f、d59f6elxlnuo。",
+  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 2 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=77004 補入空槽——籍貫「衡山」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6em45n9f、d59f6elxlnuo。\n\n2026-12-06 A12 自查自決：籍貫由「衡山」改為「京山」。據殆知閣《清代學人列傳》傳首（字相合），並以常識核對：原值為 CBDB 之祖籍／寓居／行政區誤取，傳文與通行著錄皆作「湖北京山人」。native_place_entity_id 已移除，待籍貫挂地名線重掛。",
   "period": "qing",
   "schema_version": 1,
   "subtype": "people",
@@ -23,14 +22,19 @@
     "birth": 1700,
     "basis": "現行字段"
   },
-  "revision": "1.0.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.0.1",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
         "name": "中國古籍總目",
         "type": "url",
         "details": "http://data.library.sh.cn/entity/person/y5wzxrtu28n5gkye"
+      },
+      {
+        "title": "《清代學人列傳》（殆知閣《清代學人列傳》）",
+        "source_bid": "d59gqfnud6v5",
+        "details": "李元，字太初，号浑斋，湖北京山人。\n父训读于外，病归，不能言，妻方娠，乃索笔，嘱曰；\"少时有孀叩户，拒不纳，用是或应有子"
       }
     ]
   }
