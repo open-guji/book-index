@@ -29,6 +29,7 @@
 | `merged_into`／`merged_basis` | string／object | 墓碑 | 并条账，只在墓碑上，见下 | |
 | `relations[]` | array<PersonRelation> | 可选 | 亲属／师承关系（2026-11-02 新增，见下） | `[{"type":"父","entity_id":"hixhd2h9bf1f"}]` |
 | `offices[]` | array<PersonOffice> | 可选 | 任官记录（2026-11-12 新增，见下） | `[{"office_id":"hixi…","text":"知揚州","sources":[…]}]` |
+| `places[]` | array<PersonPlace> | 可选 | 生／卒／葬／居／寓／祖籍地记录（2026-12-06 新增，见下） | `[{"role":"卒","place_id":"hixi…","text":"卒於杭州","sources":[…]}]` |
 | `suppressed_fields` | array<string> | 可选 | 人工确认 CBDB 值有误而清空的字段名 | `["cbdb_id"]` |
 | `todo`、`ai_note` | array／string | 可选 | 待办、备注 | |
 | `revision`、`revised_at` | string | 见[通用字段](_common.md) | 版本与改动时间 | `"1.1.0"` |
@@ -52,6 +53,13 @@ people 特有的规矩：
   - `sources`（必填，≥1）：引文对象 `Citation`（`{title, source_bid?, details?, url?}`），与 `description.sources` 同形，指到原句；同一人同一官多个来源合成一项、多列 sources。
   - **只录古籍明文，不从 CBDB 等外部库取**；自动抽取的候选（点校专名号共现等）不写源档，人审或双来源印证后再写。`title_or_office` 照留，不从 offices 反推，也不反向生成。
   - 反向（某官历任者、某地历任长官）由 build 派生，源档不存。校验 F01–F07 见 [_checks.md](_checks.md)。
+
+- **`places[]`**（2026-12-06 新增，可选，仅 people；草案 ai-team `domain/专名/规划/地名关联-schema草案-2026-12-06.md`，A11／GM3／Web 无异议）：古籍文本明载的生、卒、葬、居、寓、祖籍之地，一项一地。每项：
+  - `role`（必填）：`生`｜`卒`｜`葬`｜`居`｜`寓`｜`祖籍`。籍贯仍写 `native_place_entity_id`，不重复写进 places；`祖籍`只用于传文明言「祖籍某地」而与籍贯不同时。
+  - `place_id`（必填）：place 条，朝代条优先（人物所在朝代的朝代条），须存在、未并未退役。
+  - `text`：原文写法（如「卒於杭州」）；`year`：整数年；`date_text`：原文纪年；`basis`：只在年份或地点是推断时写。
+  - `sources`（必填，≥1）：引文对象 `Citation`，指到原句。**只录库内已整理文本明载者，不从 CBDB 等外部库取**（同 relations／offices 口径）。
+  - 反向（某地生／卒／葬了哪些人）由 build 派生（`_people_by_place`，按 role 分组），源档不存。校验 L01–L05 见 [_checks.md](_checks.md)。
 
 例（正式库，馬令 `hixhd2h9bv8d`，节录）：
 
