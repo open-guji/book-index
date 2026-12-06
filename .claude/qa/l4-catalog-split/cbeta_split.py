@@ -139,7 +139,7 @@ def main():
             if wid == sbid: continue
             p = os.path.join(sp.BI, idx[wid]["path"]); raw = open(p, encoding="utf-8").read(); d = json.loads(raw)
             lines = raw.split("\n"); ind = len(lines[1]) - len(lines[1].lstrip(" ")) if len(lines) > 2 and lines[0] == "{" else 2
-            ib = d.setdefault("indexed_by", [])
+            ib = d.setdefault("indexed_by", []); w0 = w_n
             for e in es:
                 ti = e["title"] + e["juan"]
                 if any(x.get("source") == src and x.get("source_bid") == sbid and x.get("title_info") == ti for x in ib): continue
@@ -149,6 +149,7 @@ def main():
                 if e["juan"]: ent["juan_count"] = e["juan"]
                 if e["sec"]: ent["section"] = e["sec"]
                 ib.append(ent); w_n += 1
+            if w_n == w0: continue   # 无新增则不改文件、不抬 revision
             if d.get("revision"):
                 a_, b_, _c = d["revision"].split("."); d["revision"] = "%s.%d.0" % (a_, int(b_) + 1)   # indexed_by 属「算」，minor 级
                 d["revised_at"] = __import__("datetime").date.today().isoformat()
