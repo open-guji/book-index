@@ -5,17 +5,6 @@
   "title": "大經堂詩集",
   "authors": [
     {
-      "name": "屠逵",
-      "role": "撰",
-      "dynasty": "清",
-      "source": {
-        "name": "中國古籍總目",
-        "type": "url",
-        "details": "http://data.library.sh.cn/entity/person/353n00ybgw7cualy"
-      },
-      "entity_id": "hixi5jm87led"
-    },
-    {
       "name": "屠爌",
       "role": "撰",
       "entity_id": "hixi8u5qhgt6",
@@ -25,12 +14,23 @@
         "type": "url",
         "details": "http://data.library.sh.cn/entity/person/ty6tq6rqr2gwkr2z"
       }
+    },
+    {
+      "name": "屠逵",
+      "role": "撰",
+      "dynasty": "清",
+      "source": {
+        "name": "中國古籍總目",
+        "type": "url",
+        "details": "http://data.library.sh.cn/entity/person/353n00ybgw7cualy"
+      },
+      "entity_id": "hixi5jm87led"
     }
   ],
-  "dynasty": "清",
+  "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "period": "qing",
-  "period_basis": "據 authors[0].dynasty「清」",
+  "period": "ming",
+  "period_basis": "據主撰人屠爌為明人；總目著錄「明屠爌撰;（附）清屠逵撰」",
   "indexed_by": [
     {
       "source": "中國古籍總目",
@@ -41,7 +41,7 @@
       "summary": "共 2 個版本：梅會詩人遺集本（馆藏未载）；（國家圖書館、南京圖書館、上海圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：gd6tba6pf1tsvhuz\n又见於集部/總集類（追加 1 个 Book，源記錄：i0a32mnby75hers7）；分类未改。",
-  "revision": "1.0.0",
-  "revised_at": "2026-10-08"
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：gd6tba6pf1tsvhuz\n又见於集部/總集類（追加 1 个 Book，源記錄：i0a32mnby75hers7）；分类未改。\n\n2026-12-06 清集部精整余項：period 由 qing 改 ming。總目著錄「明屠爌撰;（附）清屠逵撰」，主體為明人詩集，清人屠逵為附；原 authors[0] 為附作者致 period 誤取清。調整撰人次序為主撰人屠爌在先，period 改 ming。",
+  "revision": "1.1.0",
+  "revised_at": "2026-12-06"
 }
