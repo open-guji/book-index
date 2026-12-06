@@ -135,6 +135,9 @@ CODES = {
     "B-S02": ("Book seal_marks 同項 seal_id 重複", "專名"),
     "B-S03": ("Book seal_marks 指向墓碑", "專名"),
     "B-S04": ("Book seal_marks 印章止年早於書之年份", "專名"),
+    "B-P01": ("Book publication_info.place_id 存在且為 place", "專名"),
+    "B-P02": ("Book publication_info.place_id 指向墓碑", "專名"),
+    "W-P01": ("Work subject_place_ids 存在且為 place、無重複、非墓碑", "專名"),
     "K01": ("publisher 類別／狀態／來源", "專名"), "K02": ("publisher dynasty_ids（古代必填、現代禁）", "專名"),
     "K03": ("publisher start／end", "專名"), "K04": ("publisher locations", "專名"),
     "K05": ("publisher owners／parent_id", "專名"), "K06": ("publisher 禁欄", "專名"),
@@ -290,6 +293,40 @@ def check_seal_marks(rec, registry):
     return out
 
 
+def _check_place_ref(code_missing, code_tomb, level_tomb, field, pid, registry):
+    st = registry.sub.get(pid)
+    if st is None:
+        return [(code_missing, es.ERROR, field, "找不到該 Entity：%s" % pid)]
+    if st != "place":
+        return [(code_missing, es.ERROR, field, "%s 不是 place（subtype=%s）" % (pid, st))]
+    tomb = (registry.rec.get(pid) or {}).get("merged_into")
+    if tomb:
+        return [(code_tomb, level_tomb, field, "%s 是墓碑，請改指 merged_into：%s" % (pid, tomb))]
+    return []
+
+
+def check_place_refs(kind, rec, registry):
+    """Book.publication_info.place_id（B-P01／B-P02）、Work.subject_place_ids（W-P01）；回 [(code, level, field, detail)]。"""
+    out = []
+    if kind == "Book":
+        pid = (rec.get("publication_info") or {}).get("place_id")
+        if isinstance(pid, str):
+            out += _check_place_ref("B-P01", "B-P02", es.WARN, "publication_info.place_id", pid, registry)
+    elif kind == "Work":
+        ids = rec.get("subject_place_ids")
+        if isinstance(ids, list):
+            seen = set()
+            for i, pid in enumerate(ids):
+                f = "subject_place_ids[%d]" % i
+                if not isinstance(pid, str):
+                    continue
+                if pid in seen:
+                    out.append(("W-P01", es.ERROR, f, "重複：%s" % pid))
+                seen.add(pid)
+                out += _check_place_ref("W-P01", "W-P01", es.WARN, f, pid, registry)
+    return out
+
+
 def check_file(root, relpath, registry=None):
     """回 [(relpath, id, kind, code, field, detail, level)]；非記錄檔回 []。
     registry：es.Registry（專名引用索引）；None 則不做專名檢查。"""
@@ -315,6 +352,9 @@ def check_file(root, relpath, registry=None):
     if kind == "Book" and registry is not None:
         rows += [(relpath, rec.get("id", ""), kind, c, f, d, lv)
                  for c, lv, f, d in check_seal_marks(rec, registry)]
+    if kind in ("Book", "Work") and registry is not None:
+        rows += [(relpath, rec.get("id", ""), kind, c, f, d, lv)
+                 for c, lv, f, d in check_place_refs(kind, rec, registry)]
     if kind == "Entity" and "native_place_entity_id" in rec and registry is not None:
         rows += [(relpath, rec.get("id", ""), kind, c, f, d, lv)
                  for c, lv, f, d in es.check_native_place(rec, registry)]

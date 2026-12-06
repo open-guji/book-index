@@ -39,6 +39,7 @@ CREATE TABLE work (
   period text,
   period_upper text,
   region text,
+  subject_place_ids text[],
   loss_status loss_status,
   authenticity text,
   additional_works jsonb,
@@ -61,6 +62,7 @@ CREATE TABLE book (
   edition_type edition_type,
   carrier book_carrier,
   pub_place text,
+  pub_place_id text,
   pub_publisher text,
   pub_details text,
   dating_certainty text,
@@ -191,6 +193,12 @@ CREATE TABLE place (
   generic boolean,
   polity_dynasty_id text,
   site_kind text,
+  coord_lat double precision,
+  coord_lon double precision,
+  coord_precision text,
+  coord_basis text,
+  coord_source text,
+  coord_note text,
   modern_text text,
   modern_relation text,
   modern_adcode text,
@@ -632,6 +640,7 @@ CREATE TABLE place_history (
   start_year int,
   end_year int,
   parent_id text,
+  coords jsonb,
   notes jsonb,
   extra jsonb,
   PRIMARY KEY (owner_id, seq)
@@ -689,6 +698,31 @@ CREATE TABLE person_office_source (
   source_bid text,
   extra jsonb,
   PRIMARY KEY (owner_id, oseq, seq)
+);
+
+CREATE TABLE person_place (
+  owner_id text NOT NULL,
+  seq int NOT NULL,
+  role text,
+  place_id text,
+  text text,
+  year int,
+  date_text text,
+  notes jsonb,
+  extra jsonb,
+  PRIMARY KEY (owner_id, seq)
+);
+
+CREATE TABLE person_place_source (
+  owner_id text NOT NULL,
+  pseq int NOT NULL,
+  seq int NOT NULL,
+  title text,
+  url text,
+  details text,
+  source_bid text,
+  extra jsonb,
+  PRIMARY KEY (owner_id, pseq, seq)
 );
 
 CREATE TABLE bt_manifest_version (
@@ -986,6 +1020,8 @@ CREATE INDEX ON place_history_dynasty (dynasty_id);
 CREATE INDEX ON person_office (office_id);
 CREATE INDEX ON person_office (place_id);
 CREATE INDEX ON person_office_source (source_bid);
+CREATE INDEX ON person_place (place_id);
+CREATE INDEX ON person_place_source (source_bid);
 CREATE INDEX ON id_map (live_id);
 CREATE INDEX ON bt_version (work_id);
 CREATE INDEX ON bt_version (book_id);
