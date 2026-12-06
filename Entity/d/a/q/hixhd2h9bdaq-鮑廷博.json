@@ -78,23 +78,27 @@
   },
   "period": "qing",
   "period_basis": "據 dynasty「清」自動歸併",
-  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=30232 補入空槽——籍貫「錢塘」。既有之值一概未動。",
-  "native_place": "錢塘",
-  "native_place_entity_id": "hixi5whkfuo0",
-  "native_place_basis": "CBDB 30232 index_addr（2026-09-06 CBDB enrich）",
+  "ai_note": "2026-08-24 補繫 entity：新收 1 部 work 之繫——此輩 work 之 authors 舊有其名而無 entity_id，今以同名唯一（或別名唯一）補之。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=30232 補入空槽——籍貫「錢塘」。既有之值一概未動。\n\n2026-12-06 A12 自查自決：籍貫由「錢塘」改為「歙縣」。據殆知閣《清代學人列傳》傳首（字相合），並以常識核對：原值為 CBDB 之祖籍／寓居／行政區誤取，傳文與通行著錄皆作「安徽歙县人」。native_place_entity_id 已移除，待籍貫挂地名線重掛。",
+  "native_place": "歙縣",
+  "native_place_basis": "《清代學人列傳》（殆知閣《清代學人列傳》）著錄「安徽歙县人」（同名同代，字相合；與原 CBDB 值「錢塘」不同，據傳文改）",
   "dates": {
     "birth": 1728,
     "death": 1814,
     "basis": "現行字段"
   },
-  "revision": "1.1.0",
-  "revised_at": "2026-10-07",
+  "revision": "1.1.1",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
         "name": "中國古籍總目",
         "type": "url",
         "details": "http://data.library.sh.cn/entity/person/pexepd4lyeyvzsra"
+      },
+      {
+        "title": "《清代學人列傳》（殆知閣《清代學人列傳》）",
+        "source_bid": "d59gqfnud6v5",
+        "details": "鲍廷博（1728-1814），字以文，号渌饮，安徽歙县人。家于浙江。\n事祖若父以孝闻。以父性嗜读书，乃历购前人书以养志。"
       }
     ]
   }

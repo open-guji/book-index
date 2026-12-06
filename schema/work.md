@@ -29,6 +29,7 @@
 | `period_upper` | string | 可选 | 原生 | 时代上限 | 12 值 | 录入 | `"song"` |
 | `period_upper_basis` | string | 条件：有 `period_upper` 时必填 | 原生 | 上限依据 | 自由文本 | 录入 | `"catalog_bound：…"` |
 | `region` | string | 可选 | 原生 | 地区（方志类用：区分跨地同名县志）。层级以 `/` 分隔，照录《中國地方志總目提要》(1996) 的省／地区节点 | 非空字符串，原文照录，不做规范化；暂只方志 Work 写 | 录入 | `"浙江省/麗水地區"` |
+| `subject_place_ids` | array<id> | 可选 | 原生 | 所志之地：方志、山水志、寺观志、游记所记的 place 条（2026-12-06 新增；暂只方志写，跨朝条优先，因志书常跨朝） | 非空数组、无重复；每项是存在、未并（非墓碑）的 place Entity id（校验 W-P01）。不替代 `region`（原文照留，两者不互相覆盖，不做一致性校验）；写入须有依据（书名＋`region` 核对） | 录入 | `["hixicabv13j6"]` |
 | `description` | Description | 可选 | 原生 | 面向读者的介绍 | 见 common.md | 录入 | |
 | ~~`juan_count`~~ | | | | 已删（S1-H 计量合一，2026-11-03）：数与单位在 `measures[]`，卷数由 build 取 `measures` 里第一个 `unit=卷` 的项派生 | | | |
 | `measures` | array<object> | 可选 | 原生 | 多维计量（**计量真源**：2026-11-03 起 `juan_count` 已并入此处并删除；读者取第一个 `unit==卷` 的项；`number=0` 仅表「不分卷」，不作占位） | `[{number, unit, note?}]` | 录入 | `[{"number":10,"unit":"卷"}]` |
