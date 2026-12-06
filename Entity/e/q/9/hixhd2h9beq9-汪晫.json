@@ -9,14 +9,14 @@
     "cbdb_source": "name_exact+dy_match+unique|A12複評2026-11-01:work"
   },
   "native_place": "績溪",
-  "native_place_entity_id": "hixi5whl2br6",
+  "native_place_entity_id": "hixicl85is0h",
   "dynasty_basis": "cbdb:birth/death_name=南宋",
   "id": "hixhd2h9beq9",
   "primary_name": "汪晫",
   "dynasty": "南宋",
   "native_place_basis": "CBDB 40127 index_addr（2026-09-06 CBDB enrich）",
   "period_basis": "据 dynasty「南宋」自动归并",
-  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=40127 補入空槽——籍貫「績溪」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d70ath9ggd0x。\n\n2026-09-06 qa-sweep/shanggu 單向邊清理（人指書而書不指人）：去 works 中之 `d59f2evpqr5s`（曾子）。汪晫（南宋）之 works 指《曾子》（`d59f2evpqr5s`，pre-qin，撰人曾參 `hixhd2h9bmgm`）而該 work 之 authors 無汪晫，是單向之邊。汪晫之於《曾子》乃輯者，其輯本本庫已別有其條——`d59f2hutp9fm`《曾子全書》（編）、`d70ath9ggd0x`《曾子汪晫編本》（編），二者皆在其 works 之內，關係已載。指向原書之邊為重複而失實（曾參撰、汪晫非其撰人），今去之。",
+  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 1 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=40127 補入空槽——籍貫「績溪」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d70ath9ggd0x。\n\n2026-09-06 qa-sweep/shanggu 單向邊清理（人指書而書不指人）：去 works 中之 `d59f2evpqr5s`（曾子）。汪晫（南宋）之 works 指《曾子》（`d59f2evpqr5s`，pre-qin，撰人曾參 `hixhd2h9bmgm`）而該 work 之 authors 無汪晫，是單向之邊。汪晫之於《曾子》乃輯者，其輯本本庫已別有其條——`d59f2hutp9fm`《曾子全書》（編）、`d70ath9ggd0x`《曾子汪晫編本》（編），二者皆在其 works 之內，關係已載。指向原書之邊為重複而失實（曾參撰、汪晫非其撰人），今去之。\n\n2026-12-06 籍貫地名由跨朝概念條下沉至北宋朝代條「績溪縣」（同朝同名唯一且籍貫文本相符；概念條 concept_id 未動）。",
   "period": "song",
   "alt_names": [
     {
@@ -35,8 +35,8 @@
     "death": 1237,
     "basis": "現行字段"
   },
-  "revision": "1.1.2",
-  "revised_at": "2026-11-11",
+  "revision": "1.1.3",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
