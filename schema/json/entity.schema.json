@@ -326,6 +326,9 @@
           },
           "note": {
             "type": "string"
+          },
+          "coords": {
+            "$ref": "#/$defs/PlaceCoords"
           }
         },
         "additionalProperties": false
@@ -359,6 +362,9 @@
         }
       },
       "additionalProperties": false
+    },
+    "coords": {
+      "$ref": "#/$defs/PlaceCoords"
     },
     "predecessors": {
       "type": "array",
@@ -3041,6 +3047,28 @@
         },
         "x-not-message": "external_ids_meta 只许 people"
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "subtype": {
+            "not": {
+              "const": "place"
+            }
+          }
+        },
+        "required": [
+          "subtype"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "coords"
+          ]
+        },
+        "x-not-message": "只 place 许有 coords（E1）"
+      }
     }
   ],
   "$defs": {
@@ -3382,6 +3410,51 @@
         "isbn_publisher_code": {
           "type": "string",
           "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "PlaceCoords": {
+      "description": "place 的坐标（2026-12-06 起放行，解除 P08 禁令）：source 必填，写「来源名＋许可简称」；precision／basis 封闭枚举；坐标来源限 Wikidata（CC0）、GeoNames（CC BY 4.0）、NGA GNS（公有领域）、TGN（ODC-By 1.0）、CHGIS V6 县级点（CC0 1.0，Dataverse doi:10.7910/DVN/Q9VOF5）、古籍方位推算、人工。不对 CBDB。",
+      "type": "object",
+      "required": [
+        "lat",
+        "lon",
+        "precision",
+        "basis",
+        "source"
+      ],
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "lon": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 150
+        },
+        "precision": {
+          "enum": [
+            "治所",
+            "約略",
+            "區域"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "今治所",
+            "古籍方位",
+            "人工",
+            "CHGIS"
+          ]
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/NonEmptyString"
+        },
+        "note": {
+          "type": "string"
         }
       },
       "additionalProperties": false
