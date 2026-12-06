@@ -79,7 +79,7 @@ python3 build/build_derived.py --check-only [--hub-check] --text-index "$BOOK_TE
 | `related/<work_id>/<n>.json` | Work 的 `_related` 超过 200 项时；`n` 从 **2** 起（第 1 页就是 entry 里的 `_related`） | Work `_related` 元素数组，每页至多 200 项 | v1 |
 | `lineage/<work_id>.json` | 该 Work 下有 Book 的 `base_edition`（带 `relation` 与 id 的项）或 `related_books`（带 `relation` 的对象项）成边时 | `{work_id, nodes, edges}`，见〈六〉 | v1 |
 | `_hubs.json` | 总是 | `{id: {t, title?, dyn?}}`，见〈七〉 | v1 |
-| `stats.json` | 全量 build 总是 | `{work, work_by_subtype: {subtype: n}, book, collection, entity}`：本仓**存活**记录数（不含 `merged_into` 墓碑；不含参照仓记录）；`work_by_subtype` 缺 subtype 的记入 `book`，各项之和＝`work`；键排序 | v7 |
+| `stats.json` | 全量 build 总是 | `{work, work_by_subtype: {subtype: n}, book, collection, entity, facsimile, holding}`：`facsimile`＝存活 Book 中 `resources` 有 `types` 含 `image` 者的数目（有影印的版本数），`holding`＝存活 Book 的 `provenance` 项总数（馆藏著录条数，一书多馆藏各计一条）；本仓**存活**记录数（不含 `merged_into` 墓碑；不含参照仓记录）；`work_by_subtype` 缺 subtype 的记入 `book`，各项之和＝`work`；键排序 | v7 |
 | `classific.json` | 有 `classification/` 且有 `primary` 分类法时 | 旧格式分类词表（数组），见〈七〉 | v1 |
 | `index/works/<0-f>.json`、`index/books/<0-f>.json`、`index/entities/<0-f>.json`、`index/collections.json` | 总是 | `{id: 条目}`，见〈八〉 | v1 |
 | `index/seals.json`、`index/seals/<seal_id>/<n>.json` | 总是 | 印章反查表，见 8.3 | v1 |
