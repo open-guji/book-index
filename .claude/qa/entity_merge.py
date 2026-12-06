@@ -76,6 +76,12 @@ def _marks_of(d: dict, eid: str) -> list:
             for m in (pv.get('seal_marks') or []) if isinstance(m, dict) and m.get('seal_id') == eid]
 
 
+def _place_refs(d: dict, eid: str) -> bool:
+    """Book.publication_info.place_id == eid，或 Work.subject_place_ids 含 eid（place 条并条时改指）。"""
+    return ((d.get('publication_info') or {}).get('place_id') == eid
+            or eid in (d.get('subject_place_ids') or []))
+
+
 def scan_referencing_works(eid: str):
     """全库找 authors[].entity_id == eid 的 Work，或 provenance[].seal_marks[].seal_id == eid 的 Book。grep 先筛路径（快），
     再逐个精确解析 authors[] 确认命中（grep 只保证字符串命中，可能撞见
@@ -92,7 +98,7 @@ def scan_referencing_works(eid: str):
         rel = os.path.relpath(p, jio.ROOT)
         d, fmt = jio.load(rel)
         au = d.get('authors') or []
-        if any(isinstance(a, dict) and a.get('entity_id') == eid for a in au) or _marks_of(d, eid):
+        if any(isinstance(a, dict) and a.get('entity_id') == eid for a in au) or _marks_of(d, eid) or _place_refs(d, eid):
             hits.append((rel, d, fmt))
     return hits
 
@@ -216,6 +222,17 @@ def merge(loser_id: str, keeper_id: str, *, reason: str, rule: str = '',
         for a in (d.get('authors') or []):
             if isinstance(a, dict) and a.get('entity_id') == loser_id:
                 a['entity_id'] = keeper_id
+        pi = d.get('publication_info')
+        if isinstance(pi, dict) and pi.get('place_id') == loser_id:
+            pi['place_id'] = keeper_id
+        sp = d.get('subject_place_ids')
+        if isinstance(sp, list) and loser_id in sp:
+            new = []
+            for x in sp:
+                x = keeper_id if x == loser_id else x
+                if x not in new:
+                    new.append(x)
+            d['subject_place_ids'] = new
         for pv in (d.get('provenance') or []):
             if not isinstance(pv, dict) or not pv.get('seal_marks'):
                 continue
