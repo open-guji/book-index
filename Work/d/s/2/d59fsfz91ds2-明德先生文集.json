@@ -5,17 +5,6 @@
   "title": "明德先生文集",
   "authors": [
     {
-      "name": "張鼎延",
-      "role": "撰",
-      "entity_id": "hixi8u62190w",
-      "dynasty": "清",
-      "source": {
-        "name": "中國古籍總目",
-        "type": "url",
-        "details": "http://data.library.sh.cn/entity/person/ynlb6zzl2tki3fzv"
-      }
-    },
-    {
       "name": "呂維祺",
       "role": "撰",
       "dynasty": "明",
@@ -25,12 +14,23 @@
         "details": "http://data.library.sh.cn/entity/person/e2nr5aq4ajzn5xvr"
       },
       "entity_id": "hixhd2h9be1m"
+    },
+    {
+      "name": "張鼎延",
+      "role": "撰",
+      "entity_id": "hixi8u62190w",
+      "dynasty": "清",
+      "source": {
+        "name": "中國古籍總目",
+        "type": "url",
+        "details": "http://data.library.sh.cn/entity/person/ynlb6zzl2tki3fzv"
+      }
     }
   ],
-  "dynasty": "清",
+  "dynasty": "明",
   "dynasty_basis": "author_propagation",
-  "period": "qing",
-  "period_basis": "據 authors[0].dynasty「清」",
+  "period": "ming",
+  "period_basis": "據主撰人呂維祺（1587–1641）為明人；總目著錄「明呂維祺撰;清張鼎延撰;清施化遠等編」",
   "indexed_by": [
     {
       "source": "中國古籍總目",
@@ -41,9 +41,9 @@
       "summary": "共 3 個版本：清康熙二年新安呂兆璜、呂兆琳等刻乾隆四十八年重修本（國家圖書館）；清康熙二年新安呂兆璜、呂兆琳等刻本（復旦大學圖書館、南京圖書館、北京大學圖書館、山東省圖書館、上海圖書館、國家圖書館）；清康熙七年新安呂氏刻本（北京大學圖書館）"
     }
   ],
-  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：04bn2eqci4faiiwc、rgsy5nrwfxurhh7a、0332r8etzq7vcvd1",
-  "revision": "1.1.0",
-  "revised_at": "2026-10-09",
+  "ai_note": "E 道（overview#409）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：04bn2eqci4faiiwc、rgsy5nrwfxurhh7a、0332r8etzq7vcvd1\n\n2026-12-06 清集部精整余項：period 由 qing 改 ming。總目著錄「明呂維祺撰;（新安定變全城記）清張鼎延撰;（明德先生年譜）清施化遠等編」，主體為明人文集，清人為附錄作者與編者；原 authors[0] 為附錄作者致 period 誤取清。調整撰人次序為主撰人呂維祺在先，period 改 ming。",
+  "revision": "1.2.0",
+  "revised_at": "2026-12-06",
   "resources": [
     {
       "id": "nlc",

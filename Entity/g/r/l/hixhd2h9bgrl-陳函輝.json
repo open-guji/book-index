@@ -9,13 +9,13 @@
     "cbdb_source": "name_exact+dy_match+unique|A12複評2026-11-01:work"
   },
   "native_place": "臨海",
-  "native_place_entity_id": "hixi4ui5u4uf",
+  "native_place_entity_id": "hixicl88ye4d",
   "id": "hixhd2h9bgrl",
   "primary_name": "陳函輝",
   "dynasty": "明",
   "native_place_basis": "《明史》卷276著錄「臨海人」（同名同代唯一傳首）",
   "period_basis": "據 dynasty「明」自動歸併",
-  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 5 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=130844 補入空槽——別名 1 條（水叔）。既有之值一概未動。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=130844 補入空槽——籍貫「臨海」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6enfahac、d59f6ema35l0、d59f6enez8qv、d59f6enfahaa、d59f6enflptt。\n\n2026-11-13 P5：據《浙江通志》卷165小傳補出處（旁證：字號、籍貫；全庫同名同代候選1人）。\n\n2026-11-13 P7：籍貫依據由 CBDB 換為《明史》卷276本傳（同名同代唯一傳首，籍貫值未變）。",
+  "ai_note": "2026-09-06 反向鏈修復：以 Work 側為準對齊反向鏈——補回 Work 側已繫而本條缺載之 work 5 條。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=130844 補入空槽——別名 1 條（水叔）。既有之值一概未動。\n\n2026-09-06 CBDB enrich：據所繫 cbdb_id=130844 補入空槽——籍貫「臨海」。既有之值一概未動。\n\n2026-09-06 qa-sweep/coordinator 人物↔作品雙向鏈補全：本記錄名下下列作品，其 authors[].entity_id 指向本記錄而本記錄之 works 未載（單向）。撰人名與本記錄之名／別名相合者方補，補入之 role 取作品側之 role。此是補反向，非新繫：作品側之繫連是否確當，另由各期車道之 C／F／L 類檢查覆核。 本次補：d59f6enfahac、d59f6ema35l0、d59f6enez8qv、d59f6enfahaa、d59f6enflptt。\n\n2026-11-13 P5：據《浙江通志》卷165小傳補出處（旁證：字號、籍貫；全庫同名同代候選1人）。\n\n2026-11-13 P7：籍貫依據由 CBDB 換為《明史》卷276本傳（同名同代唯一傳首，籍貫值未變）。\n\n2026-12-06 A12：據殆知閣《南天痕》（底本為南天痕，簡體），同名同代（字相合＋籍貫相合）。籍貫一致，僅補出處。\n\n2026-12-06 籍貫地名由跨朝概念條下沉至明朝代條「臨海縣」（上級地名見於傳文出處；概念條 concept_id 未動）。",
   "period": "ming",
   "alt_names": [
     {
@@ -54,8 +54,8 @@
     "death": 1645,
     "basis": "現行字段"
   },
-  "revision": "1.0.3",
-  "revised_at": "2026-11-13",
+  "revision": "1.0.5",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
@@ -72,6 +72,11 @@
         "title": "《明史》卷276",
         "source_bid": "d59f2mc8bta8",
         "details": "陳函輝，字木叔，臨海人"
+      },
+      {
+        "title": "《南天痕》（殆知閣《南天痕》）",
+        "source_bid": "d59fxt3k20ap",
+        "details": "陈函辉，字木叔，号寒山；浙江临海人。崇祯甲戌进士，知清江县。函辉不拘小节，好交游，日事诗酒；御史左光先劾免之。其友人曰：子盍亦止酒简事乎！函"
       }
     ]
   }

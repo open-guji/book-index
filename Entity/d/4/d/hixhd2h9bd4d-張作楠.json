@@ -46,15 +46,15 @@
   "period": "qing",
   "period_basis": "據 dynasty「清」自動歸併",
   "native_place": "金華",
-  "native_place_entity_id": "hixi4ugtrl6v",
-  "native_place_basis": "CBDB 80546 index_addr（2026-09-06 CBDB enrich）",
-  "ai_note": "2026-09-06 CBDB enrich：據所繫 cbdb_id=80546 補入空槽——籍貫「金華」。既有之值一概未動。",
+  "native_place_entity_id": "hixicl8att6y",
+  "native_place_basis": "《清代學人列傳》（殆知閣《清代學人列傳》）著錄「浙江金华人」（同名同代，字相合＋籍貫相合＋著作見於傳文）",
+  "ai_note": "2026-09-06 CBDB enrich：據所繫 cbdb_id=80546 補入空槽——籍貫「金華」。既有之值一概未動。\n\n2026-12-06 A12：據殆知閣《清代學人列傳》（底本為清代學人列傳，簡體），同名同代（字相合＋籍貫相合＋著作見於傳文）。籍貫依據由 CBDB 換為本書（籍貫值未變）。\n\n2026-12-06 任官「徐州知府」place_id 回填為徐州府（據任官文本地名＋人物朝代，朝代條唯一；A12）。\n\n2026-12-06 籍貫地名由跨朝概念條下沉至清朝代條「金華縣」（上級地名見於傳文出處；概念條 concept_id 未動）。",
   "dates": {
     "death": 1828,
     "basis": "現行字段"
   },
-  "revision": "1.1.2",
-  "revised_at": "2026-11-12",
+  "revision": "1.1.5",
+  "revised_at": "2026-12-06",
   "description": {
     "sources": [
       {
@@ -65,6 +65,11 @@
       {
         "name": "《清史稿·張作楠傳》",
         "details": "卷478，傳首：張作楠，字丹村，浙江金華人。"
+      },
+      {
+        "title": "《清代學人列傳》（殆知閣《清代學人列傳》）",
+        "source_bid": "d59gqfnud6v5",
+        "details": "张作楠，字丹邨，浙江金华人。\n由处州府学教授，历阳湖县太仓州，升徐州知府。以不得于当道，将改简，遂乞假归。优游林下者十余年。\n生平酷嗜西人历"
       }
     ]
   },
@@ -78,7 +83,8 @@
           "source_bid": "d59f2mp0flz5",
           "details": "五年，擢徐州知府，受代，以平糶虧帑二萬金，彌補未完。"
         }
-      ]
+      ],
+      "place_id": "hixicl89w3ow"
     }
   ]
 }

@@ -19,7 +19,7 @@
 | `edition_type` | string | 可选 | 原生 | 版本类型 | 13 值闭集，见 [§二](#edition_type)；推不出不写 | 录入 | `"刻本"` |
 | `carrier` | string | 可选 | 原生 | 载体类：本条是非书册的实物载体时写（原石、铜器、甲骨、简帛、墨迹） | 8 值闭集，见 [§二·附](#carrier载体类)；书册不写 | 录入 | `"原石"` |
 | `dating` | object | 可选 | 原生 | 刊刻／抄写年代 | 见 [common.md〈dating〉](common.md#六dating-与-publication_info) | 录入 | `{"era":"宋","reign":"紹熙","year":1193,"certainty":"inferred","source":"edition","basis":"…"}` |
-| `publication_info` | object | 可选 | 原生 | 出版信息（Book 只有 `details`／`publisher`／`place`／`source`；年代已并入 `dating`，S2-L） | 见 common.md | 录入 | `{"details":"刊刻者：京師嫏嬛別館"}` |
+| `publication_info` | object | 可选 | 原生 | 出版信息（Book 只有 `details`／`publisher`／`place`／`place_id`；年代已并入 `dating`，S2-L） | 见 common.md；`place_id` 见〈common.md〈publication_info〉〉 | 录入 | `{"details":"刊刻者：京師嫏嬛別館"}` |
 | `contained_in` | array<object> | 可选 | 原生 | 收在哪些丛编（**Book∈Collection 的唯一存储侧**） | 每项 `{id, volume_index?, details?, sub_items?}`，见 [§三](#三contained_in) | 录入 | `[{"id":"8rl…","volume_index":[7,8],"sub_items":["周易略例"]}]` |
 | `authors` | array<Author> | 可选 | 原生 | 版本层的责任者（刻者、批点者、序跋者等） | 见 common.md；**`role` 必填** | 录入 | |
 | ~~`juan_count`~~ | | | | 已删（S2-N 计量合一）：数与单位在 `measures[]`，卷数由 build 取 `measures` 里第一个 `unit=卷` 的项派生 | | | |

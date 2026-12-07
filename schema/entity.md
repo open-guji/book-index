@@ -25,7 +25,7 @@ Entity 是与书目（Work／Book／Collection）平级的抽象概念记录：�
 
 1. **不与 CBDB 匹配，不存任何 `cbdb_*` 外部 id**；条目内容全部自写，仍按 CC BY-SA 4.0 发布；CBDB、CHGIS、DILA 只作人工校对参照。
 2. `external_ids` 只许 `wikidata_id`，第一期不填（字段留位，CC0 来源，将来再填）。
-3. 地名不带坐标（`coords` 第一期禁止出现）。
+3. 坐标只许 place 有（`coords`，2026-12-06 起放行，来源与许可见 [place.md〈坐标〉](entity/place.md)）；其他子类型一律不带。
 
 官职、官署是两层：跨朝的概念条＋每朝一条具体条。
 

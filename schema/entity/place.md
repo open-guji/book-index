@@ -82,7 +82,7 @@
 | `predecessors[].kind` | string | **必填** | 原生 | 承继方式 | 3 值：`析出`｜`並入`｜`改置`（同一地朝内改名或升降，朝代条用）（P07） | 录入 | |
 | `predecessors[].year` | integer | 可选 | 原生 | 承继发生年 | 整数公历年 | 录入 | |
 | `predecessors[].note` | string | 可选 | 原生 | 说明 | 自由文本 | 录入 | |
-| `coords` | — | **不得有** | — | 坐标 | 第一期禁止出现（P08）；将来只许 Wikidata（CC0）或自测 | — | |
+| `coords` | object | 可选 | 原生 | 坐标（2026-12-06 起放行，原 P08 禁令解除） | `{lat, lon, precision, basis, source, note?}`，见下〈坐标〉；`lat` 0–60、`lon` 60–150（P08） | 录入 | `{"lat":34.79,"lon":114.35,"precision":"治所","basis":"今治所","source":"Wikidata Q… （CC0）"}` |
 
 - 同名异地出 INFO 清单；同名且上级链相同的疑重复 WARN（P09）。朝代条只与同名同朝代的朝代条比，跨朝条与朝代条不互比。
 - `_children`（沿革项 `parent_id` 反查）、`_span`（各段起讫的总跨度）、`_concretes`（朝代条 `concept_id` 反查，只在跨朝条上）由 build 派生。
@@ -145,7 +145,7 @@
 山、岭、河、江、湖、海等自然地理实体建成跨朝条（`place_level` 缺省），不进政区层级：
 
 - `history` 只写一段，`{"name": 同 primary_name, "level": "山" 或 "水"}`，不写 `start`／`end`、`dynasty_ids`、`parent_id`（山川无朝代，不挂上级）。`level` 取 `山`（山、岭、峰、岩）或 `水`（河、江、溪、湖、海）。
-- `modern` 写今地（省市县级文字，`relation` 取 `同名同地`；古今名不同、故道已湮者在 `modern.note` 说明，`無對應` 用于古水已不存）；不写 `adcode`，不写 `coords`（P08）。
+- `modern` 写今地（省市县级文字，`relation` 取 `同名同地`；古今名不同、故道已湮者在 `modern.note` 说明，`無對應` 用于古水已不存）；不写 `adcode`；山川坐标只许点（主峰、河源），线与面不做。
 - 异写、古称、简称进 `alt_names`（`異體`｜`舊稱`｜`異稱`｜`簡稱`）；`ambiguous` 按〈ambiguous 规则〉（全库有 ≥2 条声称同名才标）。
 - 与政区同名者（太湖縣、華山縣）分条，由匹配端按上下文取舍。
 - 建档门槛：A33 库无地名中出现 ≥2 处；不对 CBDB、不存 `cbdb_*`。
@@ -169,6 +169,14 @@
 - 官署和館局（翰林院、武英殿修書處、內閣）仍归 office／collective，不进 place；「文淵閣大學士」这类殿阁加官职的整串不拆。
 - 与政区同形者（竟陵、廣陵、晉陵等陵字县名）不是陵墓，不建此类。
 
+## 坐标（2026-12-06 定；A11／GM3／Web 无异议；来源经用户定）
+
+- `coords`：`{lat, lon, precision, basis, source, note?}`。`precision` ∈ `治所`｜`約略`｜`區域`；`basis` ∈ `今治所`（现行县治今址）｜`古籍方位`（总志里距方位推算）｜`人工`｜`CHGIS`（CHGIS V6 县级点）；`source` 必填，写「来源名＋许可简称」，如 `Wikidata Q… （CC0）`、`GeoNames （CC BY 4.0）`、`NGA GNS （公有領域）`、`TGN （ODC-By 1.0）`、`CHGIS V6 县级点 （CC0 1.0）`。**不得出自 CBDB**。
+- 层级：朝代条放该朝治所，一朝内迁治的写进 `history[].coords` 分段；跨朝条放今治所或代表点。朝代条无坐标时 build 按其 `concept_id` 回落到跨朝条，派生 `_coords_inherited: true`，**只在 build 产物出现，不写进源档，不改 entity_id**。
+- 传递规则：今治所坐标只给 `modern.relation` 为 `同名同地`／`治所今在` 的条（`precision: 治所`）；`轄域約當` 只给 `區域`；`沿用其名而異地`／`無對應` 不传（`basis: 今治所` 配这两种 relation 报 WARN）。
+- CHGIS：只用「V6 县级时间序列点」数据集（Harvard Dataverse doi:10.7910/DVN/Q9VOF5），其页面声明 CC0 1.0，用户 12-06 定以页面声明为准（已与 CHGIS 负责人沟通）；府级点、面等其他数据集未含，使用前另核。证据截图在 A12 项目文件夹 `地名/证据/`。
+- 展示：Web 以文字展示（`lat,lon·精度·依据·来源`），继承的标「沿用跨朝条」，暂不做地图。
+
 ## 校验码
 
 | 码 | 适用 | 查什么 | 级别 |
@@ -180,7 +188,7 @@
 | P04 | place | `history[].dynasty_ids` 存在且为 dynasty | ERROR |
 | P06 | place | `modern` 为对象、`relation` 必填且在 5 值内、`adcode` 为六位数字 | ERROR |
 | P07 | place | `predecessors[].id` 存在且为 place、`kind` ∈ `析出`／`並入`／`改置` | ERROR |
-| P08 | place | 出现 `coords` | ERROR |
+| P08 | place | `coords`（及 `history[].coords`）形状：只许 lat／lon／precision／basis／source／note；`lat` 0–60、`lon` 60–150；`precision`、`basis` 在枚举内；`source` 非空且不含 CBDB（ERROR）；`basis=今治所` 而 `modern.relation` 为 沿用其名而異地／無對應（WARN） | ERROR／WARN |
 | P09 | place | 同名异地组（INFO）；同名且上级链相同，疑重复（WARN） | INFO／WARN |
 | P10 | place | 某沿革段写了 `parent_id`，上级在该段年份内须有沿革段覆盖（端点相接算覆盖），否则应在空档处拆段、上级留空 | WARN |
 | P11 | place | 某沿革段的年份须为其 `dynasty_ids` 各朝代起讫的并集覆盖（端点相接算覆盖；朝代缺起讫者不查） | WARN |

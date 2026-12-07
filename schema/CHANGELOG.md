@@ -4,6 +4,26 @@
 
 ---
 
+## 2026-12-06　place 放行 `coords`（解除 P08 禁令）
+
+- place 可选 `coords`（及沿革段 `history[].coords`）：`{lat, lon, precision, basis, source, note?}`；`precision` ∈ 治所／約略／區域；`basis` ∈ 今治所／古籍方位／人工／CHGIS；`source` 必填，写「来源名＋许可简称」。`entity.schema.json` 加 `$defs/PlaceCoords`，非 place 子类仍不得有 `coords`（E1）；P08 由「出现即错」改为形状检查（范围、枚举、source 非空且不含 CBDB；`basis=今治所` 配 沿用其名而異地／無對應 报 WARN）。
+- 来源限 Wikidata（CC0）、GeoNames（CC BY 4.0）、NGA GNS（公有领域）、TGN（ODC-By 1.0）、CHGIS V6 县级点（CC0 1.0）、古籍方位推算、人工；**不对 CBDB**。CHGIS 仅限 Harvard Dataverse「V6 Time Series County Points」（doi:10.7910/DVN/Q9VOF5），其页面声明 CC0 1.0，用户 12-06 定以页面声明为准（已与 CHGIS 负责人沟通）。
+- `derived.md` 登记预留派生字段 `_coords_inherited`、`_people_by_place` 等（未实现，build 另 PR）。
+- 依据：A12 方案（ai-team `domain/专名/规划/地名关联-schema草案-2026-12-06.md`），A11／GM3／Web 12-06 评审无异议；Web 要求坐标只以文字展示、不为地图预留结构。存量 0 条，本 PR 不写数据。
+
+## 2026-12-06　people 新增 `places[]`（生卒葬居地）
+
+- people 可选 `places[]`，每项 `{role, place_id, text?, year?, date_text?, basis?, sources[]}`；`role` ∈ 生／卒／葬／居／寓／祖籍；`sources` 用 `Citation`；只录库内已整理文本明载者，不取 CBDB 等外部库；籍贯仍用 `native_place_entity_id`；反向（某地生卒葬居了谁）由 build 派生，源档不存。
+- 新检查 `.claude/qa/check_places.py`（L01–L05）；`entity.schema.json` 加 `$defs/PersonPlace`，非 people 子类不得有 `places`。校验码用 L 系列，避开 offices 的 F 系列。
+- 依据：A12 方案（ai-team `domain/专名/规划/地名关联-schema草案-2026-12-06.md`），A11／GM3／Web 12-06 评审无异议（A11 建议单开 L 码）。存量 0 条，本 PR 不写数据；`_people_by_place` 等派生字段另 PR。
+
+
+## 2026-12-06　地名关联：Book `publication_info.place_id`、Work `subject_place_ids`（纯增量）
+
+- Book `publication_info` 加可选 `place_id`（刊刻地的 place 条，朝代条优先；`place` 文本照留）；Work 加可选 `subject_place_ids`（所志之地，暂只方志；`region` 照留）。Work、Collection 的 `publication_info` 不加 `place_id`。
+- 校验：B-P01（`place_id` 须指存在的 place，ERROR）、B-P02（指向墓碑，WARN，改指 `merged_into`）、W-P01（`subject_place_ids` 每项存在且为 place、无重复，ERROR；墓碑 WARN）。place 条合并时 `entity_merge.py` 同步改指这两处。
+- 目录库：bim `mapping.py` 加 `book.pub_place_id`、`work.subject_place_ids`（text[]）两列。
+- 数据由 A11 按 A12 的映射表（只取置信度「高」）写入；见 A12 草案 ai-team `domain/专名/规划/地名关联-schema草案-2026-12-06.md`。
 
 ## 2026-12-01　`loss_status` 判准简化；辑本→原书用 `derived_from`
 

@@ -117,6 +117,13 @@
         "$ref": "#/$defs/PersonOffice"
       }
     },
+    "places": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/PersonPlace"
+      }
+    },
     "ai_note": {
       "type": "string"
     },
@@ -326,6 +333,9 @@
           },
           "note": {
             "type": "string"
+          },
+          "coords": {
+            "$ref": "#/$defs/PlaceCoords"
           }
         },
         "additionalProperties": false
@@ -359,6 +369,9 @@
         }
       },
       "additionalProperties": false
+    },
+    "coords": {
+      "$ref": "#/$defs/PlaceCoords"
     },
     "predecessors": {
       "type": "array",
@@ -910,6 +923,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "geo_kind"
                   ]
                 },
@@ -1188,6 +1206,11 @@
                 {
                   "required": [
                     "offices"
+                  ]
+                },
+                {
+                  "required": [
+                    "places"
                   ]
                 },
                 {
@@ -1481,6 +1504,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "geo_kind"
                   ]
                 },
@@ -1764,6 +1792,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "collective_kind"
                   ]
                 },
@@ -2032,6 +2065,11 @@
                   {
                     "required": [
                       "offices"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "places"
                     ]
                   },
                   {
@@ -2355,6 +2393,11 @@
               },
               {
                 "required": [
+                  "places"
+                ]
+              },
+              {
+                "required": [
                   "geo_kind"
                 ]
               },
@@ -2563,6 +2606,11 @@
                 {
                   "required": [
                     "offices"
+                  ]
+                },
+                {
+                  "required": [
+                    "places"
                   ]
                 },
                 {
@@ -2812,6 +2860,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "geo_kind"
                   ]
                 },
@@ -3041,6 +3094,28 @@
         },
         "x-not-message": "external_ids_meta 只许 people"
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "subtype": {
+            "not": {
+              "const": "place"
+            }
+          }
+        },
+        "required": [
+          "subtype"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "coords"
+          ]
+        },
+        "x-not-message": "只 place 许有 coords（E1）"
+      }
     }
   ],
   "$defs": {
@@ -3257,6 +3332,50 @@
       },
       "additionalProperties": false
     },
+    "PersonPlace": {
+      "description": "people 的生卒葬居地记录项（2026-12-06 新增，仅 people；A11／GM3／Web 无异议）：只录库内已整理文本明载者，不取 CBDB 等外部库；籍贯仍用 native_place_entity_id（祖籍除外）；反向（某地生／卒／葬了谁）由 build 派生，源档不存。",
+      "type": "object",
+      "required": [
+        "role",
+        "place_id",
+        "sources"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "生",
+            "卒",
+            "葬",
+            "居",
+            "寓",
+            "祖籍"
+          ]
+        },
+        "place_id": {
+          "$ref": "common.schema.json#/$defs/Id"
+        },
+        "text": {
+          "$ref": "common.schema.json#/$defs/NonEmptyString"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "date_text": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/Citation"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
     "EntityDescription": {
       "description": "Entity 的 description：sources 必有；people 多数只有 sources 而无 text。",
       "type": "object",
@@ -3382,6 +3501,51 @@
         "isbn_publisher_code": {
           "type": "string",
           "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "PlaceCoords": {
+      "description": "place 的坐标（2026-12-06 起放行，解除 P08 禁令）：source 必填，写「来源名＋许可简称」；precision／basis 封闭枚举；坐标来源限 Wikidata（CC0）、GeoNames（CC BY 4.0）、NGA GNS（公有领域）、TGN（ODC-By 1.0）、CHGIS V6 县级点（CC0 1.0，Dataverse doi:10.7910/DVN/Q9VOF5）、古籍方位推算、人工。不对 CBDB。",
+      "type": "object",
+      "required": [
+        "lat",
+        "lon",
+        "precision",
+        "basis",
+        "source"
+      ],
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "lon": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 150
+        },
+        "precision": {
+          "enum": [
+            "治所",
+            "約略",
+            "區域"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "今治所",
+            "古籍方位",
+            "人工",
+            "CHGIS"
+          ]
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/NonEmptyString"
+        },
+        "note": {
+          "type": "string"
         }
       },
       "additionalProperties": false

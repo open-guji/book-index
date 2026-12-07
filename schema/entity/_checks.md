@@ -14,7 +14,7 @@ find Entity -name '*.json' | python3 <book-index>/.claude/qa/check_v2.py --root 
 
 | 码 | 适用 | 查什么 | 级别 |
 |---|---|---|---|
-| E1 | 专名四子类型 | 出现 `cbdb_*`、`chgis*`、`dila_*`、`translation`、`c_office_trans`、`cbdb_alt_names`；`external_ids` 含 `wikidata_id` 以外的键，或 `wikidata_id` 不合 `^Q\d+$`；非 place 出现 `coords` | ERROR |
+| E1 | 专名四子类型 | 出现 `cbdb_*`、`chgis*`、`dila_*`、`translation`、`c_office_trans`、`cbdb_alt_names`；`external_ids` 含 `wikidata_id` 以外的键，或 `wikidata_id` 不合 `^Q\d+$`；非 place 出现 `coords`（place 的 coords 自 2026-12-06 起放行，见 P08） | ERROR |
 | D1 | dynasty | `primary_name` 非空、在规范朝代名枚举内、全库唯一（读不到规范名表时跳过枚举比对） | ERROR |
 | D2 | dynasty | `parent_id` 存在、是 dynasty、无环、上溯深度 ≤3（ERROR）；子朝代 `dates` 落在上级之内，容差 1 年（WARN） | ERROR／WARN |
 | D3 | dynasty、reign、office、place | `dates` 键按 subtype 放行（office／place 有 `dates` 即错）；`start`／`end` 为整数、无 0 年、`start ≤ end`；dynasty 的 `period` 是现有 slug（ERROR）；有 `period` 而缺 `start`（WARN） | ERROR／WARN |
@@ -35,7 +35,7 @@ find Entity -name '*.json' | python3 <book-index>/.claude/qa/check_v2.py --root 
 | P04 | place | `history[].dynasty_ids` 存在且为 dynasty | ERROR |
 | P06 | place | `modern` 为对象、`relation` 必填且在 5 值内、`adcode` 为六位数字 | ERROR |
 | P07 | place | `predecessors[].id` 存在且为 place、`kind` ∈ `析出`／`並入`／`改置` | ERROR |
-| P08 | place | 出现 `coords` | ERROR |
+| P08 | place | `coords`（及 `history[].coords`）形状：只许 lat／lon／precision／basis／source／note；`lat` 0–60、`lon` 60–150；`precision`、`basis` 在枚举内；`source` 非空且不含 CBDB（ERROR）；`basis=今治所` 而 `modern.relation` 为 沿用其名而異地／無對應（WARN） | ERROR／WARN |
 | P09 | place | 同名异地组（INFO）；同名且上级链相同，疑重复（WARN） | INFO／WARN |
 | P10 | place | 某沿革段写了 `parent_id`，上级在该段年份内须有沿革段覆盖（端点相接算覆盖），否则应在空档处拆段、上级留空 | WARN |
 | P11 | place | 某沿革段的年份须为其 `dynasty_ids` 各朝代起讫的并集覆盖（端点相接算覆盖；朝代缺起讫者不查） | WARN |
@@ -107,3 +107,15 @@ find Entity -name '*.json' | python3 <book-index>/.claude/qa/check_v2.py --root 
 | F05 | 官职所属朝代与人物 `dynasty` 不相容 | WARN |
 | F06 | 同人同 `office_id` 同 `start` 重复 | WARN |
 | F07 | `start` 早于前面某项（项序按传文先后，与年份打架时提示） | WARN |
+
+## people 生卒葬居地 `places[]`（L 系列，2026-12-06）
+
+不在 `entity_subtypes.py` 里，另由 `.claude/qa/check_places.py` 跨记录检查（同 `check_offices.py`），印「扫 N 檔、含 places M 檔」。
+
+| 码 | 规则 | 级别 |
+|---|---|---|
+| L01 | 只许 people 有 `places`；非空数组；每项 `role`、`place_id`、`sources` 必填，`sources` 项是带 `title` 的引文对象 | ERROR |
+| L02 | `place_id` 指 place，存在且未并／未退役 | ERROR |
+| L03 | 无未知键；`role` 在 生／卒／葬／居／寓／祖籍 内；`year` 非 0 整数；`text` 非空串 | ERROR |
+| L04 | 同人同 `role` 同 `place_id` 重复 | WARN |
+| L05 | 地名朝代条的朝代与人物 `dynasty` 不相容 | WARN |
