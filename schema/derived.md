@@ -328,6 +328,14 @@ Collection 的 `_related` 只来自 `related_books`／`related_collections`；Wo
 | `_concretes` | array<place 卡> | 跨朝条（`place_level:"concept"`）下有朝代条时 | 别的 place 的 `concept_id` 指向本条者；按起年（无起年在后）、再按 id 排序；卡片带 `dynasties` | entry | v2 |
 | `_span` | `{start?, end?}` | 有任一段起讫年时 | 各 `history[]` 段整数 `start` 的最小值、整数 `end` 的最大值 | entry | v2 |
 
+**预留（2026-12-06 登记，尚未实现；build 实现另 PR，实现时按〈十一〉走契约版本）**——坐标与地名关联的派生字段，源档一律不写：
+
+| 字段 | 类型／精确形状 | 出现 | 由哪些源字段算出 |
+|---|---|---|---|
+| `_coords_inherited` | `true` | 朝代条自己无 `coords`、其 `concept_id` 的跨朝条有时 | 回落取跨朝条的 `coords`；**不改 entity_id**；网页标「沿用跨朝条」 |
+| `_people_by_place` | 按 `role`（生／卒／葬／居／寓／祖籍）分组的 people 卡数组，另配 `_people_by_place_count` | 有时 | people `places[].place_id` 反查 |
+| `_books_by_place`、`_works_by_place`、`_publishers_by_place` | 各一数组，各配 `_count` | 有时 | Book `publication_info.place_id`；Work `subject_place_ids`；publisher `locations[].place_id` 反查（Book／Work 字段由 A11 另 PR 加） |
+
 例（草稿 `1jb8kgdh3pse8` 浙江省）：`"_span":{"end":1912,"start":1366}`，`_children` 首项 `{"end":1912,"id":"1jb8kgdh3psel","name":"杭州","start":621}`。
 
 ### 5.10 people（及 Work）的 `_dynasty_id`／`_dynasty_candidates`

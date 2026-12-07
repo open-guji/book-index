@@ -338,7 +338,7 @@ def _forbidden_problems(rec, st):
             if k in ("_has_text", "_has_collated"):
                 out.append(("V01", ERROR, k, "新子類型不留此豁免欄"))
     if "coords" in rec and st != "place":
-        out.append(("E1", ERROR, "coords", "只 place 預留，且第一期禁出現"))
+        out.append(("E1", ERROR, "coords", "只 place 可有 coords"))
     return out
 
 
@@ -999,8 +999,43 @@ def _check_place(rec, reg):
         if isinstance(p, dict) and p.get("kind") not in PRED_KINDS:
             out.append(("P07", ERROR, f + ".kind", "須為 析出／並入／改置：%r" % (p.get("kind"),)))
     if "coords" in rec:
-        out.append(("P08", ERROR, "coords", "第一期禁出現"))
+        out += _coords_problems(rec["coords"], "coords")
+    if isinstance(rec.get("coords"), dict) and rec["coords"].get("basis") == "今治所" \
+            and (rec.get("modern") or {}).get("relation") in ("沿用其名而異地", "無對應"):
+        out.append(("P08", WARN, "coords", "basis=今治所 但 modern.relation 為「%s」，今治所不能代表古地" % rec["modern"]["relation"]))
+    for i, h in enumerate(hist if isinstance(hist, list) else []):
+        if isinstance(h, dict) and "coords" in h:
+            out += _coords_problems(h["coords"], "history[%d].coords" % i)
     return out + _check_place_tier(rec, reg, hist)
+
+
+COORD_PRECISION = {"治所", "約略", "區域"}
+COORD_BASIS = {"今治所", "古籍方位", "人工", "CHGIS"}
+COORD_KEYS = {"lat", "lon", "precision", "basis", "source", "note"}
+
+
+def _coords_problems(c, f):
+    """P08（2026-12-06 起放行 coords，原禁令解除）：形狀、範圍、枚舉、source 必填且不得出自 CBDB。"""
+    out = []
+    if not isinstance(c, dict):
+        return [("P08", ERROR, f, "非物件")]
+    for k in c:
+        if k not in COORD_KEYS:
+            out.append(("P08", ERROR, f, "未知鍵：%s" % k))
+    for k, lo, hi in (("lat", 0, 60), ("lon", 60, 150)):
+        v = c.get(k)
+        if isinstance(v, bool) or not isinstance(v, (int, float)) or not (lo <= v <= hi):
+            out.append(("P08", ERROR, f + "." + k, "須為 %d–%d 之數（東亞範圍）：%r" % (lo, hi, v)))
+    if c.get("precision") not in COORD_PRECISION:
+        out.append(("P08", ERROR, f + ".precision", "須為 治所／約略／區域：%r" % (c.get("precision"),)))
+    if c.get("basis") not in COORD_BASIS:
+        out.append(("P08", ERROR, f + ".basis", "須為 今治所／古籍方位／人工／CHGIS：%r" % (c.get("basis"),)))
+    src = c.get("source")
+    if not nonempty_str(src):
+        out.append(("P08", ERROR, f + ".source", "必填"))
+    elif "cbdb" in src.lower():
+        out.append(("P08", ERROR, f + ".source", "不得出自 CBDB"))
+    return out
 
 
 def place_tier(rec):
