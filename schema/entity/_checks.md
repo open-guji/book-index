@@ -107,3 +107,15 @@ find Entity -name '*.json' | python3 <book-index>/.claude/qa/check_v2.py --root 
 | F05 | 官职所属朝代与人物 `dynasty` 不相容 | WARN |
 | F06 | 同人同 `office_id` 同 `start` 重复 | WARN |
 | F07 | `start` 早于前面某项（项序按传文先后，与年份打架时提示） | WARN |
+
+## people 生卒葬居地 `places[]`（L 系列，2026-12-06）
+
+不在 `entity_subtypes.py` 里，另由 `.claude/qa/check_places.py` 跨记录检查（同 `check_offices.py`），印「扫 N 檔、含 places M 檔」。
+
+| 码 | 规则 | 级别 |
+|---|---|---|
+| L01 | 只许 people 有 `places`；非空数组；每项 `role`、`place_id`、`sources` 必填，`sources` 项是带 `title` 的引文对象 | ERROR |
+| L02 | `place_id` 指 place，存在且未并／未退役 | ERROR |
+| L03 | 无未知键；`role` 在 生／卒／葬／居／寓／祖籍 内；`year` 非 0 整数；`text` 非空串 | ERROR |
+| L04 | 同人同 `role` 同 `place_id` 重复 | WARN |
+| L05 | 地名朝代条的朝代与人物 `dynasty` 不相容 | WARN |

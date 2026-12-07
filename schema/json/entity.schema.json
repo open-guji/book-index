@@ -117,6 +117,13 @@
         "$ref": "#/$defs/PersonOffice"
       }
     },
+    "places": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/PersonPlace"
+      }
+    },
     "ai_note": {
       "type": "string"
     },
@@ -916,6 +923,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "geo_kind"
                   ]
                 },
@@ -1194,6 +1206,11 @@
                 {
                   "required": [
                     "offices"
+                  ]
+                },
+                {
+                  "required": [
+                    "places"
                   ]
                 },
                 {
@@ -1487,6 +1504,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "geo_kind"
                   ]
                 },
@@ -1770,6 +1792,11 @@
                 },
                 {
                   "required": [
+                    "places"
+                  ]
+                },
+                {
+                  "required": [
                     "collective_kind"
                   ]
                 },
@@ -2038,6 +2065,11 @@
                   {
                     "required": [
                       "offices"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "places"
                     ]
                   },
                   {
@@ -2361,6 +2393,11 @@
               },
               {
                 "required": [
+                  "places"
+                ]
+              },
+              {
+                "required": [
                   "geo_kind"
                 ]
               },
@@ -2569,6 +2606,11 @@
                 {
                   "required": [
                     "offices"
+                  ]
+                },
+                {
+                  "required": [
+                    "places"
                   ]
                 },
                 {
@@ -2814,6 +2856,11 @@
                 {
                   "required": [
                     "offices"
+                  ]
+                },
+                {
+                  "required": [
+                    "places"
                   ]
                 },
                 {
@@ -3267,6 +3314,50 @@
           "type": "integer"
         },
         "end": {
+          "type": "integer"
+        },
+        "date_text": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/Citation"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "PersonPlace": {
+      "description": "people 的生卒葬居地记录项（2026-12-06 新增，仅 people；A11／GM3／Web 无异议）：只录库内已整理文本明载者，不取 CBDB 等外部库；籍贯仍用 native_place_entity_id（祖籍除外）；反向（某地生／卒／葬了谁）由 build 派生，源档不存。",
+      "type": "object",
+      "required": [
+        "role",
+        "place_id",
+        "sources"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "生",
+            "卒",
+            "葬",
+            "居",
+            "寓",
+            "祖籍"
+          ]
+        },
+        "place_id": {
+          "$ref": "common.schema.json#/$defs/Id"
+        },
+        "text": {
+          "$ref": "common.schema.json#/$defs/NonEmptyString"
+        },
+        "year": {
           "type": "integer"
         },
         "date_text": {
