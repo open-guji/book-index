@@ -104,6 +104,7 @@ LANE_MACHINE = {
     "song-r2-author": 1965,  # 宋代精整第二轮·作者：据經義考等补撰人时新建人物（2026-12-04 登記；領前實掃全庫 Entity 1965 號為 0 條；1964 已被 sj-place 領用）
     "a12-dz": 1902,   # A12 殆知閣清人傳記選編等：新建人物與缺 Work（2026-12-06 登記；領前實掃全庫 Entity、Work 1902 皆為 0 條；只鑄 Entity／Work）
     "a12-xz": 1906,   # A12 國朝獻徵錄傳主補建明人（2026-12-07 登記；領前實掃全庫 1906 為 0 條；只鑄 Entity）
+    "kr5-daozang": 1890,  # A11 Kanripo KR5 道藏入库：库无同题 Work 的 Kanripo 道藏书补建 Work（2026-12-11 登記；領前實掃全庫 1890 為 0 條；只鑄 Work）
     "a11-jinshi": 1904,  # A11 金石简帛等非书籍载体：原石／原器 Book 与新出碑志 Work（2026-11-30；领前实扫全库 1904 为 0 条）
 }
 
@@ -115,6 +116,7 @@ LANE_MACHINE = {
 #    同号的车道必须在 LANE_KINDS 里写明各自铸哪些类型，且互不重叠；退役车道（RETIRED）不再参与、也不许再铸。
 # 4. 最后一道网：CI（.github/workflows/id-unique.yml → scripts/check-dup-ids.py）对全库查重复 id 与本表冲突。
 LANE_KINDS = {
+    "kr5-daozang": {"Work"},
     "wake-a": {"Book"}, "wake-b": {"Book"}, "wake-c": {"Book"}, "wake-d": {"Book"},
     "wake-e": {"Book"}, "wake-f": {"Book"}, "wake-g": {"Book"}, "wake-h": {"Book"},
     "a11-pm-sjy2": {"Work", "Entity"},
