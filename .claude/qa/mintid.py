@@ -105,6 +105,7 @@ LANE_MACHINE = {
     "a12-dz": 1902,   # A12 殆知閣清人傳記選編等：新建人物與缺 Work（2026-12-06 登記；領前實掃全庫 Entity、Work 1902 皆為 0 條；只鑄 Entity／Work）
     "a12-xz": 1906,   # A12 國朝獻徵錄傳主補建明人（2026-12-07 登記；領前實掃全庫 1906 為 0 條；只鑄 Entity）
     "kr5-daozang": 1890,  # A11 Kanripo KR5 道藏入库：库无同题 Work 的 Kanripo 道藏书补建 Work（2026-12-11 登記；領前實掃全庫 1890 為 0 條；只鑄 Work）
+    "kr6-fozang": 1911,   # Kanripo KR6 佛藏：库里没有的佛典新建 Work（2026-12-11 登記；領前實掃全庫 1911 為 0 條；只鑄 Work）
     "a11-jinshi": 1904,  # A11 金石简帛等非书籍载体：原石／原器 Book 与新出碑志 Work（2026-11-30；领前实扫全库 1904 为 0 条）
 }
 
@@ -120,7 +121,7 @@ LANE_KINDS = {
     "wake-a": {"Book"}, "wake-b": {"Book"}, "wake-c": {"Book"}, "wake-d": {"Book"},
     "wake-e": {"Book"}, "wake-f": {"Book"}, "wake-g": {"Book"}, "wake-h": {"Book"},
     "a11-pm-sjy2": {"Work", "Entity"},
-    "sj-place": {"Entity"}, "song-r2-author": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12B26": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"}, "a12-dz": {"Entity", "Work"}, "a12-xz": {"Entity"},
+    "sj-place": {"Entity"}, "song-r2-author": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12B26": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"}, "a12-dz": {"Entity", "Work"}, "a12-xz": {"Entity"}, "kr6-fozang": {"Work"},
 }
 RETIRED = {
     "a11-pm-sjy", "a11-bookpart", "a11-laozi", "a12-l9", "a12-o9", "a12-b55",
