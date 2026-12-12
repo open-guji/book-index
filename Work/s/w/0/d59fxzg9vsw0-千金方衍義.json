@@ -2,24 +2,24 @@
   "schema_version": 1,
   "id": "d59fxzg9vsw0",
   "type": "work",
-  "title": "孫真人千金方衍義",
+  "title": "千金方衍義",
   "authors": [
     {
-      "name": "孫思邈",
-      "role": "撰",
-      "dynasty": "唐",
+      "name": "張璐",
+      "role": "衍義",
+      "dynasty": "清",
       "source": {
         "name": "中國古籍總目",
         "type": "url",
         "details": "http://data.library.sh.cn/entity/person/gjqgp07s0l57wcn0"
       },
-      "entity_id": "hixhd2h9bhih"
+      "entity_id": "hixhd2h9beu9"
     }
   ],
-  "dynasty": "唐",
+  "dynasty": "清",
   "dynasty_basis": "author_propagation",
-  "period": "sui-tang",
-  "period_basis": "據 authors[0].dynasty「唐」",
+  "period": "qing",
+  "period_basis": "據 authors[0].dynasty「清」",
   "indexed_by": [
     {
       "source": "中國古籍總目",
@@ -38,9 +38,9 @@
       "summary": "共 1 個版本：清康熙三十七年刻本（福建省圖書館、南昌大學醫學院圖書館、山東醫科大學圖書館、遼寧省圖書館、上海中醫藥大學圖書館、首都圖書館）"
     }
   ],
-  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：73xwiv5g6gsahk1o、jsn2x0kt0enez7ob、r7ggnqvm8aqzc5b1、7w67fv6cj0pmphnm\n責任者 role 異常未寫入：張璐衍義\nauto-split:存疑未并\nE6 第 547 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-26 A11-去重方案3a-3 併條（rule=去重方案3a-3：异题名同书，著录原文自证（一名／又名／原名／即）B 档逐条复核并）：併 d59fxzf26ku9《千金方衍義》 入本條。异题名同书（总目题名括注／其他题名互见）：《孫真人千金方衍義》孫思邈／《千金方衍義》孫思邈；依据：其他题名「孫真人千金方衍義」；两道子 agent 逐条复核：總目「千金方衍義（孫真人千金方衍義）三十卷」，B《孫真人千金方衍義》三十卷，卷數相合\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 2 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。",
+  "ai_note": "G 道（overview#576）據《中國古籍總目》（上圖聯合目錄）自動錄入；匹配檔=新；源記錄：73xwiv5g6gsahk1o、jsn2x0kt0enez7ob、r7ggnqvm8aqzc5b1、7w67fv6cj0pmphnm\n責任者 role 異常未寫入：張璐衍義\nauto-split:存疑未并\nE6 第 547 批新建（hold 清零：jyiyi；原 hold 原因：）\n\n2026-10-26 A11-去重方案3a-3 併條（rule=去重方案3a-3：异题名同书，著录原文自证（一名／又名／原名／即）B 档逐条复核并）：併 d59fxzf26ku9《千金方衍義》 入本條。异题名同书（总目题名括注／其他题名互见）：《孫真人千金方衍義》孫思邈／《千金方衍義》孫思邈；依据：其他题名「孫真人千金方衍義」；两道子 agent 逐条复核：總目「千金方衍義（孫真人千金方衍義）三十卷」，B《孫真人千金方衍義》三十卷，卷數相合\n\n2026-12-04 A11 馆藏挂接：按确定档补挂 甘肅古籍 2 条（书目页）。依据见 book-index-manager 报告「甘肃省图古籍普查挂接-20261204」。\n\n2026-12-12 A11 用戶反饋核查（千金方衍義作者）：原作者位誤挂孫思邈。總目著錄「唐孫思邈撰;清張璐衍義」，孫為被衍義之原書作者；本書為清張璐（石頑）撰《千金方衍義》三十卷（康熙三十七年刻本，題《千金方衍義》），後世刻本多題《孫真人千金方衍義》。改作者為張璐（role 衍義，entity hixhd2h9beu9）；Work 題名改為原題《千金方衍義》，《孫真人千金方衍義》入 additional_titles（各 Book 題名仍照版本著錄）；加 studies 關聯至《孫真人備急千金要方》（d59f28lozrb7）。",
   "revision": "1.2.0",
-  "revised_at": "2026-12-04",
+  "revised_at": "2026-12-12",
   "resources": [
     {
       "id": "sbb",
@@ -95,7 +95,7 @@
     }
   ],
   "additional_titles": [
-    "千金方衍義",
+    "孫真人千金方衍義",
     "孫真人備急千金要方"
   ],
   "resource_groups": {
@@ -105,5 +105,12 @@
     "gslib-1951585742408544257": {
       "label": "甘肅省圖書館藏本（書目）：清刻本"
     }
-  }
+  },
+  "related_works": [
+    {
+      "id": "d59f28lozrb7",
+      "relation": "studies",
+      "note": "所衍義者為唐孫思邈《備急千金要方》；總目著錄「唐孫思邈撰;清張璐衍義」"
+    }
+  ]
 }
