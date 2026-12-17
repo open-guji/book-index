@@ -8,7 +8,7 @@
 | subtype | 放行的键 | 必填 | 说明 |
 |---|---|---|---|
 | `people` | `birth`、`death`、`floruit`、`basis` | 可选 | 见下表 |
-| `dynasty` | `start`、`end`、`basis` | 中国朝代必填 `start`（有 `period` 而缺 `start` 为 D3 WARN）；域外可缺 | 公元年，公元前负数，无 0 年，闭区间；仍存续者不写 `end`（正式库「中華民國」「中華人民共和國」省略；草稿库此 2 条写 `null`，读者两种都认） |
+| `dynasty` | `start`、`end`、`basis` | 中国朝代必填 `start`（有 `period` 而缺 `start` 为 D3 WARN）；域外可缺 | 公元年，公元前负数，无 0 年，闭区间；仍存续者不写 `end`（正式库「中華民國」「現代」省略；草稿库此 2 条写 `null`，读者两种都认） |
 | `reign` | `start`、`end`、`basis` | `start` 必填 | 改元当年记为起年 |
 | `office` | — | **不得有 `dates`**（D3） | 官职条无起讫数据（顶层 `start`／`end` 阶段 4 起不合法） |
 | `place` | — | **不得有 `dates`**（D3） | 起讫在 `history[]` 各项 |
