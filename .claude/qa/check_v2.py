@@ -149,6 +149,11 @@ CODES = {
     "I07": ("官署 同概念同朝重複", "專名"), "I08": ("官署 禁外部 id／官職欄", "專名"),
     "I09": ("官署 location_id／succeeds", "專名"), "I10": ("官署 同名朝代重疊", "專名"),
     "I11": ("官署 派生欄", "專名"), "I12": ("官職 institution_ref（含 O14 占位）", "專名"),
+    # 人物守門（--people-guard；people_guard.py，A12 2026-12-23）
+    "G01": ("人物共享 wikidata_id／viaf_id／cbdb_id", "人物守門"),
+    "G02": ("人物同名同朝同生卒", "人物守門"),
+    "G03": ("人物 dynasty 與 period 不對應", "人物守門"),
+    "G04": ("人物籍貫指向跨朝概念條而其下有朝代條可選", "人物守門"),
 }
 
 
@@ -408,6 +413,8 @@ def main(argv=None):
     ap.add_argument("--csv", metavar="OUT", help="明細 CSV 寫到此檔（預設 stdout）")
     ap.add_argument("--summary", action="store_true", help="只出計數，不出明細")
     ap.add_argument("--codes", help="只報這些代碼，逗號分隔，如 V03,V08")
+    ap.add_argument("--people-guard", action="store_true",
+                    help="加跑人物守門 G01–G04（people_guard.py；--paths 時只查所指條目，但對照全庫索引）")
     ap.add_argument("--errors-only", action="store_true", help="明細只出 ERROR（WARN／INFO 不出；summary 仍分列）")
     a = ap.parse_args(argv)
 
@@ -441,6 +448,14 @@ def main(argv=None):
             continue
         if only is None or c in only:
             rows.append((registry.path.get(i, ""), i, "Entity", c, f, d, lv))
+    if a.people_guard:
+        import people_guard as pg  # noqa: E402
+        pg_paths = [x.replace("\\", "/") for x in files] if a.paths else None
+        pg_rows, pg_n, pg_people, pg_bad = pg.run(root, pg_paths)
+        print("# people_guard：查 %d 檔（有效人物 %d），解析失敗 %d" % (pg_n, pg_people, pg_bad), file=sys.stderr)
+        for rp_, i_, c_, lv_, f_, d_ in pg_rows:
+            if only is None or c_ in only:
+                rows.append((rp_, i_, "Entity", c_, f_, d_, lv_))
     allow = load_allow(os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_v2_allow.txt"))
     rows = [r[:6] + (es.INFO,) if r[6] == es.WARN and (r[1], r[3]) in allow else r for r in rows]
     if a.errors_only:
