@@ -1,0 +1,21 @@
+name: catalog-metrics（目录夜检：重复版本、缺朝代、存佚矛盾）
+
+# A11 2026-12-23。只读；任一指标高于基线（.claude/qa/catalog-metrics-baseline.json）就红，基线随清理下调。
+on:
+  schedule:
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 指标
+        run: |
+          python3 scripts/catalog_metrics.py --baseline .claude/qa/catalog-metrics-baseline.json | tee metrics.txt
+          { echo '### 目录夜检指标'; echo '```'; cat metrics.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
