@@ -6,7 +6,7 @@
   G01 ERROR  兩條非墓碑人物共享 wikidata_id／viaf_id／cbdb_id（干跑命中 0）。
              已知 Wikidata 側本身錯者，在 check_v2_allow.txt 加 `<id> G01 <理由>` 降為 INFO。
   G02 WARN   同名＋同 dynasty＋同生年＋同卒年的兩條非墓碑人物（干跑命中 0）。
-  G03 WARN   dynasty 與 period 不對應（干跑命中 87）。
+  G03 WARN   dynasty 與 period 相差兩格以上（相鄰一格＝易代之人，不報；干跑命中見 PR）。
   G04 WARN   native_place_entity_id 指向跨朝概念條，而該概念下已有朝代條可選（干跑命中 1,077；
              多半是同概念下各朝都有、人物朝代難唯一對上，故只 WARN，不改數據）。
 用法：python3 people_guard.py [--root DIR] [--paths P…]（無 --paths＝全庫）
@@ -18,7 +18,8 @@ DP = {'清': 'qing', '明': 'ming', '元': 'liao-jin-yuan', '遼': 'liao-jin-yua
       '唐': 'sui-tang', '隋': 'sui-tang', '五代': 'five-dynasties', '宋': 'song', '北宋': 'song',
       '南宋': 'song', '趙宋': 'song', '漢': 'qin-han', '秦': 'qin-han', '西漢': 'qin-han', '東漢': 'qin-han',
       '晉': 'jin', '西晉': 'jin', '東晉': 'jin', '中華民國': 'modern', '現代': 'modern'}
-EXTRA_OK = {('sui-tang', 'nanbeichao'), ('qin-han', 'three-kingdoms'), ('jin', 'nanbeichao')}
+ORDER = ['pre-qin', 'qin-han', 'three-kingdoms', 'jin', 'nanbeichao', 'sui-tang', 'five-dynasties', 'song',
+         'liao-jin-yuan', 'ming', 'qing', 'modern']   # period 序；相鄰一格視為易代之人（秦末、明清之際、清末民初），不報
 ID_KEYS = ('wikidata_id', 'viaf_id', 'cbdb_id')
 ERROR, WARN, INFO = "ERROR", "WARN", "INFO"
 
@@ -84,7 +85,7 @@ def check_rec(rec, idx):
         if others:
             out.append(("G02", WARN, "primary_name", "同名同朝同生卒：%s" % ",".join(others[:3])))
     dy, pe = rec.get('dynasty'), rec.get('period')
-    if dy in DP and pe and pe != DP[dy] and (DP[dy], pe) not in EXTRA_OK:
+    if dy in DP and pe in ORDER and abs(ORDER.index(pe) - ORDER.index(DP[dy])) >= 2:
         out.append(("G03", WARN, "period", "dynasty=%s 與 period=%s 不對應" % (dy, pe)))
     pid = rec.get('native_place_entity_id')
     if pid and idx['places'].get(pid) == 'concept' and idx['children'].get(pid) and rec.get('dynasty'):
