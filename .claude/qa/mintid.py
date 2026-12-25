@@ -112,6 +112,7 @@ LANE_MACHINE = {
     "model-hanshu": 1894,   # Model 漢書專名重驗：庫無人物、地名、官名補建（2026-12-25 登記；領前實掃全庫 Work／Entity／Book／Collection 1894 為 0 條；只鑄 Entity）
     "model-sanguozhi": 1895,   # Model 三國志專名重驗：庫無人物、地名、官名補建（2026-12-25 登記；領前實掃全庫 1895 為 0 條；只鑄 Entity）
     "model-shiji": 1896,   # Model 史記專名重驗：庫無人物、地名補建（2026-12-25 登記；領前實掃全庫 Entity／Work／Book／Collection 1896 為 0 條；只鑄 Entity）
+    "model-xiaoshu": 1899,   # Model 北行日錄／朱楓林集／康熙字典專名重驗：庫無人物、地名、官名補建（2026-12-25 登記；領前實掃全庫 Entity／Work／Book／Collection 1899 為 0 條；只鑄 Entity）
     "a11-jinshi": 1904,  # A11 金石简帛等非书籍载体：原石／原器 Book 与新出碑志 Work（2026-11-30；领前实扫全库 1904 为 0 条）
 }
 
@@ -128,7 +129,7 @@ LANE_KINDS = {
     "wake-a": {"Book"}, "wake-b": {"Book"}, "wake-c": {"Book"}, "wake-d": {"Book"},
     "wake-e": {"Book"}, "wake-f": {"Book"}, "wake-g": {"Book"}, "wake-h": {"Book"},
     "a11-pm-sjy2": {"Work", "Entity"},
-    "sj-place": {"Entity"}, "song-r2-author": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12B26": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"}, "a12-dz": {"Entity", "Work"}, "a12-xz": {"Entity"}, "a12-sgzsj": {"Entity"}, "model-hanshu": {"Entity"}, "model-sanguozhi": {"Entity"}, "model-shiji": {"Entity"}, "hhs-names": {"Entity"}, "kr6-fozang": {"Work"},
+    "sj-place": {"Entity"}, "song-r2-author": {"Entity"}, "qtw-people": {"Entity"}, "a12-seal": {"Entity"}, "a12B26": {"Entity"}, "a12-o11": {"Entity"}, "a12-b56": {"Entity"}, "a12-2h": {"Entity"}, "a12-b51": {"Entity"}, "a12-dz": {"Entity", "Work"}, "a12-xz": {"Entity"}, "a12-sgzsj": {"Entity"}, "model-hanshu": {"Entity"}, "model-sanguozhi": {"Entity"}, "model-shiji": {"Entity"}, "model-xiaoshu": {"Entity"}, "hhs-names": {"Entity"}, "kr6-fozang": {"Work"},
 }
 RETIRED = {
     "a11-pm-sjy", "a11-bookpart", "a11-laozi", "a12-l9", "a12-o9", "a12-b55",
