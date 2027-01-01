@@ -9,7 +9,7 @@ CREATE EXTENSION IF NOT EXISTS pg_trgm;
 
 CREATE TYPE edition_type AS ENUM ('刻本', '抄本', '稿本', '活字本', '石印本', '油印本', '曬印本', '鉛印本', '影印本', '套印本', '拓本', '印刷本', '其他');
 CREATE TYPE loss_status AS ENUM ('lost', 'partially_extant', 'extant', 'undetermined');
-CREATE TYPE work_subtype AS ENUM ('book', 'article', 'poem', 'ci', 'qu', 'fu', 'chapter', 'inscription', 'document');
+CREATE TYPE work_subtype AS ENUM ('book', 'article', 'poem', 'ci', 'qu', 'fu', 'chapter', 'inscription', 'document', 'modern_study');
 CREATE TYPE book_carrier AS ENUM ('原石', '原器', '甲骨', '簡牘', '帛書', '墨跡', '磚瓦陶', '其他');
 CREATE TYPE coll_subtype AS ENUM ('work_collection', 'book_collection');
 CREATE TYPE entity_subtype AS ENUM ('people', 'collective', 'dynasty', 'reign', 'office', 'place', 'seal', 'publisher');

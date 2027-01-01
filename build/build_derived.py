@@ -786,8 +786,11 @@ class Build:
     def stats_product(self):
         """stats.json：本倉存活（非 merged_into 墓碑）記錄計數；Work 另按 subtype 分（缺省記 book）。"""
         live = {t: [self.R[t][i] for i in self.own[t] if not self.R[t][i].get('merged_into')] for t in V.TYPES}
-        by = collections.Counter(w.get('subtype') or 'book' for w in live['Work'])
-        return {'work': len(live['Work']), 'work_by_subtype': dict(sorted(by.items())),
+        # 現代研究著作（subtype=modern_study）不是古籍，不進 work／work_by_subtype，另列 modern_study
+        modern = [w for w in live['Work'] if w.get('subtype') == 'modern_study']
+        ancient = [w for w in live['Work'] if w.get('subtype') != 'modern_study']
+        by = collections.Counter(w.get('subtype') or 'book' for w in ancient)
+        return {'work': len(ancient), 'work_by_subtype': dict(sorted(by.items())), 'modern_study': len(modern),
                 'book': len(live['Book']), 'collection': len(live['Collection']), 'entity': len(live['Entity']),
                 # 首頁進度數字（2026-12-06 Web）：有影印（resources 含 image 類型）的版本數；館藏著錄（provenance 項）條數
                 'facsimile': sum(1 for x in live['Book'] if any(

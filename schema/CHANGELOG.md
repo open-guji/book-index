@@ -4,6 +4,12 @@
 
 ---
 
+## 2027-01-01　Work.subtype 新增 `modern_study`（现代研究著作）
+
+- 今人研究著作只需在库里留记录供引用，不是古籍、不公开文本：`subtype=modern_study`，`period=modern`，不录 Book、不进四部分类；古籍统计一律剔除（build `stats.json` 的 `work`、`work_by_subtype` 不含它，另给 `modern_study` 计数）。
+- 改动：`json/work.schema.json` 与 `db/schema.sql` 的枚举加值；work.md §一、§三补说明；build_derived.py `stats_product` 剔除。bim `mapping.py` 的 `work_subtype` 枚举同步。
+- 首条数据：魏小虎《四庫全書總目彙訂》（整部一条）。依据：用户 2027-01-01 指示。
+
 ## 2026-12-06　place 放行 `coords`（解除 P08 禁令）
 
 - place 可选 `coords`（及沿革段 `history[].coords`）：`{lat, lon, precision, basis, source, note?}`；`precision` ∈ 治所／約略／區域；`basis` ∈ 今治所／古籍方位／人工／CHGIS；`source` 必填，写「来源名＋许可简称」。`entity.schema.json` 加 `$defs/PlaceCoords`，非 place 子类仍不得有 `coords`（E1）；P08 由「出现即错」改为形状检查（范围、枚举、source 非空且不含 CBDB；`basis=今治所` 配 沿用其名而異地／無對應 报 WARN）。
