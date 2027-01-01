@@ -404,7 +404,7 @@ def test_stats_counts_live_records_only(repo, tmp_path):
     r, P = run(repo, check_only=True)
     st = P['stats.json']
     assert st == base
-    assert set(st) == {'work', 'work_by_subtype', 'book', 'collection', 'entity', 'facsimile', 'holding'}
+    assert set(st) == {'work', 'work_by_subtype', 'modern_study', 'book', 'collection', 'entity', 'facsimile', 'holding'}
     assert st['facsimile'] <= st['book']
     assert st['work'] == sum(st['work_by_subtype'].values())
     live_books = [k for k, v in P.items() if k.startswith('entry/b') and not v.get('merged_into')]
@@ -412,3 +412,15 @@ def test_stats_counts_live_records_only(repo, tmp_path):
     a = str(tmp_path / 'a')
     run(repo, out_dir=a, stream=True)
     assert json.load(open(os.path.join(a, 'stats.json'), encoding='utf-8')) == st
+
+
+def test_stats_exclude_modern_study(repo):
+    """現代研究著作（subtype=modern_study）不計入 work／work_by_subtype，單列 modern_study。"""
+    _, P0 = run(repo, check_only=True)
+    base = P0['stats.json']
+    S.put(repo, 'Work', {'id': 'd59m0d3rn001', 'type': 'work', 'title': '某現代研究', 'subtype': 'modern_study',
+                         'dynasty': '現代', 'period': 'modern', 'revision': '1.0.0', 'schema_version': 1})
+    _, P = run(repo, check_only=True)
+    st = P['stats.json']
+    assert st['work'] == base['work'] and st['work_by_subtype'] == base['work_by_subtype']
+    assert st['modern_study'] == base['modern_study'] + 1
